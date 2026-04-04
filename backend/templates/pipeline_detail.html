@@ -1,0 +1,191 @@
+{% extends "base.html" %}
+
+{% block title %}{{ pipeline.name }} - FootballAI{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <a href="{% url 'pipelines' %}" class="back-link">&larr; All Pipelines</a>
+    <h1>{{ pipeline.name }}</h1>
+    <p>{{ pipeline.description }}</p>
+</div>
+
+<!-- Stats -->
+<div class="stats-row">
+    <div class="stat-box">
+        <div class="label">Accuracy</div>
+        <div class="value">{{ pipeline.accuracy }}%</div>
+    </div>
+    <div class="stat-box">
+        <div class="label">Test Matches</div>
+        <div class="value">{{ pipeline.test_matches }}</div>
+    </div>
+    <div class="stat-box">
+        <div class="label">Category</div>
+        <div class="value" style="font-size:1.1rem">{{ pipeline.category }}</div>
+    </div>
+    <div class="stat-box">
+        <div class="label">Configs</div>
+        <div class="value">{{ pipeline.configs|length }}</div>
+    </div>
+</div>
+
+<!-- How It Works -->
+<details class="pipeline-section" open>
+    <summary class="section-title clickable">How It Works</summary>
+    <div style="margin-top:0.75rem">
+        <p class="section-desc" style="margin-bottom:0.5rem">
+            <strong>Algorithm:</strong> {{ pipeline.algorithm }}
+        </p>
+        <ol class="pipeline-steps">
+            {% for step in pipeline.how_it_works %}
+            <li>{{ step }}</li>
+            {% endfor %}
+        </ol>
+        <div class="strengths-weaknesses">
+            <div class="sw-item sw-strength">
+                <span class="sw-label">Strengths</span>
+                <p>{{ pipeline.strengths }}</p>
+            </div>
+            <div class="sw-item sw-weakness">
+                <span class="sw-label">Weaknesses</span>
+                <p>{{ pipeline.weaknesses }}</p>
+            </div>
+        </div>
+    </div>
+</details>
+
+<!-- Feature Engineering -->
+<details class="pipeline-section">
+    <summary class="section-title clickable">Feature Engineering</summary>
+    <div class="card-grid" style="margin-top:1rem">
+        {% for fg in feature_groups %}
+        <div class="card">
+            <h3>{{ fg.name }}</h3>
+            <p>{{ fg.desc }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</details>
+
+<!-- Walk-Forward CV -->
+<details class="pipeline-section">
+    <summary class="section-title clickable">Walk-Forward Cross-Validation</summary>
+    <div style="margin-top:1rem">
+        <div class="stats-row">
+            <div class="stat-box">
+                <div class="label">Step Size</div>
+                <div class="value" style="font-size:1.2rem">{{ cv_params.step }} matches</div>
+            </div>
+            <div class="stat-box">
+                <div class="label">Validation Window</div>
+                <div class="value" style="font-size:1.2rem">{{ cv_params.val_size }} matches</div>
+            </div>
+            <div class="stat-box">
+                <div class="label">Min Training</div>
+                <div class="value" style="font-size:1.2rem">{{ cv_params.min_train }} matches</div>
+            </div>
+            <div class="stat-box">
+                <div class="label">Scaler</div>
+                <div class="value" style="font-size:1.2rem">{{ cv_params.scaler }}</div>
+            </div>
+        </div>
+        <p class="section-desc" style="margin-top:0.75rem">
+            Feature selection: <strong>{{ cv_params.feature_selection }}</strong>
+        </p>
+    </div>
+</details>
+
+<!-- Adjust Weights -->
+<details class="pipeline-section" open>
+    <summary class="section-title clickable">Adjust Weights</summary>
+    <p class="section-desc" style="margin-top:0.5rem">
+        Each config contributes to the final ensemble prediction. Adjust the weight slider to increase or decrease a model's contribution, or set to 0 to exclude it.
+    </p>
+
+    <div class="sim-result" id="sim-result">
+        <span class="sim-label">Simulated Ensemble Accuracy:</span>
+        <span class="sim-value" id="sim-accuracy">{{ pipeline.accuracy }}%</span>
+        <span class="sim-models" id="sim-models">{{ pipeline.configs|length }} models active</span>
+    </div>
+
+    <div class="config-grid" id="config-grid">
+        {% for cfg in pipeline.configs %}
+        <div class="config-card" data-key="{{ cfg.key }}">
+            <div class="config-header">
+                <span class="config-label">{{ cfg.name }}</span>
+            </div>
+            <p class="config-desc">{{ cfg.desc }}</p>
+            <input type="range" class="weight-slider" min="0" max="3" step="0.1" value="1"
+                   data-key="{{ cfg.key }}" title="Weight for {{ cfg.name }}">
+            <div class="config-weight-label">
+                Weight: <span class="weight-val">1.0</span>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div style="margin-top:1rem; display:flex; gap:0.75rem">
+        <button class="btn" id="btn-simulate" onclick="simulateEnsemble()">Simulate</button>
+        <button class="btn btn-outline" onclick="resetWeights()">Reset All</button>
+    </div>
+</details>
+
+<script>
+const PIPELINE_SLUG = '{{ pipeline.slug }}';
+const CONFIGS = {{ configs_json|safe }};
+
+document.querySelectorAll('.weight-slider').forEach(slider => {
+    slider.addEventListener('input', function() {
+        const card = this.closest('.config-card');
+        card.querySelector('.weight-val').textContent = parseFloat(this.value).toFixed(1);
+        if (parseFloat(this.value) === 0) {
+            card.classList.add('config-disabled');
+        } else {
+            card.classList.remove('config-disabled');
+        }
+    });
+});
+
+function getWeights() {
+    const weights = {};
+    document.querySelectorAll('.weight-slider').forEach(s => {
+        weights[s.dataset.key] = parseFloat(s.value);
+    });
+    return weights;
+}
+
+function simulateEnsemble() {
+    const btn = document.getElementById('btn-simulate');
+    btn.textContent = 'Simulating...';
+    btn.disabled = true;
+
+    const weights = getWeights();
+    const url = '{% url "pipeline_simulate" %}?pipeline=' + PIPELINE_SLUG + '&weights=' + encodeURIComponent(JSON.stringify(weights));
+
+    fetch(url)
+        .then(r => r.json())
+        .then(data => {
+            document.getElementById('sim-accuracy').textContent = data.accuracy + '%';
+            document.getElementById('sim-models').textContent = data.n_models + ' models active';
+        })
+        .catch(() => {
+            document.getElementById('sim-accuracy').textContent = 'Error';
+        })
+        .finally(() => {
+            btn.textContent = 'Simulate';
+            btn.disabled = false;
+        });
+}
+
+function resetWeights() {
+    document.querySelectorAll('.weight-slider').forEach(s => {
+        s.value = 1;
+        const card = s.closest('.config-card');
+        card.querySelector('.weight-val').textContent = '1.0';
+        card.classList.remove('config-disabled');
+    });
+    document.getElementById('sim-accuracy').textContent = '{{ pipeline.accuracy }}%';
+    document.getElementById('sim-models').textContent = CONFIGS.length + ' models active';
+}
+</script>
+{% endblock %}

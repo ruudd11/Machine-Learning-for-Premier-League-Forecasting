@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}FootballAI{% endblock %}</title>
+    {% load static %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <a href="{% url 'home' %}">FootballAI</a>
+        </div>
+        <ul class="nav-center">
+            <li><a href="{% url 'data' %}" class="{% if active_page == 'data' %}active{% endif %}">Data</a></li>
+            <li><a href="{% url 'pipelines' %}" class="{% if active_page == 'pipelines' %}active{% endif %}">Pipelines</a></li>
+            <li><a href="{% url 'fantasy' %}" class="{% if active_page == 'fantasy' %}active{% endif %}">Fantasy Football</a></li>
+            <li><a href="{% url 'toolbox' %}" class="{% if active_page == 'toolbox' %}active{% endif %}">Toolbox</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="theme-toggle" onclick="toggleTheme()" title="Toggle light/dark mode" aria-label="Toggle theme">
+                <span id="theme-icon">&#9790;</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="content">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        FootballAI &mdash; Premier League Data &amp; Predictions
+    </footer>
+
+    <script>
+    (function() {
+        const saved = localStorage.getItem('theme');
+        const preferred = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', preferred);
+        updateIcon(preferred);
+    })();
+
+    function toggleTheme() {
+        const current = document.documentElement.getAttribute('data-theme');
+        const next = current === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('theme', next);
+        updateIcon(next);
+    }
+
+    function updateIcon(theme) {
+        const icon = document.getElementById('theme-icon');
+        if (icon) icon.innerHTML = theme === 'dark' ? '&#9788;' : '&#9790;';
+    }
+    </script>
+</body>
+</html>

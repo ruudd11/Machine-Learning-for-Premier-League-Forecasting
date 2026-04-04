@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Django
+db.sqlite3
+*.log
+staticfiles/
+media/
+
+# Docker
+docker-compose.override.yml
+
+# Data (tracked selectively)
+data/*.png
+data/*.json
+!data/baseline_results.json
+!data/statistical_model_results.json
+!data/ml_model_results.json
+!data/deep_learning_results.json
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Nested repo clone
+Machine-Learning-for-Premier-League-Forecasting/

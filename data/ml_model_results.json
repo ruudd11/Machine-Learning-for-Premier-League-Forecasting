@@ -1,0 +1,21 @@
+{
+  "random_forest": {
+    "accuracy": 0.4852941176470588,
+    "n_estimators": 100,
+    "max_depth": 10,
+    "n_features": 29,
+    "n_recent_matches": 10
+  },
+  "test_set_info": {
+    "n_samples": 272,
+    "date_range": "2025-04-20 to 2026-01-19"
+  },
+  "xgboost": {
+    "accuracy": 0.45955882352941174,
+    "n_estimators": 100,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "n_features": 29,
+    "n_recent_matches": 10
+  }
+}

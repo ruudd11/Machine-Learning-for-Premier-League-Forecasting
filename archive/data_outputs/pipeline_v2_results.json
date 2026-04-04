@@ -1,0 +1,169 @@
+{
+  "v2_results": {
+    "MI_Top8_LR": {
+      "accuracy": 0.5144,
+      "n_features": 8
+    },
+    "MI_Top8_XGB": {
+      "accuracy": 0.5,
+      "n_features": 8
+    },
+    "MI_Top12_LR": {
+      "accuracy": 0.518,
+      "n_features": 12
+    },
+    "MI_Top12_XGB": {
+      "accuracy": 0.482,
+      "n_features": 12
+    },
+    "MI_Top16_LR": {
+      "accuracy": 0.5324,
+      "n_features": 16
+    },
+    "MI_Top16_XGB": {
+      "accuracy": 0.4532,
+      "n_features": 16
+    },
+    "MI_Top20_LR": {
+      "accuracy": 0.5432,
+      "n_features": 20
+    },
+    "MI_Top20_XGB": {
+      "accuracy": 0.4748,
+      "n_features": 20
+    },
+    "MI_Top25_LR": {
+      "accuracy": 0.518,
+      "n_features": 25
+    },
+    "MI_Top25_XGB": {
+      "accuracy": 0.4856,
+      "n_features": 25
+    },
+    "MI_Top30_LR": {
+      "accuracy": 0.5144,
+      "n_features": 30
+    },
+    "MI_Top30_XGB": {
+      "accuracy": 0.4568,
+      "n_features": 30
+    },
+    "TwoStage_LR+LR": {
+      "accuracy": 0.4532
+    },
+    "TwoStage_XGB+XGB": {
+      "accuracy": 0.4137
+    },
+    "TwoStage_LR+XGB": {
+      "accuracy": 0.4532
+    },
+    "OddsMove_LR": {
+      "accuracy": 0.4892,
+      "n_features": 61
+    },
+    "OddsMove_LR_C05": {
+      "accuracy": 0.5,
+      "n_features": 61
+    },
+    "OddsMove_LR_C01": {
+      "accuracy": 0.5108,
+      "n_features": 61
+    },
+    "OddsMove_XGB": {
+      "accuracy": 0.482,
+      "n_features": 61
+    },
+    "LGBM_default": {
+      "accuracy": 0.4568,
+      "log_loss": 1.1459
+    },
+    "LGBM_conservative": {
+      "accuracy": 0.4892,
+      "log_loss": 1.0224
+    },
+    "LGBM_deep": {
+      "accuracy": 0.482,
+      "log_loss": 1.1466
+    },
+    "WF_LR": {
+      "accuracy": 0.4696,
+      "n_predictions": 988
+    },
+    "WF_XGB": {
+      "accuracy": 0.5213,
+      "n_predictions": 988
+    },
+    "WF_GBM": {
+      "accuracy": 0.5213,
+      "n_predictions": 988
+    },
+    "Thresh_H+0.00_D+0.00_A+0.00": {
+      "accuracy": 0.5072
+    },
+    "Thresh_H+0.05_D-0.05_A+0.00": {
+      "accuracy": 0.5216
+    },
+    "Thresh_H+0.03_D-0.08_A+0.05": {
+      "accuracy": 0.5144
+    },
+    "Thresh_H+0.00_D-0.10_A+0.05": {
+      "accuracy": 0.5144
+    },
+    "Thresh_H+0.02_D-0.06_A+0.04": {
+      "accuracy": 0.5144
+    },
+    "Thresh_H+0.04_D-0.04_A+0.00": {
+      "accuracy": 0.5108
+    },
+    "Thresh_H+0.06_D-0.10_A+0.04": {
+      "accuracy": 0.5036
+    },
+    "Thresh_H+0.08_D-0.12_A+0.04": {
+      "accuracy": 0.5072
+    },
+    "Closing_LR_C2": {
+      "accuracy": 0.5144
+    },
+    "Closing_LR_C1": {
+      "accuracy": 0.5144
+    },
+    "Closing_LR_C05": {
+      "accuracy": 0.518
+    },
+    "Closing_LR_C01": {
+      "accuracy": 0.5288
+    },
+    "MegaEns_AvgAll": {
+      "accuracy": 0.5144
+    },
+    "MegaEns_AccWeighted": {
+      "accuracy": 0.5072
+    },
+    "MegaEns_Top3": {
+      "accuracy": 0.5108
+    },
+    "MegaEns_DrawPen_0.03": {
+      "accuracy": 0.5108
+    },
+    "MegaEns_DrawPen_0.05": {
+      "accuracy": 0.5144
+    },
+    "MegaEns_DrawPen_0.08": {
+      "accuracy": 0.518
+    },
+    "MegaEns_DrawPen_0.1": {
+      "accuracy": 0.5216
+    },
+    "Recent_LR": {
+      "accuracy": 0.4703
+    },
+    "Recent_XGB": {
+      "accuracy": 0.4802
+    },
+    "Recent_GBM": {
+      "accuracy": 0.5
+    }
+  },
+  "best_model": "MI_Top20_LR",
+  "best_accuracy": 0.5432
+}

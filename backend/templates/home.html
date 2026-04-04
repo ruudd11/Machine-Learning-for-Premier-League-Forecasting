@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}FootballAI - Home{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>FootballAI</h1>
+    <p>Premier League data, predictions, and analysis tools</p>
+</div>
+
+<div class="stats-row">
+    <div class="stat-box">
+        <div class="label">Teams</div>
+        <div class="value">{{ team_count }}</div>
+    </div>
+    <div class="stat-box">
+        <div class="label">Seasons</div>
+        <div class="value">{{ season_count }}</div>
+    </div>
+    <div class="stat-box">
+        <div class="label">Matches</div>
+        <div class="value">{{ match_count }}</div>
+    </div>
+</div>
+
+<div class="card-grid">
+    <a href="{% url 'data' %}" class="card">
+        <h3><span class="card-icon">&#128202;</span> Data</h3>
+        <p>Browse all Premier League match data, team stats, formations, and xG across multiple seasons.</p>
+    </a>
+    <a href="{% url 'pipelines' %}" class="card">
+        <h3><span class="card-icon">&#9881;</span> Pipelines</h3>
+        <p>View prediction model results and accuracy comparisons across different approaches.</p>
+    </a>
+    <a href="{% url 'fantasy' %}" class="card">
+        <h3><span class="card-icon">&#9917;</span> Fantasy Football</h3>
+        <p>Player stats, predicted points, and captaincy recommendations for FPL.</p>
+    </a>
+    <a href="{% url 'toolbox' %}" class="card">
+        <h3><span class="card-icon">&#128295;</span> Toolbox</h3>
+        <p>Build and run your own prediction pipelines with custom models and feature sets.</p>
+    </a>
+</div>
+{% endblock %}

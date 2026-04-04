@@ -1,0 +1,22 @@
+league,season,team,players_used,90s,Standard,Standard,Standard,Standard,Standard,Standard,Standard,Standard,Standard,Standard,Standard,Standard,Expected,Expected,Expected,Expected,Expected,url
+,,,,,Gls,Sh,SoT,SoT%,Sh/90,SoT/90,G/Sh,G/SoT,Dist,FK,PK,PKatt,xG,npxG,npxG/Sh,G-xG,np:G-xG,
+ENG-Premier League,2526,Arsenal,21,7,14,105,27,25.7,15.0,3.86,0.11,0.44,15.1,2,2,2,11.9,10.3,0.1,2.1,1.7,/en/squads/18bb7c10/Arsenal-Stats
+ENG-Premier League,2526,Aston Villa,23,7,6,76,23,30.3,10.86,3.29,0.08,0.26,17.7,2,0,0,5.9,5.9,0.08,0.1,0.1,/en/squads/8602292d/Aston-Villa-Stats
+ENG-Premier League,2526,Bournemouth,23,7,11,90,30,33.3,12.86,4.29,0.11,0.33,18.4,8,1,1,8.4,7.6,0.08,2.6,2.4,/en/squads/4ba7cbea/Bournemouth-Stats
+ENG-Premier League,2526,Brentford,20,7,9,55,23,41.8,7.86,3.29,0.15,0.35,14.6,0,1,2,8.4,6.9,0.13,0.6,1.1,/en/squads/cd051869/Brentford-Stats
+ENG-Premier League,2526,Brighton,20,7,10,79,27,34.2,11.29,3.86,0.1,0.3,18.9,5,2,3,11.2,8.9,0.11,-1.2,-0.9,/en/squads/d07537b9/Brighton-and-Hove-Albion-Stats
+ENG-Premier League,2526,Burnley,21,7,7,56,18,32.1,8.0,2.57,0.13,0.39,17.1,3,0,0,4.9,4.9,0.09,2.1,2.1,/en/squads/943e8050/Burnley-Stats
+ENG-Premier League,2526,Chelsea,25,7,13,89,30,33.7,12.71,4.29,0.13,0.4,16.8,4,1,1,10.9,10.1,0.12,2.1,1.9,/en/squads/cff3d9bb/Chelsea-Stats
+ENG-Premier League,2526,Crystal Palace,20,7,9,87,33,37.9,12.43,4.71,0.09,0.24,16.4,0,1,1,12.7,11.9,0.14,-3.7,-3.9,/en/squads/47c64c55/Crystal-Palace-Stats
+ENG-Premier League,2526,Everton,19,7,9,82,24,29.3,11.71,3.43,0.1,0.33,16.3,3,1,1,9.7,8.9,0.11,-0.7,-0.9,/en/squads/d3fd31cc/Everton-Stats
+ENG-Premier League,2526,Fulham,21,7,6,73,19,26.0,10.43,2.71,0.08,0.32,15.9,2,0,0,7.3,7.3,0.1,-1.3,-1.3,/en/squads/fd962109/Fulham-Stats
+ENG-Premier League,2526,Leeds United,21,7,7,84,23,27.4,12.0,3.29,0.07,0.26,17.0,2,1,1,7.6,6.9,0.08,-0.6,-0.9,/en/squads/5bfb9659/Leeds-United-Stats
+ENG-Premier League,2526,Liverpool,22,7,13,102,29,28.4,14.57,4.14,0.12,0.41,17.6,4,1,1,10.9,10.2,0.1,2.1,1.8,/en/squads/822bd0ba/Liverpool-Stats
+ENG-Premier League,2526,Manchester City,22,7,13,86,32,37.2,12.29,4.57,0.15,0.41,15.9,1,0,0,12.1,12.1,0.14,0.9,0.9,/en/squads/b8fd03ef/Manchester-City-Stats
+ENG-Premier League,2526,Manchester Utd,20,7,7,107,32,29.9,15.29,4.57,0.06,0.19,16.0,2,1,3,13.6,11.2,0.11,-6.6,-5.2,/en/squads/19538871/Manchester-United-Stats
+ENG-Premier League,2526,Newcastle Utd,21,7,6,79,24,30.4,11.29,3.43,0.06,0.21,18.8,1,1,1,8.4,7.6,0.1,-2.4,-2.6,/en/squads/b2b47a98/Newcastle-United-Stats
+ENG-Premier League,2526,Nott'ham Forest,24,7,5,80,28,35.0,11.43,4.0,0.06,0.18,17.2,1,0,0,6.6,6.6,0.08,-1.6,-1.6,/en/squads/e4a775cb/Nottingham-Forest-Stats
+ENG-Premier League,2526,Sunderland,23,7,7,69,18,26.1,9.86,2.57,0.09,0.33,15.6,0,1,1,6.7,5.9,0.09,0.3,0.1,/en/squads/8ef52968/Sunderland-Stats
+ENG-Premier League,2526,Tottenham,19,7,12,77,26,33.8,11.0,3.71,0.16,0.46,15.3,2,0,0,7.4,7.4,0.1,4.6,4.6,/en/squads/361ca564/Tottenham-Hotspur-Stats
+ENG-Premier League,2526,West Ham,24,7,6,68,24,35.3,9.71,3.43,0.07,0.21,14.8,1,1,1,6.6,5.8,0.09,-0.6,-0.8,/en/squads/7c21e445/West-Ham-United-Stats
+ENG-Premier League,2526,Wolves,23,7,4,66,23,34.8,9.43,3.29,0.06,0.17,16.6,3,0,0,6.1,6.1,0.09,-2.1,-2.1,/en/squads/8cec06e1/Wolverhampton-Wanderers-Stats

@@ -1,0 +1,899 @@
+{
+  "pipeline": "v4_honest",
+  "description": "Honest evaluation with train/val/test split, no leakage",
+  "results": {
+    "A_MI12_C0.01": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI12_C0.05": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI12_C0.1": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI12_C0.3": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI12_C0.5": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4725,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI12_C1.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI12_C2.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4862
+    },
+    "A_MI12_C5.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4862
+    },
+    "A_MI13_C0.01": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI13_C0.05": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI13_C0.1": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI13_C0.3": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI13_C0.5": {
+      "accuracy_raw_val": 0.5655,
+      "accuracy_raw_test": 0.4725,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI13_C1.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI13_C2.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI13_C5.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI14_C0.01": {
+      "accuracy_raw_val": 0.5379,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4633
+    },
+    "A_MI14_C0.05": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI14_C0.1": {
+      "accuracy_raw_val": 0.5724,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI14_C0.3": {
+      "accuracy_raw_val": 0.5793,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI14_C0.5": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI14_C1.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI14_C2.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI14_C5.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI15_C0.01": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4725,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI15_C0.05": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4725,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI15_C0.1": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4862
+    },
+    "A_MI15_C0.3": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.5
+    },
+    "A_MI15_C0.5": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4954,
+      "accuracy_thresh_test": 0.4954
+    },
+    "A_MI15_C1.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4954,
+      "accuracy_thresh_test": 0.4954
+    },
+    "A_MI15_C2.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4954,
+      "accuracy_thresh_test": 0.4954
+    },
+    "A_MI15_C5.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4954,
+      "accuracy_thresh_test": 0.4908
+    },
+    "A_MI16_C0.01": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4725,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI16_C0.05": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI16_C0.1": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI16_C0.3": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4954,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI16_C0.5": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4954,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI16_C1.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4954,
+      "accuracy_thresh_test": 0.4954
+    },
+    "A_MI16_C2.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4954,
+      "accuracy_thresh_test": 0.4908
+    },
+    "A_MI16_C5.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4954,
+      "accuracy_thresh_test": 0.4908
+    },
+    "A_MI17_C0.01": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI17_C0.05": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4862
+    },
+    "A_MI17_C0.1": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4908
+    },
+    "A_MI17_C0.3": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.5046,
+      "accuracy_thresh_test": 0.5
+    },
+    "A_MI17_C0.5": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.5046,
+      "accuracy_thresh_test": 0.4908
+    },
+    "A_MI17_C1.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.5092,
+      "accuracy_thresh_test": 0.4908
+    },
+    "A_MI17_C2.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.5046,
+      "accuracy_thresh_test": 0.4908
+    },
+    "A_MI17_C5.0": {
+      "accuracy_raw_val": 0.5655,
+      "accuracy_raw_test": 0.5046,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI18_C0.01": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI18_C0.05": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4862
+    },
+    "A_MI18_C0.1": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI18_C0.3": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4954,
+      "accuracy_thresh_test": 0.4862
+    },
+    "A_MI18_C0.5": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI18_C1.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI18_C2.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI18_C5.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI19_C0.01": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4725,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI19_C0.05": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI19_C0.1": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4908
+    },
+    "A_MI19_C0.3": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI19_C0.5": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI19_C1.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI19_C2.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI19_C5.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI20_C0.01": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4725,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI20_C0.05": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI20_C0.1": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4908
+    },
+    "A_MI20_C0.3": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI20_C0.5": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI20_C1.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI20_C2.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI20_C5.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.5,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI21_C0.01": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4725,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI21_C0.05": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI21_C0.1": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4725,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI21_C0.3": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI21_C0.5": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4633
+    },
+    "A_MI21_C1.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI21_C2.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI21_C5.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI22_C0.01": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI22_C0.05": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI22_C0.1": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4725,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI22_C0.3": {
+      "accuracy_raw_val": 0.5379,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI22_C0.5": {
+      "accuracy_raw_val": 0.5379,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI22_C1.0": {
+      "accuracy_raw_val": 0.5379,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI22_C2.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI22_C5.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI23_C0.01": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4862
+    },
+    "A_MI23_C0.05": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI23_C0.1": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI23_C0.3": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI23_C0.5": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI23_C1.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI23_C2.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI23_C5.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI24_C0.01": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4862
+    },
+    "A_MI24_C0.05": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI24_C0.1": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4862
+    },
+    "A_MI24_C0.3": {
+      "accuracy_raw_val": 0.5655,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI24_C0.5": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4633
+    },
+    "A_MI24_C1.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI24_C2.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI24_C5.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4725
+    },
+    "A_MI25_C0.01": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4862
+    },
+    "A_MI25_C0.05": {
+      "accuracy_raw_val": 0.5379,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI25_C0.1": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI25_C0.3": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4633
+    },
+    "A_MI25_C0.5": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI25_C1.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI25_C2.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4633
+    },
+    "A_MI25_C5.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4633
+    },
+    "A_MI26_C0.01": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4908
+    },
+    "A_MI26_C0.05": {
+      "accuracy_raw_val": 0.5379,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4862
+    },
+    "A_MI26_C0.1": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI26_C0.3": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4954,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI26_C0.5": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI26_C1.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI26_C2.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI26_C5.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4633
+    },
+    "A_MI27_C0.01": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4679,
+      "accuracy_thresh_test": 0.4862
+    },
+    "A_MI27_C0.05": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI27_C0.1": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4817
+    },
+    "A_MI27_C0.3": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.5046,
+      "accuracy_thresh_test": 0.4541
+    },
+    "A_MI27_C0.5": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4954,
+      "accuracy_thresh_test": 0.4633
+    },
+    "A_MI27_C1.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.5046,
+      "accuracy_thresh_test": 0.4587
+    },
+    "A_MI27_C2.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.5046,
+      "accuracy_thresh_test": 0.4587
+    },
+    "A_MI27_C5.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.5046,
+      "accuracy_thresh_test": 0.4679
+    },
+    "A_MI28_C0.01": {
+      "accuracy_raw_val": 0.5379,
+      "accuracy_raw_test": 0.4725,
+      "accuracy_thresh_test": 0.4908
+    },
+    "A_MI28_C0.05": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI28_C0.1": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI28_C0.3": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4771,
+      "accuracy_thresh_test": 0.4587
+    },
+    "A_MI28_C0.5": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4541
+    },
+    "A_MI28_C1.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4541
+    },
+    "A_MI28_C2.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4541
+    },
+    "A_MI28_C5.0": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4633
+    },
+    "A_MI29_C0.01": {
+      "accuracy_raw_val": 0.5448,
+      "accuracy_raw_test": 0.4725,
+      "accuracy_thresh_test": 0.4908
+    },
+    "A_MI29_C0.05": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI29_C0.1": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4771
+    },
+    "A_MI29_C0.3": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4817,
+      "accuracy_thresh_test": 0.4587
+    },
+    "A_MI29_C0.5": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4541
+    },
+    "A_MI29_C1.0": {
+      "accuracy_raw_val": 0.5586,
+      "accuracy_raw_test": 0.4862,
+      "accuracy_thresh_test": 0.4587
+    },
+    "A_MI29_C2.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4541
+    },
+    "A_MI29_C5.0": {
+      "accuracy_raw_val": 0.5517,
+      "accuracy_raw_test": 0.4908,
+      "accuracy_thresh_test": 0.4587
+    },
+    "A_BEST_A": {
+      "accuracy": 0.4541,
+      "config": {
+        "k": 28,
+        "C": 0.5,
+        "h_bias": 0.1,
+        "d_bias": -0.06,
+        "a_bias": -0.04,
+        "val_acc_raw": 0.5586,
+        "val_acc_thresh": 0.6,
+        "test_acc_raw": 0.4862,
+        "test_acc_thresh": 0.4541
+      }
+    },
+    "B_Ensemble_Avg_MI16": {
+      "accuracy": 0.4908
+    },
+    "B_Ensemble_Weighted_MI16": {
+      "accuracy": 0.4862
+    },
+    "B_Ensemble_Top3_MI16": {
+      "accuracy": 0.5092
+    },
+    "B_Ens_Avg_Thresh_MI16": {
+      "accuracy": 0.4908
+    },
+    "B_Ens_Weighted_Thresh_MI16": {
+      "accuracy": 0.4862
+    },
+    "B_Ens_Top3_Thresh_MI16": {
+      "accuracy": 0.4954
+    },
+    "B_Ensemble_Avg_MI20": {
+      "accuracy": 0.4862
+    },
+    "B_Ensemble_Weighted_MI20": {
+      "accuracy": 0.4908
+    },
+    "B_Ensemble_Top3_MI20": {
+      "accuracy": 0.4954
+    },
+    "B_Ens_Avg_Thresh_MI20": {
+      "accuracy": 0.4862
+    },
+    "B_Ens_Weighted_Thresh_MI20": {
+      "accuracy": 0.4908
+    },
+    "B_Ens_Top3_Thresh_MI20": {
+      "accuracy": 0.5
+    },
+    "B_Ensemble_Avg_MI24": {
+      "accuracy": 0.4771
+    },
+    "B_Ensemble_Weighted_MI24": {
+      "accuracy": 0.4771
+    },
+    "B_Ensemble_Top3_MI24": {
+      "accuracy": 0.4817
+    },
+    "B_Ens_Avg_Thresh_MI24": {
+      "accuracy": 0.4679
+    },
+    "B_Ens_Weighted_Thresh_MI24": {
+      "accuracy": 0.4633
+    },
+    "B_Ens_Top3_Thresh_MI24": {
+      "accuracy": 0.4679
+    },
+    "C_Stack_MI18": {
+      "accuracy": 0.4954
+    },
+    "C_Stack_Thresh_MI18": {
+      "accuracy": 0.4908
+    },
+    "C_Stack_MI22": {
+      "accuracy": 0.4817
+    },
+    "C_Stack_Thresh_MI22": {
+      "accuracy": 0.4862
+    },
+    "C_Stack_MI26": {
+      "accuracy": 0.5092
+    },
+    "C_Stack_Thresh_MI26": {
+      "accuracy": 0.4908
+    },
+    "D_LGBM_MI16_cfg0": {
+      "accuracy": 0.4679,
+      "raw_test": 0.4771
+    },
+    "D_LGBM_MI16_cfg1": {
+      "accuracy": 0.4404,
+      "raw_test": 0.4862
+    },
+    "D_LGBM_MI16_cfg2": {
+      "accuracy": 0.445,
+      "raw_test": 0.4679
+    },
+    "D_LGBM_MI16_cfg3": {
+      "accuracy": 0.4541,
+      "raw_test": 0.4633
+    },
+    "D_LGBM_MI20_cfg0": {
+      "accuracy": 0.4404,
+      "raw_test": 0.5046
+    },
+    "D_LGBM_MI20_cfg1": {
+      "accuracy": 0.4862,
+      "raw_test": 0.4908
+    },
+    "D_LGBM_MI20_cfg2": {
+      "accuracy": 0.4495,
+      "raw_test": 0.4862
+    },
+    "D_LGBM_MI20_cfg3": {
+      "accuracy": 0.4679,
+      "raw_test": 0.4862
+    },
+    "D_LGBM_MI24_cfg0": {
+      "accuracy": 0.4633,
+      "raw_test": 0.445
+    },
+    "D_LGBM_MI24_cfg1": {
+      "accuracy": 0.4495,
+      "raw_test": 0.4495
+    },
+    "D_LGBM_MI24_cfg2": {
+      "accuracy": 0.4725,
+      "raw_test": 0.4725
+    },
+    "D_LGBM_MI24_cfg3": {
+      "accuracy": 0.4587,
+      "raw_test": 0.4495
+    },
+    "D_LGBM_MI28_cfg0": {
+      "accuracy": 0.445,
+      "raw_test": 0.4495
+    },
+    "D_LGBM_MI28_cfg1": {
+      "accuracy": 0.4541,
+      "raw_test": 0.4587
+    },
+    "D_LGBM_MI28_cfg2": {
+      "accuracy": 0.4587,
+      "raw_test": 0.4541
+    },
+    "D_LGBM_MI28_cfg3": {
+      "accuracy": 0.4817,
+      "raw_test": 0.4633
+    },
+    "E_TwoStage_MI18": {
+      "accuracy": 0.4083
+    },
+    "E_TwoStage_MI22": {
+      "accuracy": 0.3716
+    },
+    "E_TwoStage_MI26": {
+      "accuracy": 0.3853
+    },
+    "F_Mega_Top5": {
+      "accuracy": 0.4908,
+      "raw": 0.4954
+    },
+    "F_Mega_Top8": {
+      "accuracy": 0.4908,
+      "raw": 0.4954
+    },
+    "F_Mega_Top12": {
+      "accuracy": 0.4954,
+      "raw": 0.5
+    }
+  },
+  "best_model": "B_Ensemble_Top3_MI16",
+  "best_accuracy": 0.5092
+}

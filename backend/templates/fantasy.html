@@ -1,0 +1,193 @@
+{% extends "base.html" %}
+
+{% block title %}Fantasy Football - FootballAI{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Fantasy Football</h1>
+    <p>FPL player stats, scoring breakdown and upcoming fixture difficulty</p>
+</div>
+
+<!-- Stats Row -->
+<div class="stats-row">
+    <div class="stat-box">
+        <div class="label">Total Players</div>
+        <div class="value">{{ total_players }}</div>
+    </div>
+    <div class="stat-box">
+        <div class="label">Showing</div>
+        <div class="value">{{ page_obj.paginator.count }}</div>
+    </div>
+    <div class="stat-box">
+        <div class="label">Page</div>
+        <div class="value">{{ page_obj.number }}/{{ page_obj.paginator.num_pages }}</div>
+    </div>
+</div>
+
+<!-- Scoring System (collapsible) -->
+<details class="scoring-info">
+    <summary class="btn btn-outline">FPL Scoring System</summary>
+    <div class="scoring-grid">
+        <div class="scoring-col">
+            <h4>Appearances</h4>
+            <p>Playing up to 60 min: <strong>1pt</strong></p>
+            <p>Playing 60+ min: <strong>2pts</strong></p>
+        </div>
+        <div class="scoring-col">
+            <h4>Goals Scored</h4>
+            <p>GK: <strong>10pts</strong> &middot; DEF: <strong>6pts</strong></p>
+            <p>MID: <strong>5pts</strong> &middot; FWD: <strong>4pts</strong></p>
+        </div>
+        <div class="scoring-col">
+            <h4>Assists &amp; Clean Sheets</h4>
+            <p>Assist: <strong>3pts</strong></p>
+            <p>GK/DEF CS: <strong>4pts</strong> &middot; MID CS: <strong>1pt</strong></p>
+        </div>
+        <div class="scoring-col">
+            <h4>Defence &amp; Saves</h4>
+            <p>Every 3 GK saves: <strong>1pt</strong></p>
+            <p>Penalty save: <strong>5pts</strong></p>
+            <p>DEF 10 DC: <strong>2pts</strong></p>
+            <p>MID/FWD 12 DC: <strong>2pts</strong></p>
+        </div>
+        <div class="scoring-col">
+            <h4>Bonus</h4>
+            <p>BPS top 1: <strong>3pts</strong></p>
+            <p>BPS top 2: <strong>2pts</strong></p>
+            <p>BPS top 3: <strong>1pt</strong></p>
+        </div>
+        <div class="scoring-col">
+            <h4>Deductions</h4>
+            <p>Yellow card: <strong>-1pt</strong></p>
+            <p>Red card: <strong>-3pts</strong></p>
+            <p>Own goal: <strong>-2pts</strong></p>
+            <p>Penalty miss: <strong>-2pts</strong></p>
+            <p>2 goals conceded (GK/DEF): <strong>-1pt</strong></p>
+        </div>
+    </div>
+</details>
+
+<!-- Filter Bar -->
+<form method="get" class="filter-bar">
+    <select name="position">
+        <option value="">All Positions</option>
+        <option value="GK" {% if selected_position == 'GK' %}selected{% endif %}>GK</option>
+        <option value="DEF" {% if selected_position == 'DEF' %}selected{% endif %}>DEF</option>
+        <option value="MID" {% if selected_position == 'MID' %}selected{% endif %}>MID</option>
+        <option value="FWD" {% if selected_position == 'FWD' %}selected{% endif %}>FWD</option>
+    </select>
+    <select name="team">
+        <option value="">All Teams</option>
+        {% for t in teams %}
+        <option value="{{ t.short }}" {% if selected_team == t.short %}selected{% endif %}>{{ t.name }}</option>
+        {% endfor %}
+    </select>
+    <input type="text" name="search" value="{{ search_query }}" placeholder="Search player...">
+    <input type="number" name="min_minutes" value="{{ min_minutes }}" placeholder="Min minutes" style="width:120px">
+    <select name="sort">
+        <option value="total_points" {% if current_sort == 'total_points' %}selected{% endif %}>Points (FPL)</option>
+        <option value="calculated_points" {% if current_sort == 'calculated_points' %}selected{% endif %}>Points (Calc)</option>
+        <option value="form" {% if current_sort == 'form' %}selected{% endif %}>Form</option>
+        <option value="points_per_game" {% if current_sort == 'points_per_game' %}selected{% endif %}>Pts/Game</option>
+        <option value="price" {% if current_sort == 'price' %}selected{% endif %}>Price</option>
+        <option value="value_season" {% if current_sort == 'value_season' %}selected{% endif %}>Value (season)</option>
+        <option value="goals_scored" {% if current_sort == 'goals_scored' %}selected{% endif %}>Goals</option>
+        <option value="assists" {% if current_sort == 'assists' %}selected{% endif %}>Assists</option>
+        <option value="clean_sheets" {% if current_sort == 'clean_sheets' %}selected{% endif %}>Clean Sheets</option>
+        <option value="expected_goals" {% if current_sort == 'expected_goals' %}selected{% endif %}>xG</option>
+        <option value="expected_assists" {% if current_sort == 'expected_assists' %}selected{% endif %}>xA</option>
+        <option value="expected_goal_involvements" {% if current_sort == 'expected_goal_involvements' %}selected{% endif %}>xGI</option>
+        <option value="ict_index" {% if current_sort == 'ict_index' %}selected{% endif %}>ICT Index</option>
+        <option value="defensive_contribution" {% if current_sort == 'defensive_contribution' %}selected{% endif %}>Def. Contrib</option>
+        <option value="fdr_avg" {% if current_sort == 'fdr_avg' %}selected{% endif %}>FDR (easiest)</option>
+        <option value="bonus" {% if current_sort == 'bonus' %}selected{% endif %}>Bonus</option>
+        <option value="minutes" {% if current_sort == 'minutes' %}selected{% endif %}>Minutes</option>
+        <option value="xg_per_90" {% if current_sort == 'xg_per_90' %}selected{% endif %}>xG/90</option>
+        <option value="xa_per_90" {% if current_sort == 'xa_per_90' %}selected{% endif %}>xA/90</option>
+        <option value="dc_per_90" {% if current_sort == 'dc_per_90' %}selected{% endif %}>DC/90</option>
+        <option value="saves" {% if current_sort == 'saves' %}selected{% endif %}>Saves</option>
+        <option value="selected_by_percent" {% if current_sort == 'selected_by_percent' %}selected{% endif %}>Selected %</option>
+    </select>
+    <button type="submit" class="btn">Filter</button>
+    <a href="{% url 'fantasy' %}" class="btn btn-outline">Reset</a>
+</form>
+
+<!-- Player Table -->
+<div class="table-wrap fpl-table-wrap">
+<table class="data-table fpl-table">
+    <thead>
+        <tr>
+            <th class="col-player">Player</th>
+            <th class="col-team">Team</th>
+            <th class="col-narrow">Pos</th>
+            <th class="col-narrow">Price</th>
+            <th class="col-narrow">Pts</th>
+            <th class="col-narrow">Form</th>
+            <th class="col-narrow">Mins</th>
+            <th class="col-narrow">Goals</th>
+            <th class="col-narrow">Ast</th>
+            <th class="col-narrow">CS</th>
+            <th class="col-narrow">xG</th>
+            <th class="col-narrow">xA</th>
+            <th class="col-narrow">xGI</th>
+            <th class="col-narrow">DC</th>
+            <th class="col-narrow">ICT</th>
+            <th class="col-narrow">Bonus</th>
+            <th class="col-fdr">Next 5 FDR</th>
+            <th class="col-narrow">Sel%</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for player in players %}
+        <tr>
+            <td class="col-player">
+                <span class="player-name">{{ player.web_name }}</span>
+                {% if player.news %}<span class="player-news" title="{{ player.news }}">!</span>{% endif %}
+            </td>
+            <td class="col-team"><span class="team-badge">{{ player.team_short }}</span></td>
+            <td class="col-narrow"><span class="pos-badge pos-{{ player.position|lower }}">{{ player.position }}</span></td>
+            <td class="col-narrow">&pound;{{ player.price|floatformat:1 }}</td>
+            <td class="col-narrow"><strong>{{ player.total_points }}</strong></td>
+            <td class="col-narrow">{{ player.form|floatformat:1 }}</td>
+            <td class="col-narrow">{{ player.minutes }}</td>
+            <td class="col-narrow">{{ player.goals_scored }}</td>
+            <td class="col-narrow">{{ player.assists }}</td>
+            <td class="col-narrow">{{ player.clean_sheets }}</td>
+            <td class="col-narrow">{{ player.expected_goals|floatformat:1 }}</td>
+            <td class="col-narrow">{{ player.expected_assists|floatformat:1 }}</td>
+            <td class="col-narrow">{{ player.expected_goal_involvements|floatformat:1 }}</td>
+            <td class="col-narrow">{{ player.defensive_contribution }}</td>
+            <td class="col-narrow">{{ player.ict_index|floatformat:1 }}</td>
+            <td class="col-narrow">{{ player.bonus }}</td>
+            <td class="col-fdr">
+                <div class="fdr-row">
+                {% for fdr in player.fdr_next5 %}
+                    <span class="fdr-pip fdr-{{ fdr }}">{{ fdr }}</span>
+                {% empty %}
+                    <span class="fdr-na">-</span>
+                {% endfor %}
+                </div>
+            </td>
+            <td class="col-narrow">{{ player.selected_by_percent|floatformat:1 }}%</td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="18" class="empty-state">No player data imported yet. Run <code>python manage.py import_fpl</code> to load FPL data.</td></tr>
+        {% endfor %}
+    </tbody>
+</table>
+</div>
+
+<!-- Pagination -->
+{% if page_obj.has_other_pages %}
+<div class="pagination">
+    {% if page_obj.has_previous %}
+    <a class="btn btn-outline" href="?page={{ page_obj.previous_page_number }}&position={{ selected_position }}&team={{ selected_team }}&search={{ search_query }}&sort={{ current_sort }}&min_minutes={{ min_minutes }}">Prev</a>
+    {% endif %}
+    <span class="page-info">Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}</span>
+    {% if page_obj.has_next %}
+    <a class="btn btn-outline" href="?page={{ page_obj.next_page_number }}&position={{ selected_position }}&team={{ selected_team }}&search={{ search_query }}&sort={{ current_sort }}&min_minutes={{ min_minutes }}">Next</a>
+    {% endif %}
+</div>
+{% endif %}
+
+{% endblock %}

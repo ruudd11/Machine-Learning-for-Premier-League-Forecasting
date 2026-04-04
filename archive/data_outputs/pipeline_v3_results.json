@@ -1,0 +1,345 @@
+{
+  "v3_results": {
+    "MI14_C0.05": {
+      "accuracy": 0.5252
+    },
+    "MI14_C0.1": {
+      "accuracy": 0.5288
+    },
+    "MI14_C0.3": {
+      "accuracy": 0.5252
+    },
+    "MI14_C0.5": {
+      "accuracy": 0.5288
+    },
+    "MI14_C1.0": {
+      "accuracy": 0.5288
+    },
+    "MI14_C2.0": {
+      "accuracy": 0.5324
+    },
+    "MI14_C5.0": {
+      "accuracy": 0.5324
+    },
+    "MI15_C0.05": {
+      "accuracy": 0.5288
+    },
+    "MI15_C0.1": {
+      "accuracy": 0.5288
+    },
+    "MI15_C0.3": {
+      "accuracy": 0.536
+    },
+    "MI15_C0.5": {
+      "accuracy": 0.536
+    },
+    "MI15_C1.0": {
+      "accuracy": 0.5324
+    },
+    "MI15_C2.0": {
+      "accuracy": 0.5288
+    },
+    "MI15_C5.0": {
+      "accuracy": 0.5324
+    },
+    "MI16_C0.05": {
+      "accuracy": 0.5396
+    },
+    "MI16_C0.1": {
+      "accuracy": 0.5324
+    },
+    "MI16_C0.3": {
+      "accuracy": 0.5396
+    },
+    "MI16_C0.5": {
+      "accuracy": 0.536
+    },
+    "MI16_C1.0": {
+      "accuracy": 0.5324
+    },
+    "MI16_C2.0": {
+      "accuracy": 0.5252
+    },
+    "MI16_C5.0": {
+      "accuracy": 0.5252
+    },
+    "MI17_C0.05": {
+      "accuracy": 0.536
+    },
+    "MI17_C0.1": {
+      "accuracy": 0.5252
+    },
+    "MI17_C0.3": {
+      "accuracy": 0.5432
+    },
+    "MI17_C0.5": {
+      "accuracy": 0.536
+    },
+    "MI17_C1.0": {
+      "accuracy": 0.5288
+    },
+    "MI17_C2.0": {
+      "accuracy": 0.5288
+    },
+    "MI17_C5.0": {
+      "accuracy": 0.5252
+    },
+    "MI18_C0.05": {
+      "accuracy": 0.5324
+    },
+    "MI18_C0.1": {
+      "accuracy": 0.5288
+    },
+    "MI18_C0.3": {
+      "accuracy": 0.5432
+    },
+    "MI18_C0.5": {
+      "accuracy": 0.5396
+    },
+    "MI18_C1.0": {
+      "accuracy": 0.5288
+    },
+    "MI18_C2.0": {
+      "accuracy": 0.5252
+    },
+    "MI18_C5.0": {
+      "accuracy": 0.5252
+    },
+    "MI19_C0.05": {
+      "accuracy": 0.5324
+    },
+    "MI19_C0.1": {
+      "accuracy": 0.5288
+    },
+    "MI19_C0.3": {
+      "accuracy": 0.5432
+    },
+    "MI19_C0.5": {
+      "accuracy": 0.536
+    },
+    "MI19_C1.0": {
+      "accuracy": 0.5252
+    },
+    "MI19_C2.0": {
+      "accuracy": 0.5252
+    },
+    "MI19_C5.0": {
+      "accuracy": 0.5252
+    },
+    "MI20_C0.05": {
+      "accuracy": 0.536
+    },
+    "MI20_C0.1": {
+      "accuracy": 0.536
+    },
+    "MI20_C0.3": {
+      "accuracy": 0.5468
+    },
+    "MI20_C0.5": {
+      "accuracy": 0.5468
+    },
+    "MI20_C1.0": {
+      "accuracy": 0.5432
+    },
+    "MI20_C2.0": {
+      "accuracy": 0.5324
+    },
+    "MI20_C5.0": {
+      "accuracy": 0.5252
+    },
+    "MI21_C0.05": {
+      "accuracy": 0.536
+    },
+    "MI21_C0.1": {
+      "accuracy": 0.5324
+    },
+    "MI21_C0.3": {
+      "accuracy": 0.5468
+    },
+    "MI21_C0.5": {
+      "accuracy": 0.5504
+    },
+    "MI21_C1.0": {
+      "accuracy": 0.536
+    },
+    "MI21_C2.0": {
+      "accuracy": 0.5288
+    },
+    "MI21_C5.0": {
+      "accuracy": 0.5252
+    },
+    "MI22_C0.05": {
+      "accuracy": 0.536
+    },
+    "MI22_C0.1": {
+      "accuracy": 0.5288
+    },
+    "MI22_C0.3": {
+      "accuracy": 0.536
+    },
+    "MI22_C0.5": {
+      "accuracy": 0.5324
+    },
+    "MI22_C1.0": {
+      "accuracy": 0.5324
+    },
+    "MI22_C2.0": {
+      "accuracy": 0.5216
+    },
+    "MI22_C5.0": {
+      "accuracy": 0.518
+    },
+    "MI23_C0.05": {
+      "accuracy": 0.536
+    },
+    "MI23_C0.1": {
+      "accuracy": 0.5324
+    },
+    "MI23_C0.3": {
+      "accuracy": 0.5396
+    },
+    "MI23_C0.5": {
+      "accuracy": 0.536
+    },
+    "MI23_C1.0": {
+      "accuracy": 0.5324
+    },
+    "MI23_C2.0": {
+      "accuracy": 0.5324
+    },
+    "MI23_C5.0": {
+      "accuracy": 0.5288
+    },
+    "MI24_C0.05": {
+      "accuracy": 0.5324
+    },
+    "MI24_C0.1": {
+      "accuracy": 0.536
+    },
+    "MI24_C0.3": {
+      "accuracy": 0.5396
+    },
+    "MI24_C0.5": {
+      "accuracy": 0.5432
+    },
+    "MI24_C1.0": {
+      "accuracy": 0.5324
+    },
+    "MI24_C2.0": {
+      "accuracy": 0.5324
+    },
+    "MI24_C5.0": {
+      "accuracy": 0.5324
+    },
+    "MI25_C0.05": {
+      "accuracy": 0.536
+    },
+    "MI25_C0.1": {
+      "accuracy": 0.536
+    },
+    "MI25_C0.3": {
+      "accuracy": 0.518
+    },
+    "MI25_C0.5": {
+      "accuracy": 0.5144
+    },
+    "MI25_C1.0": {
+      "accuracy": 0.518
+    },
+    "MI25_C2.0": {
+      "accuracy": 0.5108
+    },
+    "MI25_C5.0": {
+      "accuracy": 0.5072
+    },
+    "BEST_MI_LR_Thresh": {
+      "accuracy": 0.5504,
+      "config": {
+        "k": 21,
+        "C": 0.5,
+        "h_bias": 0.0,
+        "d_bias": 0.0,
+        "a_bias": -0.0
+      }
+    },
+    "MI_LR_Ensemble_Avg": {
+      "accuracy": 0.5432
+    },
+    "MI_LR_Ensemble_AccW": {
+      "accuracy": 0.5432
+    },
+    "MI_LR_Ensemble_Top5": {
+      "accuracy": 0.5432
+    },
+    "MI_LR_Ensemble_BestThresh": {
+      "accuracy": 0.5432,
+      "config": {
+        "base": "Avg",
+        "h_bias": 0.04,
+        "d_bias": -0.01,
+        "a_bias": -0.03
+      }
+    },
+    "MI18_GBM": {
+      "accuracy": 0.4856,
+      "accuracy_with_thresh": 0.5288
+    },
+    "MI18_XGB_reg": {
+      "accuracy": 0.5144,
+      "accuracy_with_thresh": 0.5216
+    },
+    "MI20_GBM": {
+      "accuracy": 0.4892,
+      "accuracy_with_thresh": 0.518
+    },
+    "MI20_XGB_reg": {
+      "accuracy": 0.5036,
+      "accuracy_with_thresh": 0.5288
+    },
+    "MI22_GBM": {
+      "accuracy": 0.4964,
+      "accuracy_with_thresh": 0.518
+    },
+    "MI22_XGB_reg": {
+      "accuracy": 0.4928,
+      "accuracy_with_thresh": 0.5216
+    },
+    "Hybrid_OddsStats": {
+      "accuracy": 0.5432,
+      "config": {
+        "w_odds": 0.5,
+        "w_stats": 0.5,
+        "h_bias": 0.01,
+        "d_bias": -0.02
+      }
+    },
+    "MI20_Conf0.4": {
+      "accuracy": 0.5252,
+      "confident_accuracy": 0.5369,
+      "n_confident": 244
+    },
+    "MI20_Conf0.42": {
+      "accuracy": 0.518,
+      "confident_accuracy": 0.5459,
+      "n_confident": 218
+    },
+    "MI20_Conf0.45": {
+      "accuracy": 0.5144,
+      "confident_accuracy": 0.5508,
+      "n_confident": 187
+    },
+    "MI20_Conf0.48": {
+      "accuracy": 0.5108,
+      "confident_accuracy": 0.5422,
+      "n_confident": 166
+    },
+    "MI20_Conf0.5": {
+      "accuracy": 0.5108,
+      "confident_accuracy": 0.549,
+      "n_confident": 153
+    }
+  },
+  "best_model": "MI21_C0.5",
+  "best_accuracy": 0.5504,
+  "target_achieved": true
+}

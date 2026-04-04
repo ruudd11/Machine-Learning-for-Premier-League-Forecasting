@@ -1,0 +1,49 @@
+{
+  "pipeline": "v4c_big_ensemble",
+  "best_model": "lr_top3",
+  "best_accuracy": 0.5536062378167641,
+  "results": {
+    "lr_top3": {
+      "accuracy": 0.5536
+    },
+    "lr_top7": {
+      "accuracy": 0.5517
+    },
+    "lr_top10": {
+      "accuracy": 0.5517
+    },
+    "lr_avg": {
+      "accuracy": 0.5507
+    },
+    "lr_top5": {
+      "accuracy": 0.5497
+    },
+    "top10_w": {
+      "accuracy": 0.5478
+    },
+    "all_avg": {
+      "accuracy": 0.5468
+    },
+    "top10": {
+      "accuracy": 0.5468
+    },
+    "top7": {
+      "accuracy": 0.5439
+    },
+    "top3_w": {
+      "accuracy": 0.5439
+    },
+    "top7_w": {
+      "accuracy": 0.5439
+    },
+    "top5": {
+      "accuracy": 0.5429
+    },
+    "top5_w": {
+      "accuracy": 0.5429
+    },
+    "top3": {
+      "accuracy": 0.5419
+    }
+  }
+}

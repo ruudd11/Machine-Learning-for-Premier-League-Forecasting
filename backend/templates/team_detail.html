@@ -1,0 +1,174 @@
+{% extends "base.html" %}
+
+{% block title %}{{ team.name }} - FootballAI{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem;">
+        <div>
+            <p style="margin-bottom:0.25rem;"><a href="{% url 'data' %}" style="color:var(--green-accent); text-decoration:none; font-size:0.85rem;">&larr; All Teams</a></p>
+            <h1>{{ team.name }}</h1>
+            <p>Elo Rating: <strong>{{ team.elo_rating|floatformat:0 }}</strong></p>
+        </div>
+        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="{% url 'team_compare' %}?team1={{ team.id }}" class="btn btn-outline">&#x2194; Compare</a>
+        </div>
+    </div>
+</div>
+
+<!-- Form badges -->
+<div style="display:flex; gap:0.4rem; margin-bottom:1.5rem; align-items:center;">
+    <span style="font-size:0.8rem; font-weight:600; color:var(--text-muted); margin-right:0.25rem;">Last 5:</span>
+    {% for r in form %}
+    <span class="badge {% if r == 'W' %}badge-home{% elif r == 'L' %}badge-away{% else %}badge-draw{% endif %}" style="font-size:0.8rem; min-width:28px; text-align:center;">{{ r }}</span>
+    {% endfor %}
+</div>
+
+<!-- Stats overview -->
+<div class="stats-row" style="grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));">
+    <div class="stat-box"><div class="label">Played</div><div class="value">{{ total }}</div></div>
+    <div class="stat-box"><div class="label">Wins</div><div class="value" style="color:#059669;">{{ wins }}</div></div>
+    <div class="stat-box"><div class="label">Draws</div><div class="value" style="color:#d97706;">{{ draws }}</div></div>
+    <div class="stat-box"><div class="label">Losses</div><div class="value" style="color:#dc2626;">{{ losses }}</div></div>
+    <div class="stat-box"><div class="label">Goals Scored</div><div class="value">{{ goals_scored }}</div></div>
+    <div class="stat-box"><div class="label">Goals Conceded</div><div class="value">{{ goals_conceded }}</div></div>
+    <div class="stat-box"><div class="label">Goal Diff</div><div class="value">{% if goal_diff > 0 %}+{% endif %}{{ goal_diff }}</div></div>
+    <div class="stat-box"><div class="label">Avg xG For</div><div class="value">{{ avg_xg_for }}</div></div>
+</div>
+
+<!-- Home / Away split -->
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:2rem;">
+    <div class="stat-box">
+        <div class="label">Home Record</div>
+        <div style="font-size:1.1rem; font-weight:700; margin-top:0.3rem;">
+            <span style="color:#059669;">{{ home_wins }}W</span> /
+            {{ home_total }}
+        </div>
+        <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.15rem;">
+            {% widthratio home_wins home_total 100 %}% win rate at home
+        </div>
+    </div>
+    <div class="stat-box">
+        <div class="label">Away Record</div>
+        <div style="font-size:1.1rem; font-weight:700; margin-top:0.3rem;">
+            <span style="color:#059669;">{{ away_wins }}W</span> /
+            {{ away_total }}
+        </div>
+        <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.15rem;">
+            {% widthratio away_wins away_total 100 %}% win rate away
+        </div>
+    </div>
+</div>
+
+<!-- Season-by-season stats -->
+{% if season_stats %}
+<h2 style="font-size:1.15rem; font-weight:700; color:var(--green); margin-bottom:1rem;">Season Stats</h2>
+<div class="table-wrap" style="margin-bottom:2rem;">
+<table class="data-table">
+    <thead>
+        <tr>
+            <th>Season</th>
+            <th>Goals</th>
+            <th>Shots</th>
+            <th>SoT</th>
+            <th>xG</th>
+            <th>npxG</th>
+            <th>Pass %</th>
+            <th>Poss %</th>
+            <th>Yellows</th>
+            <th>Reds</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for ss in season_stats %}
+        <tr>
+            <td>{{ ss.season.code }}</td>
+            <td>{{ ss.goals }}</td>
+            <td>{{ ss.shots }}</td>
+            <td>{{ ss.shots_on_target }}</td>
+            <td>{{ ss.xg|floatformat:1 }}</td>
+            <td>{{ ss.npxg|floatformat:1 }}</td>
+            <td>{{ ss.pass_completion_pct|floatformat:1 }}%</td>
+            <td>{{ ss.possession|floatformat:1 }}%</td>
+            <td>{{ ss.yellow_cards }}</td>
+            <td>{{ ss.red_cards }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+</div>
+{% endif %}
+
+<!-- Match history -->
+<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:0.5rem;">
+    <h2 style="font-size:1.15rem; font-weight:700; color:var(--green); margin:0;">Match History</h2>
+    <div class="filter-bar" style="margin-bottom:0;">
+        <select id="season-filter" onchange="applySeason()">
+            <option value="">All Seasons</option>
+            {% for season in seasons %}
+            <option value="{{ season.code }}" {% if selected_season == season.code %}selected{% endif %}>{{ season.code }}</option>
+            {% endfor %}
+        </select>
+    </div>
+</div>
+
+<div class="table-wrap">
+<table class="data-table">
+    <thead>
+        <tr>
+            <th>Date</th>
+            <th>Home</th>
+            <th>Score</th>
+            <th>Away</th>
+            <th>xG (H)</th>
+            <th>xG (A)</th>
+            <th>Season</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for match in matches %}
+        <tr>
+            <td>{{ match.date|date:"d M Y" }}</td>
+            <td {% if match.home_team == team %}style="font-weight:700;"{% endif %}>{{ match.home_team.name }}</td>
+            <td>
+                <span class="badge {% if match.result == 'H' %}badge-home{% elif match.result == 'A' %}badge-away{% else %}badge-draw{% endif %}">
+                    {{ match.home_goals }} - {{ match.away_goals }}
+                </span>
+            </td>
+            <td {% if match.away_team == team %}style="font-weight:700;"{% endif %}>{{ match.away_team.name }}</td>
+            <td>{{ match.home_xg|default_if_none:"-" }}</td>
+            <td>{{ match.away_xg|default_if_none:"-" }}</td>
+            <td>{{ match.season.code }}</td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="7" class="empty-state">No matches found.</td></tr>
+        {% endfor %}
+    </tbody>
+</table>
+</div>
+
+{% if page_obj %}
+<div class="pagination">
+    {% if page_obj.has_previous %}
+    <a href="?page={{ page_obj.previous_page_number }}{% if selected_season %}&season={{ selected_season }}{% endif %}" class="btn btn-outline">&larr; Previous</a>
+    {% endif %}
+    <span class="page-info">Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}</span>
+    {% if page_obj.has_next %}
+    <a href="?page={{ page_obj.next_page_number }}{% if selected_season %}&season={{ selected_season }}{% endif %}" class="btn btn-outline">Next &rarr;</a>
+    {% endif %}
+</div>
+{% endif %}
+
+<script>
+function applySeason() {
+    const s = document.getElementById('season-filter').value;
+    let url = '{% url "team_detail" team.id %}';
+    if (s) url += '?season=' + s;
+    window.location.href = url;
+}
+</script>
+
+<style>
+[data-theme="dark"] h2 { color: var(--green-accent) !important; }
+</style>
+{% endblock %}

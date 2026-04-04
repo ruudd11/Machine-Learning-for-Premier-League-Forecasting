@@ -1,0 +1,381 @@
+league,season,game,week,day,date,time,home_team,home_xg,score,away_xg,away_team,attendance,venue,referee,match_report,notes,game_id
+ENG-Premier League,2526,2025-08-15 Liverpool-Bournemouth,1,Fri,2025-08-15,20:00,Liverpool,2.2,4–2,1.7,Bournemouth,60315,Anfield,Anthony Taylor,/en/matches/a071faa8/Liverpool-Bournemouth-August-15-2025-Premier-League,,a071faa8
+ENG-Premier League,2526,2025-08-16 Aston Villa-Newcastle Utd,1,Sat,2025-08-16,12:30,Aston Villa,0.2,0–0,1.4,Newcastle Utd,42526,Villa Park,Craig Pawson,/en/matches/bbdf4739/Aston-Villa-Newcastle-United-August-16-2025-Premier-League,,bbdf4739
+ENG-Premier League,2526,2025-08-16 Brighton-Fulham,1,Sat,2025-08-16,15:00,Brighton,1.5,1–1,0.7,Fulham,31478,The American Express Stadium,Samuel Barrott,/en/matches/57c49bae/Brighton-and-Hove-Albion-Fulham-August-16-2025-Premier-League,,57c49bae
+ENG-Premier League,2526,2025-08-16 Sunderland-West Ham,1,Sat,2025-08-16,15:00,Sunderland,0.7,3–0,0.6,West Ham,46233,Stadium of Light,Robert Jones,/en/matches/e1058522/Sunderland-West-Ham-United-August-16-2025-Premier-League,,e1058522
+ENG-Premier League,2526,2025-08-16 Tottenham-Burnley,1,Sat,2025-08-16,15:00,Tottenham,2.3,3–0,0.9,Burnley,61077,Tottenham Hotspur Stadium,Michael Oliver,/en/matches/d41bb8b3/Tottenham-Hotspur-Burnley-August-16-2025-Premier-League,,d41bb8b3
+ENG-Premier League,2526,2025-08-16 Wolves-Manchester City,1,Sat,2025-08-16,17:30,Wolves,0.6,0–4,2.4,Manchester City,31456,Molineux Stadium,Jarred Gillett,/en/matches/8613020d/Wolverhampton-Wanderers-Manchester-City-August-16-2025-Premier-League,,8613020d
+ENG-Premier League,2526,2025-08-17 Chelsea-Crystal Palace,1,Sun,2025-08-17,14:00,Chelsea,1.6,0–0,0.6,Crystal Palace,39678,Stamford Bridge,Darren England,/en/matches/2185fc64/Chelsea-Crystal-Palace-August-17-2025-Premier-League,,2185fc64
+ENG-Premier League,2526,2025-08-17 Manchester Utd-Arsenal,1,Sun,2025-08-17,16:30,Manchester Utd,1.5,0–1,1.3,Arsenal,73475,Old Trafford,Simon Hooper,/en/matches/643d26fd/Manchester-United-Arsenal-August-17-2025-Premier-League,,643d26fd
+ENG-Premier League,2526,2025-08-17 Nott'ham Forest-Brentford,1,Sun,2025-08-17,14:00,Nott'ham Forest,1.8,3–1,1.4,Brentford,29949,The City Ground,Peter Bankes,/en/matches/855f8b5e/Nottingham-Forest-Brentford-August-17-2025-Premier-League,,855f8b5e
+ENG-Premier League,2526,2025-08-18 Leeds United-Everton,1,Mon,2025-08-18,20:00,Leeds United,2.0,1–0,0.8,Everton,36820,Elland Road,Chris Kavanagh,/en/matches/0701e218/Leeds-United-Everton-August-18-2025-Premier-League,,0701e218
+ENG-Premier League,2526,2025-08-22 West Ham-Chelsea,2,Fri,2025-08-22,20:00,West Ham,0.7,1–5,2.7,Chelsea,62462,London Stadium,Michael Oliver,/en/matches/57b35843/West-Ham-United-Chelsea-August-22-2025-Premier-League,,57b35843
+ENG-Premier League,2526,2025-08-23 Arsenal-Leeds United,2,Sat,2025-08-23,17:30,Arsenal,2.7,5–0,0.2,Leeds United,60110,Emirates Stadium,Jarred Gillett,/en/matches/e8724659/Arsenal-Leeds-United-August-23-2025-Premier-League,,e8724659
+ENG-Premier League,2526,2025-08-23 Bournemouth-Wolves,2,Sat,2025-08-23,15:00,Bournemouth,1.3,1–0,0.5,Wolves,11070,Vitality Stadium,Thomas Bramall,/en/matches/a515fb3a/Bournemouth-Wolverhampton-Wanderers-August-23-2025-Premier-League,,a515fb3a
+ENG-Premier League,2526,2025-08-23 Brentford-Aston Villa,2,Sat,2025-08-23,15:00,Brentford,1.2,1–0,1.2,Aston Villa,16838,Gtech Community Stadium,Tony Harrington,/en/matches/860c7af2/Brentford-Aston-Villa-August-23-2025-Premier-League,,860c7af2
+ENG-Premier League,2526,2025-08-23 Burnley-Sunderland,2,Sat,2025-08-23,15:00,Burnley,1.0,2–0,0.8,Sunderland,21285,Turf Moor,Michael Salisbury,/en/matches/4e287736/Burnley-Sunderland-August-23-2025-Premier-League,,4e287736
+ENG-Premier League,2526,2025-08-23 Manchester City-Tottenham,2,Sat,2025-08-23,12:30,Manchester City,1.6,0–2,1.1,Tottenham,51785,Etihad Stadium,Peter Bankes,/en/matches/f7e2c9c7/Manchester-City-Tottenham-Hotspur-August-23-2025-Premier-League,,f7e2c9c7
+ENG-Premier League,2526,2025-08-24 Crystal Palace-Nott'ham Forest,2,Sun,2025-08-24,14:00,Crystal Palace,1.1,1–1,0.9,Nott'ham Forest,24876,Selhurst Park,Anthony Taylor,/en/matches/a3984be1/Crystal-Palace-Nottingham-Forest-August-24-2025-Premier-League,,a3984be1
+ENG-Premier League,2526,2025-08-24 Everton-Brighton,2,Sun,2025-08-24,14:00,Everton,1.6,2–0,2.4,Brighton,51759,Hill Dickinson Stadium,Stuart Attwell,/en/matches/0bad74e2/Everton-Brighton-and-Hove-Albion-August-24-2025-Premier-League,,0bad74e2
+ENG-Premier League,2526,2025-08-24 Fulham-Manchester Utd,2,Sun,2025-08-24,16:30,Fulham,1.7,1–1,1.6,Manchester Utd,27512,Craven Cottage,Chris Kavanagh,/en/matches/fc45a8b2/Fulham-Manchester-United-August-24-2025-Premier-League,,fc45a8b2
+ENG-Premier League,2526,2025-08-25 Newcastle Utd-Liverpool,2,Mon,2025-08-25,20:00,Newcastle Utd,1.0,2–3,0.7,Liverpool,52230,St James' Park,Simon Hooper,/en/matches/2c75d21a/Newcastle-United-Liverpool-August-25-2025-Premier-League,,2c75d21a
+ENG-Premier League,2526,2025-08-30 Chelsea-Fulham,3,Sat,2025-08-30,12:30,Chelsea,2.1,2–0,0.9,Fulham,39745,Stamford Bridge,Robert Jones,/en/matches/2dbd7fbd/Chelsea-Fulham-August-30-2025-Premier-League,,2dbd7fbd
+ENG-Premier League,2526,2025-08-30 Leeds United-Newcastle Utd,3,Sat,2025-08-30,17:30,Leeds United,0.7,0–0,0.5,Newcastle Utd,36727,Elland Road,Peter Bankes,/en/matches/bc110e0b/Leeds-United-Newcastle-United-August-30-2025-Premier-League,,bc110e0b
+ENG-Premier League,2526,2025-08-30 Manchester Utd-Burnley,3,Sat,2025-08-30,15:00,Manchester Utd,3.6,3–2,1.2,Burnley,74257,Old Trafford,Samuel Barrott,/en/matches/0050df89/Manchester-United-Burnley-August-30-2025-Premier-League,,0050df89
+ENG-Premier League,2526,2025-08-30 Sunderland-Brentford,3,Sat,2025-08-30,15:00,Sunderland,1.5,2–1,1.2,Brentford,46267,Stadium of Light,Anthony Taylor,/en/matches/f03152d1/Sunderland-Brentford-August-30-2025-Premier-League,,f03152d1
+ENG-Premier League,2526,2025-08-30 Tottenham-Bournemouth,3,Sat,2025-08-30,15:00,Tottenham,0.2,0–1,1.5,Bournemouth,61250,Tottenham Hotspur Stadium,Simon Hooper,/en/matches/0e30cf4b/Tottenham-Hotspur-Bournemouth-August-30-2025-Premier-League,,0e30cf4b
+ENG-Premier League,2526,2025-08-30 Wolves-Everton,3,Sat,2025-08-30,15:00,Wolves,1.1,2–3,1.9,Everton,30271,Molineux Stadium,Michael Oliver,/en/matches/3c399f5e/Wolverhampton-Wanderers-Everton-August-30-2025-Premier-League,,3c399f5e
+ENG-Premier League,2526,2025-08-31 Aston Villa-Crystal Palace,3,Sun,2025-08-31,19:00,Aston Villa,1.1,0–3,2.6,Crystal Palace,41036,Villa Park,Stuart Attwell,/en/matches/cd51ed93/Aston-Villa-Crystal-Palace-August-31-2025-Premier-League,,cd51ed93
+ENG-Premier League,2526,2025-08-31 Brighton-Manchester City,3,Sun,2025-08-31,14:00,Brighton,2.2,2–1,1.8,Manchester City,31485,The American Express Stadium,Darren England,/en/matches/810d81e7/Brighton-and-Hove-Albion-Manchester-City-August-31-2025-Premier-League,,810d81e7
+ENG-Premier League,2526,2025-08-31 Liverpool-Arsenal,3,Sun,2025-08-31,16:30,Liverpool,0.5,1–0,0.5,Arsenal,60455,Anfield,Chris Kavanagh,/en/matches/b0005978/Liverpool-Arsenal-August-31-2025-Premier-League,,b0005978
+ENG-Premier League,2526,2025-08-31 Nott'ham Forest-West Ham,3,Sun,2025-08-31,14:00,Nott'ham Forest,0.7,0–3,2.4,West Ham,30215,The City Ground,Craig Pawson,/en/matches/299beb27/Nottingham-Forest-West-Ham-United-August-31-2025-Premier-League,,299beb27
+ENG-Premier League,2526,2025-09-13 Arsenal-Nott'ham Forest,4,Sat,2025-09-13,12:30,Arsenal,1.8,3–0,0.2,Nott'ham Forest,60167,Emirates Stadium,Darren England,/en/matches/4fe3e679/Arsenal-Nottingham-Forest-September-13-2025-Premier-League,,4fe3e679
+ENG-Premier League,2526,2025-09-13 Bournemouth-Brighton,4,Sat,2025-09-13,15:00,Bournemouth,1.4,2–1,0.6,Brighton,11167,Vitality Stadium,Peter Bankes,/en/matches/8398bbef/Bournemouth-Brighton-and-Hove-Albion-September-13-2025-Premier-League,,8398bbef
+ENG-Premier League,2526,2025-09-13 Brentford-Chelsea,4,Sat,2025-09-13,20:00,Brentford,1.4,2–2,1.3,Chelsea,16795,Gtech Community Stadium,Stuart Attwell,/en/matches/d8104c65/Brentford-Chelsea-September-13-2025-Premier-League,,d8104c65
+ENG-Premier League,2526,2025-09-13 Crystal Palace-Sunderland,4,Sat,2025-09-13,15:00,Crystal Palace,1.8,0–0,0.4,Sunderland,25154,Selhurst Park,Thomas Bramall,/en/matches/e3cade07/Crystal-Palace-Sunderland-September-13-2025-Premier-League,,e3cade07
+ENG-Premier League,2526,2025-09-13 Everton-Aston Villa,4,Sat,2025-09-13,15:00,Everton,2.0,0–0,0.4,Aston Villa,52114,Hill Dickinson Stadium,Simon Hooper,/en/matches/a624dc89/Everton-Aston-Villa-September-13-2025-Premier-League,,a624dc89
+ENG-Premier League,2526,2025-09-13 Fulham-Leeds United,4,Sat,2025-09-13,15:00,Fulham,0.9,1–0,0.8,Leeds United,27327,Craven Cottage,Craig Pawson,/en/matches/ab8543fb/Fulham-Leeds-United-September-13-2025-Premier-League,,ab8543fb
+ENG-Premier League,2526,2025-09-13 Newcastle Utd-Wolves,4,Sat,2025-09-13,15:00,Newcastle Utd,1.5,1–0,0.5,Wolves,52145,St James' Park,Chris Kavanagh,/en/matches/55fbbbe6/Newcastle-United-Wolverhampton-Wanderers-September-13-2025-Premier-League,,55fbbbe6
+ENG-Premier League,2526,2025-09-13 West Ham-Tottenham,4,Sat,2025-09-13,17:30,West Ham,0.6,0–3,1.3,Tottenham,62459,London Stadium,Jarred Gillett,/en/matches/86c7261a/West-Ham-United-Tottenham-Hotspur-September-13-2025-Premier-League,,86c7261a
+ENG-Premier League,2526,2025-09-14 Burnley-Liverpool,4,Sun,2025-09-14,14:00,Burnley,0.1,0–1,2.6,Liverpool,21678,Turf Moor,Michael Oliver,/en/matches/fed27aaa/Burnley-Liverpool-September-14-2025-Premier-League,,fed27aaa
+ENG-Premier League,2526,2025-09-14 Manchester City-Manchester Utd,4,Sun,2025-09-14,16:30,Manchester City,2.7,3–0,1.2,Manchester Utd,52534,Etihad Stadium,Anthony Taylor,/en/matches/f2b1061a/Manchester-Derby-Manchester-City-Manchester-United-September-14-2025-Premier-League,,f2b1061a
+ENG-Premier League,2526,2025-09-20 Brighton-Tottenham,5,Sat,2025-09-20,15:00,Brighton,1.3,2–2,1.2,Tottenham,31488,The American Express Stadium,Chris Kavanagh,/en/matches/fa03feeb/Brighton-and-Hove-Albion-Tottenham-Hotspur-September-20-2025-Premier-League,,fa03feeb
+ENG-Premier League,2526,2025-09-20 Burnley-Nott'ham Forest,5,Sat,2025-09-20,15:00,Burnley,0.9,1–1,1.1,Nott'ham Forest,21475,Turf Moor,Thomas Bramall,/en/matches/e523c1cd/Burnley-Nottingham-Forest-September-20-2025-Premier-League,,e523c1cd
+ENG-Premier League,2526,2025-09-20 Fulham-Brentford,5,Sat,2025-09-20,20:00,Fulham,1.0,3–1,0.6,Brentford,26113,Craven Cottage,Michael Oliver,/en/matches/295b388b/Fulham-Brentford-September-20-2025-Premier-League,,295b388b
+ENG-Premier League,2526,2025-09-20 Liverpool-Everton,5,Sat,2025-09-20,12:30,Liverpool,0.9,2–1,0.7,Everton,60342,Anfield,Darren England,/en/matches/5da72d0e/Merseyside-Derby-Liverpool-Everton-September-20-2025-Premier-League,,5da72d0e
+ENG-Premier League,2526,2025-09-20 Manchester Utd-Chelsea,5,Sat,2025-09-20,17:30,Manchester Utd,1.8,2–1,0.4,Chelsea,74124,Old Trafford,Peter Bankes,/en/matches/a562da13/Manchester-United-Chelsea-September-20-2025-Premier-League,,a562da13
+ENG-Premier League,2526,2025-09-20 West Ham-Crystal Palace,5,Sat,2025-09-20,15:00,West Ham,0.6,1–2,2.1,Crystal Palace,62455,London Stadium,Tony Harrington,/en/matches/15b707b3/West-Ham-United-Crystal-Palace-September-20-2025-Premier-League,,15b707b3
+ENG-Premier League,2526,2025-09-20 Wolves-Leeds United,5,Sat,2025-09-20,15:00,Wolves,1.8,1–3,0.5,Leeds United,30807,Molineux Stadium,Anthony Taylor,/en/matches/45650a33/Wolverhampton-Wanderers-Leeds-United-September-20-2025-Premier-League,,45650a33
+ENG-Premier League,2526,2025-09-21 Arsenal-Manchester City,5,Sun,2025-09-21,16:30,Arsenal,0.9,1–1,0.9,Manchester City,60161,Emirates Stadium,Stuart Attwell,/en/matches/2045939c/Arsenal-Manchester-City-September-21-2025-Premier-League,,2045939c
+ENG-Premier League,2526,2025-09-21 Bournemouth-Newcastle Utd,5,Sun,2025-09-21,14:00,Bournemouth,0.5,0–0,0.2,Newcastle Utd,11212,Vitality Stadium,Robert Jones,/en/matches/f55b1b65/Bournemouth-Newcastle-United-September-21-2025-Premier-League,,f55b1b65
+ENG-Premier League,2526,2025-09-21 Sunderland-Aston Villa,5,Sun,2025-09-21,14:00,Sunderland,1.0,1–1,0.8,Aston Villa,46261,Stadium of Light,Samuel Barrott,/en/matches/4e615d10/Sunderland-Aston-Villa-September-21-2025-Premier-League,,4e615d10
+ENG-Premier League,2526,2025-09-27 Brentford-Manchester Utd,6,Sat,2025-09-27,12:30,Brentford,1.9,3–1,2.1,Manchester Utd,17193,Gtech Community Stadium,Craig Pawson,/en/matches/f96a49ea/Brentford-Manchester-United-September-27-2025-Premier-League,,f96a49ea
+ENG-Premier League,2526,2025-09-27 Chelsea-Brighton,6,Sat,2025-09-27,15:00,Chelsea,1.8,1–3,2.3,Brighton,39597,Stamford Bridge,Simon Hooper,/en/matches/b3a3df9a/Chelsea-Brighton-and-Hove-Albion-September-27-2025-Premier-League,,b3a3df9a
+ENG-Premier League,2526,2025-09-27 Crystal Palace-Liverpool,6,Sat,2025-09-27,15:00,Crystal Palace,2.9,2–1,2.1,Liverpool,25118,Selhurst Park,Chris Kavanagh,/en/matches/8a5edb7f/Crystal-Palace-Liverpool-September-27-2025-Premier-League,,8a5edb7f
+ENG-Premier League,2526,2025-09-27 Leeds United-Bournemouth,6,Sat,2025-09-27,15:00,Leeds United,1.8,2–2,0.7,Bournemouth,36574,Elland Road,Michael Oliver,/en/matches/d2fc69e6/Leeds-United-Bournemouth-September-27-2025-Premier-League,,d2fc69e6
+ENG-Premier League,2526,2025-09-27 Manchester City-Burnley,6,Sat,2025-09-27,15:00,Manchester City,2.0,5–1,0.4,Burnley,52427,Etihad Stadium,Robert Jones,/en/matches/53db8cb5/Manchester-City-Burnley-September-27-2025-Premier-League,,53db8cb5
+ENG-Premier League,2526,2025-09-27 Nott'ham Forest-Sunderland,6,Sat,2025-09-27,17:30,Nott'ham Forest,1.6,0–1,1.6,Sunderland,30226,The City Ground,Tony Harrington,/en/matches/78970349/Nottingham-Forest-Sunderland-September-27-2025-Premier-League,,78970349
+ENG-Premier League,2526,2025-09-27 Tottenham-Wolves,6,Sat,2025-09-27,20:00,Tottenham,0.8,1–1,1.1,Wolves,60537,Tottenham Hotspur Stadium,Michael Salisbury,/en/matches/116cff7d/Tottenham-Hotspur-Wolverhampton-Wanderers-September-27-2025-Premier-League,,116cff7d
+ENG-Premier League,2526,2025-09-28 Aston Villa-Fulham,6,Sun,2025-09-28,14:00,Aston Villa,1.1,3–1,1.1,Fulham,40350,Villa Park,Andy Madley,/en/matches/7345f259/Aston-Villa-Fulham-September-28-2025-Premier-League,,7345f259
+ENG-Premier League,2526,2025-09-28 Newcastle Utd-Arsenal,6,Sun,2025-09-28,16:30,Newcastle Utd,0.6,1–2,2.0,Arsenal,52199,St James' Park,Jarred Gillett,/en/matches/e851cb5c/Newcastle-United-Arsenal-September-28-2025-Premier-League,,e851cb5c
+ENG-Premier League,2526,2025-09-29 Everton-West Ham,6,Mon,2025-09-29,20:00,Everton,0.7,1–1,1.2,West Ham,51890,Hill Dickinson Stadium,Samuel Barrott,/en/matches/1163f46d/Everton-West-Ham-United-September-29-2025-Premier-League,,1163f46d
+ENG-Premier League,2526,2025-10-03 Bournemouth-Fulham,7,Fri,2025-10-03,20:00,Bournemouth,1.2,3–1,0.9,Fulham,11165,Vitality Stadium,Simon Hooper,/en/matches/200f4acc/Bournemouth-Fulham-October-3-2025-Premier-League,,200f4acc
+ENG-Premier League,2526,2025-10-04 Arsenal-West Ham,7,Sat,2025-10-04,15:00,Arsenal,2.8,2–0,0.4,West Ham,60181,Emirates Stadium,John Brooks,/en/matches/266bddc6/Arsenal-West-Ham-United-October-4-2025-Premier-League,,266bddc6
+ENG-Premier League,2526,2025-10-04 Chelsea-Liverpool,7,Sat,2025-10-04,17:30,Chelsea,1.0,2–1,1.9,Liverpool,39538,Stamford Bridge,Anthony Taylor,/en/matches/780d534e/Chelsea-Liverpool-October-4-2025-Premier-League,,780d534e
+ENG-Premier League,2526,2025-10-04 Leeds United-Tottenham,7,Sat,2025-10-04,12:30,Leeds United,1.7,1–2,0.6,Tottenham,36703,Elland Road,Thomas Bramall,/en/matches/3e588df8/Leeds-United-Tottenham-Hotspur-October-4-2025-Premier-League,,3e588df8
+ENG-Premier League,2526,2025-10-04 Manchester Utd-Sunderland,7,Sat,2025-10-04,15:00,Manchester Utd,1.8,2–0,0.7,Sunderland,74004,Old Trafford,Stuart Attwell,/en/matches/e33ea33d/Manchester-United-Sunderland-October-4-2025-Premier-League,,e33ea33d
+ENG-Premier League,2526,2025-10-05 Aston Villa-Burnley,7,Sun,2025-10-05,14:00,Aston Villa,1.1,2–1,0.4,Burnley,40308,Villa Park,Andrew Kitchen,/en/matches/db870461/Aston-Villa-Burnley-October-5-2025-Premier-League,,db870461
+ENG-Premier League,2526,2025-10-05 Brentford-Manchester City,7,Sun,2025-10-05,16:30,Brentford,0.7,0–1,0.8,Manchester City,17028,Gtech Community Stadium,Darren England,/en/matches/8c0ee359/Brentford-Manchester-City-October-5-2025-Premier-League,,8c0ee359
+ENG-Premier League,2526,2025-10-05 Everton-Crystal Palace,7,Sun,2025-10-05,14:00,Everton,2.0,2–1,1.5,Crystal Palace,51770,Hill Dickinson Stadium,Michael Salisbury,/en/matches/88e53add/Everton-Crystal-Palace-October-5-2025-Premier-League,,88e53add
+ENG-Premier League,2526,2025-10-05 Newcastle Utd-Nott'ham Forest,7,Sun,2025-10-05,14:00,Newcastle Utd,3.2,2–0,0.2,Nott'ham Forest,52189,St James' Park,Peter Bankes,/en/matches/e33f1657/Newcastle-United-Nottingham-Forest-October-5-2025-Premier-League,,e33f1657
+ENG-Premier League,2526,2025-10-05 Wolves-Brighton,7,Sun,2025-10-05,14:00,Wolves,0.6,1–1,0.9,Brighton,29504,Molineux Stadium,Jarred Gillett,/en/matches/1314f9fd/Wolverhampton-Wanderers-Brighton-and-Hove-Albion-October-5-2025-Premier-League,,1314f9fd
+ENG-Premier League,2526,2025-10-18 Brighton-Newcastle Utd,8,Sat,2025-10-18,15:00,Brighton,0.9,2–1,1.4,Newcastle Utd,31620,The American Express Stadium,Craig Pawson,/en/matches/7c25388b/Brighton-and-Hove-Albion-Newcastle-United-October-18-2025-Premier-League,,7c25388b
+ENG-Premier League,2526,2025-10-18 Burnley-Leeds United,8,Sat,2025-10-18,15:00,Burnley,0.5,2–0,2.4,Leeds United,21646,Turf Moor,Tim Robinson,/en/matches/a31356f3/Burnley-Leeds-United-October-18-2025-Premier-League,,a31356f3
+ENG-Premier League,2526,2025-10-18 Crystal Palace-Bournemouth,8,Sat,2025-10-18,15:00,Crystal Palace,4.4,3–3,2.0,Bournemouth,25125,Selhurst Park,Jarred Gillett,/en/matches/7a0ab06b/Crystal-Palace-Bournemouth-October-18-2025-Premier-League,,7a0ab06b
+ENG-Premier League,2526,2025-10-18 Fulham-Arsenal,8,Sat,2025-10-18,17:30,Fulham,0.4,0–1,1.8,Arsenal,27736,Craven Cottage,Anthony Taylor,/en/matches/94eefc1d/Fulham-Arsenal-October-18-2025-Premier-League,,94eefc1d
+ENG-Premier League,2526,2025-10-18 Manchester City-Everton,8,Sat,2025-10-18,15:00,Manchester City,2.3,2–0,1.1,Everton,52498,Etihad Stadium,Tony Harrington,/en/matches/1340e41a/Manchester-City-Everton-October-18-2025-Premier-League,,1340e41a
+ENG-Premier League,2526,2025-10-18 Nott'ham Forest-Chelsea,8,Sat,2025-10-18,12:30,Nott'ham Forest,2.2,0–3,1.7,Chelsea,30495,The City Ground,Chris Kavanagh,/en/matches/b3ac7e40/Nottingham-Forest-Chelsea-October-18-2025-Premier-League,,b3ac7e40
+ENG-Premier League,2526,2025-10-18 Sunderland-Wolves,8,Sat,2025-10-18,15:00,Sunderland,0.6,2–0,0.8,Wolves,46578,Stadium of Light,Robert Jones,/en/matches/fe212874/Sunderland-Wolverhampton-Wanderers-October-18-2025-Premier-League,,fe212874
+ENG-Premier League,2526,2025-10-19 Liverpool-Manchester Utd,8,Sun,2025-10-19,16:30,Liverpool,2.6,1–2,1.3,Manchester Utd,60337,Anfield,Michael Oliver,/en/matches/cbec79a5/North-West-Derby-Liverpool-Manchester-United-October-19-2025-Premier-League,,cbec79a5
+ENG-Premier League,2526,2025-10-19 Tottenham-Aston Villa,8,Sun,2025-10-19,14:00,Tottenham,0.9,1–2,0.3,Aston Villa,61291,Tottenham Hotspur Stadium,Simon Hooper,/en/matches/810c0cb9/Tottenham-Hotspur-Aston-Villa-October-19-2025-Premier-League,,810c0cb9
+ENG-Premier League,2526,2025-10-20 West Ham-Brentford,8,Mon,2025-10-20,20:00,West Ham,0.4,0–2,2.3,Brentford,,London Stadium,Andy Madley,/en/matches/3322a47b/West-Ham-United-Brentford-October-20-2025-Premier-League,,3322a47b
+ENG-Premier League,2526,2025-10-24 Leeds United-West Ham,9,Fri,2025-10-24,20:00,Leeds United,,,,West Ham,,Elland Road,,,,
+ENG-Premier League,2526,2025-10-25 Brentford-Liverpool,9,Sat,2025-10-25,20:00,Brentford,,,,Liverpool,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2025-10-25 Chelsea-Sunderland,9,Sat,2025-10-25,15:00,Chelsea,,,,Sunderland,,Stamford Bridge,,,,
+ENG-Premier League,2526,2025-10-25 Manchester Utd-Brighton,9,Sat,2025-10-25,17:30,Manchester Utd,,,,Brighton,,Old Trafford,,,,
+ENG-Premier League,2526,2025-10-25 Newcastle Utd-Fulham,9,Sat,2025-10-25,15:00,Newcastle Utd,,,,Fulham,,St James' Park,,,,
+ENG-Premier League,2526,2025-10-26 Arsenal-Crystal Palace,9,Sun,2025-10-26,14:00,Arsenal,,,,Crystal Palace,,Emirates Stadium,,,,
+ENG-Premier League,2526,2025-10-26 Aston Villa-Manchester City,9,Sun,2025-10-26,14:00,Aston Villa,,,,Manchester City,,Villa Park,,,,
+ENG-Premier League,2526,2025-10-26 Bournemouth-Nott'ham Forest,9,Sun,2025-10-26,14:00,Bournemouth,,,,Nott'ham Forest,,Vitality Stadium,,,,
+ENG-Premier League,2526,2025-10-26 Everton-Tottenham,9,Sun,2025-10-26,16:30,Everton,,,,Tottenham,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2025-10-26 Wolves-Burnley,9,Sun,2025-10-26,14:00,Wolves,,,,Burnley,,Molineux Stadium,,,,
+ENG-Premier League,2526,2025-11-01 Brighton-Leeds United,10,Sat,2025-11-01,15:00,Brighton,,,,Leeds United,,The American Express Stadium,,,,
+ENG-Premier League,2526,2025-11-01 Burnley-Arsenal,10,Sat,2025-11-01,15:00,Burnley,,,,Arsenal,,Turf Moor,,,,
+ENG-Premier League,2526,2025-11-01 Crystal Palace-Brentford,10,Sat,2025-11-01,15:00,Crystal Palace,,,,Brentford,,Selhurst Park,,,,
+ENG-Premier League,2526,2025-11-01 Fulham-Wolves,10,Sat,2025-11-01,15:00,Fulham,,,,Wolves,,Craven Cottage,,,,
+ENG-Premier League,2526,2025-11-01 Liverpool-Aston Villa,10,Sat,2025-11-01,20:00,Liverpool,,,,Aston Villa,,Anfield,,,,
+ENG-Premier League,2526,2025-11-01 Nott'ham Forest-Manchester Utd,10,Sat,2025-11-01,15:00,Nott'ham Forest,,,,Manchester Utd,,The City Ground,,,,
+ENG-Premier League,2526,2025-11-01 Tottenham-Chelsea,10,Sat,2025-11-01,17:30,Tottenham,,,,Chelsea,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2025-11-02 Manchester City-Bournemouth,10,Sun,2025-11-02,16:30,Manchester City,,,,Bournemouth,,Etihad Stadium,,,,
+ENG-Premier League,2526,2025-11-02 West Ham-Newcastle Utd,10,Sun,2025-11-02,14:00,West Ham,,,,Newcastle Utd,,London Stadium,,,,
+ENG-Premier League,2526,2025-11-03 Sunderland-Everton,10,Mon,2025-11-03,20:00,Sunderland,,,,Everton,,Stadium of Light,,,,
+ENG-Premier League,2526,2025-11-08 Chelsea-Wolves,11,Sat,2025-11-08,20:00,Chelsea,,,,Wolves,,Stamford Bridge,,,,
+ENG-Premier League,2526,2025-11-08 Everton-Fulham,11,Sat,2025-11-08,15:00,Everton,,,,Fulham,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2025-11-08 Sunderland-Arsenal,11,Sat,2025-11-08,17:30,Sunderland,,,,Arsenal,,Stadium of Light,,,,
+ENG-Premier League,2526,2025-11-08 Tottenham-Manchester Utd,11,Sat,2025-11-08,12:30,Tottenham,,,,Manchester Utd,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2025-11-08 West Ham-Burnley,11,Sat,2025-11-08,15:00,West Ham,,,,Burnley,,London Stadium,,,,
+ENG-Premier League,2526,2025-11-09 Aston Villa-Bournemouth,11,Sun,2025-11-09,14:00,Aston Villa,,,,Bournemouth,,Villa Park,,,,
+ENG-Premier League,2526,2025-11-09 Brentford-Newcastle Utd,11,Sun,2025-11-09,14:00,Brentford,,,,Newcastle Utd,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2025-11-09 Crystal Palace-Brighton,11,Sun,2025-11-09,14:00,Crystal Palace,,,,Brighton,,Selhurst Park,,,,
+ENG-Premier League,2526,2025-11-09 Manchester City-Liverpool,11,Sun,2025-11-09,16:30,Manchester City,,,,Liverpool,,Etihad Stadium,,,,
+ENG-Premier League,2526,2025-11-09 Nott'ham Forest-Leeds United,11,Sun,2025-11-09,14:00,Nott'ham Forest,,,,Leeds United,,The City Ground,,,,
+ENG-Premier League,2526,2025-11-22 Bournemouth-West Ham,12,Sat,2025-11-22,15:00,Bournemouth,,,,West Ham,,Vitality Stadium,,,,
+ENG-Premier League,2526,2025-11-22 Brighton-Brentford,12,Sat,2025-11-22,15:00,Brighton,,,,Brentford,,The American Express Stadium,,,,
+ENG-Premier League,2526,2025-11-22 Burnley-Chelsea,12,Sat,2025-11-22,12:30,Burnley,,,,Chelsea,,Turf Moor,,,,
+ENG-Premier League,2526,2025-11-22 Fulham-Sunderland,12,Sat,2025-11-22,15:00,Fulham,,,,Sunderland,,Craven Cottage,,,,
+ENG-Premier League,2526,2025-11-22 Liverpool-Nott'ham Forest,12,Sat,2025-11-22,15:00,Liverpool,,,,Nott'ham Forest,,Anfield,,,,
+ENG-Premier League,2526,2025-11-22 Newcastle Utd-Manchester City,12,Sat,2025-11-22,17:30,Newcastle Utd,,,,Manchester City,,St James' Park,,,,
+ENG-Premier League,2526,2025-11-22 Wolves-Crystal Palace,12,Sat,2025-11-22,15:00,Wolves,,,,Crystal Palace,,Molineux Stadium,,,,
+ENG-Premier League,2526,2025-11-23 Arsenal-Tottenham,12,Sun,2025-11-23,16:30,Arsenal,,,,Tottenham,,Emirates Stadium,,,,
+ENG-Premier League,2526,2025-11-23 Leeds United-Aston Villa,12,Sun,2025-11-23,14:00,Leeds United,,,,Aston Villa,,Elland Road,,,,
+ENG-Premier League,2526,2025-11-24 Manchester Utd-Everton,12,Mon,2025-11-24,20:00,Manchester Utd,,,,Everton,,Old Trafford,,,,
+ENG-Premier League,2526,2025-11-29 Brentford-Burnley,13,Sat,2025-11-29,15:00,Brentford,,,,Burnley,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2025-11-29 Everton-Newcastle Utd,13,Sat,2025-11-29,17:30,Everton,,,,Newcastle Utd,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2025-11-29 Manchester City-Leeds United,13,Sat,2025-11-29,15:00,Manchester City,,,,Leeds United,,Etihad Stadium,,,,
+ENG-Premier League,2526,2025-11-29 Sunderland-Bournemouth,13,Sat,2025-11-29,15:00,Sunderland,,,,Bournemouth,,Stadium of Light,,,,
+ENG-Premier League,2526,2025-11-29 Tottenham-Fulham,13,Sat,2025-11-29,20:00,Tottenham,,,,Fulham,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2025-11-30 Aston Villa-Wolves,13,Sun,2025-11-30,14:05,Aston Villa,,,,Wolves,,Villa Park,,,,
+ENG-Premier League,2526,2025-11-30 Chelsea-Arsenal,13,Sun,2025-11-30,16:30,Chelsea,,,,Arsenal,,Stamford Bridge,,,,
+ENG-Premier League,2526,2025-11-30 Crystal Palace-Manchester Utd,13,Sun,2025-11-30,12:00,Crystal Palace,,,,Manchester Utd,,Selhurst Park,,,,
+ENG-Premier League,2526,2025-11-30 Nott'ham Forest-Brighton,13,Sun,2025-11-30,14:05,Nott'ham Forest,,,,Brighton,,The City Ground,,,,
+ENG-Premier League,2526,2025-11-30 West Ham-Liverpool,13,Sun,2025-11-30,14:05,West Ham,,,,Liverpool,,London Stadium,,,,
+ENG-Premier League,2526,2025-12-02 Bournemouth-Everton,14,Tue,2025-12-02,19:30,Bournemouth,,,,Everton,,Vitality Stadium,,,,
+ENG-Premier League,2526,2025-12-02 Fulham-Manchester City,14,Tue,2025-12-02,19:30,Fulham,,,,Manchester City,,Craven Cottage,,,,
+ENG-Premier League,2526,2025-12-02 Newcastle Utd-Tottenham,14,Tue,2025-12-02,20:15,Newcastle Utd,,,,Tottenham,,St James' Park,,,,
+ENG-Premier League,2526,2025-12-03 Arsenal-Brentford,14,Wed,2025-12-03,19:30,Arsenal,,,,Brentford,,Emirates Stadium,,,,
+ENG-Premier League,2526,2025-12-03 Brighton-Aston Villa,14,Wed,2025-12-03,19:30,Brighton,,,,Aston Villa,,The American Express Stadium,,,,
+ENG-Premier League,2526,2025-12-03 Burnley-Crystal Palace,14,Wed,2025-12-03,19:30,Burnley,,,,Crystal Palace,,Turf Moor,,,,
+ENG-Premier League,2526,2025-12-03 Leeds United-Chelsea,14,Wed,2025-12-03,20:15,Leeds United,,,,Chelsea,,Elland Road,,,,
+ENG-Premier League,2526,2025-12-03 Liverpool-Sunderland,14,Wed,2025-12-03,20:15,Liverpool,,,,Sunderland,,Anfield,,,,
+ENG-Premier League,2526,2025-12-03 Wolves-Nott'ham Forest,14,Wed,2025-12-03,19:30,Wolves,,,,Nott'ham Forest,,Molineux Stadium,,,,
+ENG-Premier League,2526,2025-12-04 Manchester Utd-West Ham,14,Thu,2025-12-04,20:00,Manchester Utd,,,,West Ham,,Old Trafford,,,,
+ENG-Premier League,2526,2025-12-06 Aston Villa-Arsenal,15,Sat,2025-12-06,12:30,Aston Villa,,,,Arsenal,,Villa Park,,,,
+ENG-Premier League,2526,2025-12-06 Bournemouth-Chelsea,15,Sat,2025-12-06,15:00,Bournemouth,,,,Chelsea,,Vitality Stadium,,,,
+ENG-Premier League,2526,2025-12-06 Everton-Nott'ham Forest,15,Sat,2025-12-06,15:00,Everton,,,,Nott'ham Forest,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2025-12-06 Leeds United-Liverpool,15,Sat,2025-12-06,17:30,Leeds United,,,,Liverpool,,Elland Road,,,,
+ENG-Premier League,2526,2025-12-06 Manchester City-Sunderland,15,Sat,2025-12-06,15:00,Manchester City,,,,Sunderland,,Etihad Stadium,,,,
+ENG-Premier League,2526,2025-12-06 Newcastle Utd-Burnley,15,Sat,2025-12-06,15:00,Newcastle Utd,,,,Burnley,,St James' Park,,,,
+ENG-Premier League,2526,2025-12-06 Tottenham-Brentford,15,Sat,2025-12-06,15:00,Tottenham,,,,Brentford,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2025-12-07 Brighton-West Ham,15,Sun,2025-12-07,14:00,Brighton,,,,West Ham,,The American Express Stadium,,,,
+ENG-Premier League,2526,2025-12-07 Fulham-Crystal Palace,15,Sun,2025-12-07,16:30,Fulham,,,,Crystal Palace,,Craven Cottage,,,,
+ENG-Premier League,2526,2025-12-08 Wolves-Manchester Utd,15,Mon,2025-12-08,20:00,Wolves,,,,Manchester Utd,,Molineux Stadium,,,,
+ENG-Premier League,2526,2025-12-13 Arsenal-Wolves,16,Sat,2025-12-13,20:00,Arsenal,,,,Wolves,,Emirates Stadium,,,,
+ENG-Premier League,2526,2025-12-13 Burnley-Fulham,16,Sat,2025-12-13,17:30,Burnley,,,,Fulham,,Turf Moor,,,,
+ENG-Premier League,2526,2025-12-13 Chelsea-Everton,16,Sat,2025-12-13,15:00,Chelsea,,,,Everton,,Stamford Bridge,,,,
+ENG-Premier League,2526,2025-12-13 Liverpool-Brighton,16,Sat,2025-12-13,15:00,Liverpool,,,,Brighton,,Anfield,,,,
+ENG-Premier League,2526,2025-12-14 Brentford-Leeds United,16,Sun,2025-12-14,16:30,Brentford,,,,Leeds United,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2025-12-14 Crystal Palace-Manchester City,16,Sun,2025-12-14,14:00,Crystal Palace,,,,Manchester City,,Selhurst Park,,,,
+ENG-Premier League,2526,2025-12-14 Nott'ham Forest-Tottenham,16,Sun,2025-12-14,14:00,Nott'ham Forest,,,,Tottenham,,The City Ground,,,,
+ENG-Premier League,2526,2025-12-14 Sunderland-Newcastle Utd,16,Sun,2025-12-14,14:00,Sunderland,,,,Newcastle Utd,,Stadium of Light,,,,
+ENG-Premier League,2526,2025-12-14 West Ham-Aston Villa,16,Sun,2025-12-14,14:00,West Ham,,,,Aston Villa,,London Stadium,,,,
+ENG-Premier League,2526,2025-12-15 Manchester Utd-Bournemouth,16,Mon,2025-12-15,20:00,Manchester Utd,,,,Bournemouth,,Old Trafford,,,,
+ENG-Premier League,2526,2025-12-20 Bournemouth-Burnley,17,Sat,2025-12-20,15:00,Bournemouth,,,,Burnley,,Vitality Stadium,,,,
+ENG-Premier League,2526,2025-12-20 Brighton-Sunderland,17,Sat,2025-12-20,15:00,Brighton,,,,Sunderland,,The American Express Stadium,,,,
+ENG-Premier League,2526,2025-12-20 Manchester City-West Ham,17,Sat,2025-12-20,15:00,Manchester City,,,,West Ham,,Etihad Stadium,,,,
+ENG-Premier League,2526,2025-12-20 Newcastle Utd-Chelsea,17,Sat,2025-12-20,12:30,Newcastle Utd,,,,Chelsea,,St James' Park,,,,
+ENG-Premier League,2526,2025-12-20 Tottenham-Liverpool,17,Sat,2025-12-20,17:30,Tottenham,,,,Liverpool,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2025-12-20 Wolves-Brentford,17,Sat,2025-12-20,15:00,Wolves,,,,Brentford,,Molineux Stadium,,,,
+ENG-Premier League,2526,2025-12-21 Aston Villa-Manchester Utd,17,Sun,2025-12-21,16:30,Aston Villa,,,,Manchester Utd,,Villa Park,,,,
+ENG-Premier League,2526,2025-12-21 Everton-Arsenal,17,Sun,2025-12-21,14:00,Everton,,,,Arsenal,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2025-12-21 Leeds United-Crystal Palace,17,Sun,2025-12-21,14:00,Leeds United,,,,Crystal Palace,,Elland Road,,,,
+ENG-Premier League,2526,2025-12-22 Fulham-Nott'ham Forest,17,Mon,2025-12-22,20:00,Fulham,,,,Nott'ham Forest,,Craven Cottage,,,,
+ENG-Premier League,2526,2025-12-27 Arsenal-Brighton,18,Sat,2025-12-27,15:00,Arsenal,,,,Brighton,,Emirates Stadium,,,,
+ENG-Premier League,2526,2025-12-27 Brentford-Bournemouth,18,Sat,2025-12-27,15:00,Brentford,,,,Bournemouth,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2025-12-27 Burnley-Everton,18,Sat,2025-12-27,15:00,Burnley,,,,Everton,,Turf Moor,,,,
+ENG-Premier League,2526,2025-12-27 Chelsea-Aston Villa,18,Sat,2025-12-27,15:00,Chelsea,,,,Aston Villa,,Stamford Bridge,,,,
+ENG-Premier League,2526,2025-12-27 Crystal Palace-Tottenham,18,Sat,2025-12-27,15:00,Crystal Palace,,,,Tottenham,,Selhurst Park,,,,
+ENG-Premier League,2526,2025-12-27 Liverpool-Wolves,18,Sat,2025-12-27,15:00,Liverpool,,,,Wolves,,Anfield,,,,
+ENG-Premier League,2526,2025-12-27 Manchester Utd-Newcastle Utd,18,Sat,2025-12-27,15:00,Manchester Utd,,,,Newcastle Utd,,Old Trafford,,,,
+ENG-Premier League,2526,2025-12-27 Nott'ham Forest-Manchester City,18,Sat,2025-12-27,15:00,Nott'ham Forest,,,,Manchester City,,The City Ground,,,,
+ENG-Premier League,2526,2025-12-27 Sunderland-Leeds United,18,Sat,2025-12-27,15:00,Sunderland,,,,Leeds United,,Stadium of Light,,,,
+ENG-Premier League,2526,2025-12-27 West Ham-Fulham,18,Sat,2025-12-27,15:00,West Ham,,,,Fulham,,London Stadium,,,,
+ENG-Premier League,2526,2025-12-30 Arsenal-Aston Villa,19,Tue,2025-12-30,20:00,Arsenal,,,,Aston Villa,,Emirates Stadium,,,,
+ENG-Premier League,2526,2025-12-30 Brentford-Tottenham,19,Tue,2025-12-30,20:00,Brentford,,,,Tottenham,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2025-12-30 Burnley-Newcastle Utd,19,Tue,2025-12-30,20:00,Burnley,,,,Newcastle Utd,,Turf Moor,,,,
+ENG-Premier League,2526,2025-12-30 Chelsea-Bournemouth,19,Tue,2025-12-30,20:00,Chelsea,,,,Bournemouth,,Stamford Bridge,,,,
+ENG-Premier League,2526,2025-12-30 Crystal Palace-Fulham,19,Tue,2025-12-30,20:00,Crystal Palace,,,,Fulham,,Selhurst Park,,,,
+ENG-Premier League,2526,2025-12-30 Liverpool-Leeds United,19,Tue,2025-12-30,20:00,Liverpool,,,,Leeds United,,Anfield,,,,
+ENG-Premier League,2526,2025-12-30 Manchester Utd-Wolves,19,Tue,2025-12-30,20:00,Manchester Utd,,,,Wolves,,Old Trafford,,,,
+ENG-Premier League,2526,2025-12-30 Nott'ham Forest-Everton,19,Tue,2025-12-30,20:00,Nott'ham Forest,,,,Everton,,The City Ground,,,,
+ENG-Premier League,2526,2025-12-30 Sunderland-Manchester City,19,Tue,2025-12-30,20:00,Sunderland,,,,Manchester City,,Stadium of Light,,,,
+ENG-Premier League,2526,2025-12-30 West Ham-Brighton,19,Tue,2025-12-30,20:00,West Ham,,,,Brighton,,London Stadium,,,,
+ENG-Premier League,2526,2026-01-03 Aston Villa-Nott'ham Forest,20,Sat,2026-01-03,15:00,Aston Villa,,,,Nott'ham Forest,,Villa Park,,,,
+ENG-Premier League,2526,2026-01-03 Bournemouth-Arsenal,20,Sat,2026-01-03,15:00,Bournemouth,,,,Arsenal,,Vitality Stadium,,,,
+ENG-Premier League,2526,2026-01-03 Brighton-Burnley,20,Sat,2026-01-03,15:00,Brighton,,,,Burnley,,The American Express Stadium,,,,
+ENG-Premier League,2526,2026-01-03 Everton-Brentford,20,Sat,2026-01-03,15:00,Everton,,,,Brentford,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2026-01-03 Fulham-Liverpool,20,Sat,2026-01-03,15:00,Fulham,,,,Liverpool,,Craven Cottage,,,,
+ENG-Premier League,2526,2026-01-03 Leeds United-Manchester Utd,20,Sat,2026-01-03,15:00,Leeds United,,,,Manchester Utd,,Elland Road,,,,
+ENG-Premier League,2526,2026-01-03 Manchester City-Chelsea,20,Sat,2026-01-03,15:00,Manchester City,,,,Chelsea,,Etihad Stadium,,,,
+ENG-Premier League,2526,2026-01-03 Newcastle Utd-Crystal Palace,20,Sat,2026-01-03,15:00,Newcastle Utd,,,,Crystal Palace,,St James' Park,,,,
+ENG-Premier League,2526,2026-01-03 Tottenham-Sunderland,20,Sat,2026-01-03,15:00,Tottenham,,,,Sunderland,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2026-01-03 Wolves-West Ham,20,Sat,2026-01-03,15:00,Wolves,,,,West Ham,,Molineux Stadium,,,,
+ENG-Premier League,2526,2026-01-07 Arsenal-Liverpool,21,Wed,2026-01-07,20:00,Arsenal,,,,Liverpool,,Emirates Stadium,,,,
+ENG-Premier League,2526,2026-01-07 Bournemouth-Tottenham,21,Wed,2026-01-07,20:00,Bournemouth,,,,Tottenham,,Vitality Stadium,,,,
+ENG-Premier League,2526,2026-01-07 Brentford-Sunderland,21,Wed,2026-01-07,20:00,Brentford,,,,Sunderland,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2026-01-07 Burnley-Manchester Utd,21,Wed,2026-01-07,20:00,Burnley,,,,Manchester Utd,,Turf Moor,,,,
+ENG-Premier League,2526,2026-01-07 Crystal Palace-Aston Villa,21,Wed,2026-01-07,20:00,Crystal Palace,,,,Aston Villa,,Selhurst Park,,,,
+ENG-Premier League,2526,2026-01-07 Everton-Wolves,21,Wed,2026-01-07,20:00,Everton,,,,Wolves,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2026-01-07 Fulham-Chelsea,21,Wed,2026-01-07,20:00,Fulham,,,,Chelsea,,Craven Cottage,,,,
+ENG-Premier League,2526,2026-01-07 Manchester City-Brighton,21,Wed,2026-01-07,20:00,Manchester City,,,,Brighton,,Etihad Stadium,,,,
+ENG-Premier League,2526,2026-01-07 Newcastle Utd-Leeds United,21,Wed,2026-01-07,20:00,Newcastle Utd,,,,Leeds United,,St James' Park,,,,
+ENG-Premier League,2526,2026-01-07 West Ham-Nott'ham Forest,21,Wed,2026-01-07,20:00,West Ham,,,,Nott'ham Forest,,London Stadium,,,,
+ENG-Premier League,2526,2026-01-17 Aston Villa-Everton,22,Sat,2026-01-17,15:00,Aston Villa,,,,Everton,,Villa Park,,,,
+ENG-Premier League,2526,2026-01-17 Brighton-Bournemouth,22,Sat,2026-01-17,15:00,Brighton,,,,Bournemouth,,The American Express Stadium,,,,
+ENG-Premier League,2526,2026-01-17 Chelsea-Brentford,22,Sat,2026-01-17,15:00,Chelsea,,,,Brentford,,Stamford Bridge,,,,
+ENG-Premier League,2526,2026-01-17 Leeds United-Fulham,22,Sat,2026-01-17,15:00,Leeds United,,,,Fulham,,Elland Road,,,,
+ENG-Premier League,2526,2026-01-17 Liverpool-Burnley,22,Sat,2026-01-17,15:00,Liverpool,,,,Burnley,,Anfield,,,,
+ENG-Premier League,2526,2026-01-17 Manchester Utd-Manchester City,22,Sat,2026-01-17,15:00,Manchester Utd,,,,Manchester City,,Old Trafford,,,,
+ENG-Premier League,2526,2026-01-17 Nott'ham Forest-Arsenal,22,Sat,2026-01-17,15:00,Nott'ham Forest,,,,Arsenal,,The City Ground,,,,
+ENG-Premier League,2526,2026-01-17 Sunderland-Crystal Palace,22,Sat,2026-01-17,15:00,Sunderland,,,,Crystal Palace,,Stadium of Light,,,,
+ENG-Premier League,2526,2026-01-17 Tottenham-West Ham,22,Sat,2026-01-17,15:00,Tottenham,,,,West Ham,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2026-01-17 Wolves-Newcastle Utd,22,Sat,2026-01-17,15:00,Wolves,,,,Newcastle Utd,,Molineux Stadium,,,,
+ENG-Premier League,2526,2026-01-24 Arsenal-Manchester Utd,23,Sat,2026-01-24,15:00,Arsenal,,,,Manchester Utd,,Emirates Stadium,,,,
+ENG-Premier League,2526,2026-01-24 Bournemouth-Liverpool,23,Sat,2026-01-24,15:00,Bournemouth,,,,Liverpool,,Vitality Stadium,,,,
+ENG-Premier League,2526,2026-01-24 Brentford-Nott'ham Forest,23,Sat,2026-01-24,15:00,Brentford,,,,Nott'ham Forest,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2026-01-24 Burnley-Tottenham,23,Sat,2026-01-24,15:00,Burnley,,,,Tottenham,,Turf Moor,,,,
+ENG-Premier League,2526,2026-01-24 Crystal Palace-Chelsea,23,Sat,2026-01-24,15:00,Crystal Palace,,,,Chelsea,,Selhurst Park,,,,
+ENG-Premier League,2526,2026-01-24 Everton-Leeds United,23,Sat,2026-01-24,15:00,Everton,,,,Leeds United,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2026-01-24 Fulham-Brighton,23,Sat,2026-01-24,15:00,Fulham,,,,Brighton,,Craven Cottage,,,,
+ENG-Premier League,2526,2026-01-24 Manchester City-Wolves,23,Sat,2026-01-24,15:00,Manchester City,,,,Wolves,,Etihad Stadium,,,,
+ENG-Premier League,2526,2026-01-24 Newcastle Utd-Aston Villa,23,Sat,2026-01-24,15:00,Newcastle Utd,,,,Aston Villa,,St James' Park,,,,
+ENG-Premier League,2526,2026-01-24 West Ham-Sunderland,23,Sat,2026-01-24,15:00,West Ham,,,,Sunderland,,London Stadium,,,,
+ENG-Premier League,2526,2026-01-31 Aston Villa-Brentford,24,Sat,2026-01-31,15:00,Aston Villa,,,,Brentford,,Villa Park,,,,
+ENG-Premier League,2526,2026-01-31 Brighton-Everton,24,Sat,2026-01-31,15:00,Brighton,,,,Everton,,The American Express Stadium,,,,
+ENG-Premier League,2526,2026-01-31 Chelsea-West Ham,24,Sat,2026-01-31,15:00,Chelsea,,,,West Ham,,Stamford Bridge,,,,
+ENG-Premier League,2526,2026-01-31 Leeds United-Arsenal,24,Sat,2026-01-31,15:00,Leeds United,,,,Arsenal,,Elland Road,,,,
+ENG-Premier League,2526,2026-01-31 Liverpool-Newcastle Utd,24,Sat,2026-01-31,15:00,Liverpool,,,,Newcastle Utd,,Anfield,,,,
+ENG-Premier League,2526,2026-01-31 Manchester Utd-Fulham,24,Sat,2026-01-31,15:00,Manchester Utd,,,,Fulham,,Old Trafford,,,,
+ENG-Premier League,2526,2026-01-31 Nott'ham Forest-Crystal Palace,24,Sat,2026-01-31,15:00,Nott'ham Forest,,,,Crystal Palace,,The City Ground,,,,
+ENG-Premier League,2526,2026-01-31 Sunderland-Burnley,24,Sat,2026-01-31,15:00,Sunderland,,,,Burnley,,Stadium of Light,,,,
+ENG-Premier League,2526,2026-01-31 Tottenham-Manchester City,24,Sat,2026-01-31,15:00,Tottenham,,,,Manchester City,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2026-01-31 Wolves-Bournemouth,24,Sat,2026-01-31,15:00,Wolves,,,,Bournemouth,,Molineux Stadium,,,,
+ENG-Premier League,2526,2026-02-07 Arsenal-Sunderland,25,Sat,2026-02-07,15:00,Arsenal,,,,Sunderland,,Emirates Stadium,,,,
+ENG-Premier League,2526,2026-02-07 Bournemouth-Aston Villa,25,Sat,2026-02-07,15:00,Bournemouth,,,,Aston Villa,,Vitality Stadium,,,,
+ENG-Premier League,2526,2026-02-07 Brighton-Crystal Palace,25,Sat,2026-02-07,15:00,Brighton,,,,Crystal Palace,,The American Express Stadium,,,,
+ENG-Premier League,2526,2026-02-07 Burnley-West Ham,25,Sat,2026-02-07,15:00,Burnley,,,,West Ham,,Turf Moor,,,,
+ENG-Premier League,2526,2026-02-07 Fulham-Everton,25,Sat,2026-02-07,15:00,Fulham,,,,Everton,,Craven Cottage,,,,
+ENG-Premier League,2526,2026-02-07 Leeds United-Nott'ham Forest,25,Sat,2026-02-07,15:00,Leeds United,,,,Nott'ham Forest,,Elland Road,,,,
+ENG-Premier League,2526,2026-02-07 Liverpool-Manchester City,25,Sat,2026-02-07,15:00,Liverpool,,,,Manchester City,,Anfield,,,,
+ENG-Premier League,2526,2026-02-07 Manchester Utd-Tottenham,25,Sat,2026-02-07,15:00,Manchester Utd,,,,Tottenham,,Old Trafford,,,,
+ENG-Premier League,2526,2026-02-07 Newcastle Utd-Brentford,25,Sat,2026-02-07,15:00,Newcastle Utd,,,,Brentford,,St James' Park,,,,
+ENG-Premier League,2526,2026-02-07 Wolves-Chelsea,25,Sat,2026-02-07,15:00,Wolves,,,,Chelsea,,Molineux Stadium,,,,
+ENG-Premier League,2526,2026-02-11 Aston Villa-Brighton,26,Wed,2026-02-11,20:00,Aston Villa,,,,Brighton,,Villa Park,,,,
+ENG-Premier League,2526,2026-02-11 Brentford-Arsenal,26,Wed,2026-02-11,20:00,Brentford,,,,Arsenal,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2026-02-11 Chelsea-Leeds United,26,Wed,2026-02-11,20:00,Chelsea,,,,Leeds United,,Stamford Bridge,,,,
+ENG-Premier League,2526,2026-02-11 Crystal Palace-Burnley,26,Wed,2026-02-11,20:00,Crystal Palace,,,,Burnley,,Selhurst Park,,,,
+ENG-Premier League,2526,2026-02-11 Everton-Bournemouth,26,Wed,2026-02-11,20:00,Everton,,,,Bournemouth,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2026-02-11 Manchester City-Fulham,26,Wed,2026-02-11,20:00,Manchester City,,,,Fulham,,Etihad Stadium,,,,
+ENG-Premier League,2526,2026-02-11 Nott'ham Forest-Wolves,26,Wed,2026-02-11,20:00,Nott'ham Forest,,,,Wolves,,The City Ground,,,,
+ENG-Premier League,2526,2026-02-11 Sunderland-Liverpool,26,Wed,2026-02-11,20:00,Sunderland,,,,Liverpool,,Stadium of Light,,,,
+ENG-Premier League,2526,2026-02-11 Tottenham-Newcastle Utd,26,Wed,2026-02-11,20:00,Tottenham,,,,Newcastle Utd,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2026-02-11 West Ham-Manchester Utd,26,Wed,2026-02-11,20:00,West Ham,,,,Manchester Utd,,London Stadium,,,,
+ENG-Premier League,2526,2026-02-21 Aston Villa-Leeds United,27,Sat,2026-02-21,15:00,Aston Villa,,,,Leeds United,,Villa Park,,,,
+ENG-Premier League,2526,2026-02-21 Brentford-Brighton,27,Sat,2026-02-21,15:00,Brentford,,,,Brighton,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2026-02-21 Chelsea-Burnley,27,Sat,2026-02-21,15:00,Chelsea,,,,Burnley,,Stamford Bridge,,,,
+ENG-Premier League,2526,2026-02-21 Crystal Palace-Wolves,27,Sat,2026-02-21,15:00,Crystal Palace,,,,Wolves,,Selhurst Park,,,,
+ENG-Premier League,2526,2026-02-21 Everton-Manchester Utd,27,Sat,2026-02-21,15:00,Everton,,,,Manchester Utd,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2026-02-21 Manchester City-Newcastle Utd,27,Sat,2026-02-21,15:00,Manchester City,,,,Newcastle Utd,,Etihad Stadium,,,,
+ENG-Premier League,2526,2026-02-21 Nott'ham Forest-Liverpool,27,Sat,2026-02-21,15:00,Nott'ham Forest,,,,Liverpool,,The City Ground,,,,
+ENG-Premier League,2526,2026-02-21 Sunderland-Fulham,27,Sat,2026-02-21,15:00,Sunderland,,,,Fulham,,Stadium of Light,,,,
+ENG-Premier League,2526,2026-02-21 Tottenham-Arsenal,27,Sat,2026-02-21,15:00,Tottenham,,,,Arsenal,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2026-02-21 West Ham-Bournemouth,27,Sat,2026-02-21,15:00,West Ham,,,,Bournemouth,,London Stadium,,,,
+ENG-Premier League,2526,2026-02-28 Arsenal-Chelsea,28,Sat,2026-02-28,15:00,Arsenal,,,,Chelsea,,Emirates Stadium,,,,
+ENG-Premier League,2526,2026-02-28 Bournemouth-Sunderland,28,Sat,2026-02-28,15:00,Bournemouth,,,,Sunderland,,Vitality Stadium,,,,
+ENG-Premier League,2526,2026-02-28 Brighton-Nott'ham Forest,28,Sat,2026-02-28,15:00,Brighton,,,,Nott'ham Forest,,The American Express Stadium,,,,
+ENG-Premier League,2526,2026-02-28 Burnley-Brentford,28,Sat,2026-02-28,15:00,Burnley,,,,Brentford,,Turf Moor,,,,
+ENG-Premier League,2526,2026-02-28 Fulham-Tottenham,28,Sat,2026-02-28,15:00,Fulham,,,,Tottenham,,Craven Cottage,,,,
+ENG-Premier League,2526,2026-02-28 Leeds United-Manchester City,28,Sat,2026-02-28,15:00,Leeds United,,,,Manchester City,,Elland Road,,,,
+ENG-Premier League,2526,2026-02-28 Liverpool-West Ham,28,Sat,2026-02-28,15:00,Liverpool,,,,West Ham,,Anfield,,,,
+ENG-Premier League,2526,2026-02-28 Manchester Utd-Crystal Palace,28,Sat,2026-02-28,15:00,Manchester Utd,,,,Crystal Palace,,Old Trafford,,,,
+ENG-Premier League,2526,2026-02-28 Newcastle Utd-Everton,28,Sat,2026-02-28,15:00,Newcastle Utd,,,,Everton,,St James' Park,,,,
+ENG-Premier League,2526,2026-02-28 Wolves-Aston Villa,28,Sat,2026-02-28,15:00,Wolves,,,,Aston Villa,,Molineux Stadium,,,,
+ENG-Premier League,2526,2026-03-04 Aston Villa-Chelsea,29,Wed,2026-03-04,20:00,Aston Villa,,,,Chelsea,,Villa Park,,,,
+ENG-Premier League,2526,2026-03-04 Bournemouth-Brentford,29,Wed,2026-03-04,20:00,Bournemouth,,,,Brentford,,Vitality Stadium,,,,
+ENG-Premier League,2526,2026-03-04 Brighton-Arsenal,29,Wed,2026-03-04,20:00,Brighton,,,,Arsenal,,The American Express Stadium,,,,
+ENG-Premier League,2526,2026-03-04 Everton-Burnley,29,Wed,2026-03-04,20:00,Everton,,,,Burnley,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2026-03-04 Fulham-West Ham,29,Wed,2026-03-04,20:00,Fulham,,,,West Ham,,Craven Cottage,,,,
+ENG-Premier League,2526,2026-03-04 Leeds United-Sunderland,29,Wed,2026-03-04,20:00,Leeds United,,,,Sunderland,,Elland Road,,,,
+ENG-Premier League,2526,2026-03-04 Manchester City-Nott'ham Forest,29,Wed,2026-03-04,20:00,Manchester City,,,,Nott'ham Forest,,Etihad Stadium,,,,
+ENG-Premier League,2526,2026-03-04 Newcastle Utd-Manchester Utd,29,Wed,2026-03-04,20:00,Newcastle Utd,,,,Manchester Utd,,St James' Park,,,,
+ENG-Premier League,2526,2026-03-04 Tottenham-Crystal Palace,29,Wed,2026-03-04,20:00,Tottenham,,,,Crystal Palace,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2026-03-04 Wolves-Liverpool,29,Wed,2026-03-04,20:00,Wolves,,,,Liverpool,,Molineux Stadium,,,,
+ENG-Premier League,2526,2026-03-14 Arsenal-Everton,30,Sat,2026-03-14,15:00,Arsenal,,,,Everton,,Emirates Stadium,,,,
+ENG-Premier League,2526,2026-03-14 Brentford-Wolves,30,Sat,2026-03-14,15:00,Brentford,,,,Wolves,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2026-03-14 Burnley-Bournemouth,30,Sat,2026-03-14,15:00,Burnley,,,,Bournemouth,,Turf Moor,,,,
+ENG-Premier League,2526,2026-03-14 Chelsea-Newcastle Utd,30,Sat,2026-03-14,15:00,Chelsea,,,,Newcastle Utd,,Stamford Bridge,,,,
+ENG-Premier League,2526,2026-03-14 Crystal Palace-Leeds United,30,Sat,2026-03-14,15:00,Crystal Palace,,,,Leeds United,,Selhurst Park,,,,
+ENG-Premier League,2526,2026-03-14 Liverpool-Tottenham,30,Sat,2026-03-14,15:00,Liverpool,,,,Tottenham,,Anfield,,,,
+ENG-Premier League,2526,2026-03-14 Manchester Utd-Aston Villa,30,Sat,2026-03-14,15:00,Manchester Utd,,,,Aston Villa,,Old Trafford,,,,
+ENG-Premier League,2526,2026-03-14 Nott'ham Forest-Fulham,30,Sat,2026-03-14,15:00,Nott'ham Forest,,,,Fulham,,The City Ground,,,,
+ENG-Premier League,2526,2026-03-14 Sunderland-Brighton,30,Sat,2026-03-14,15:00,Sunderland,,,,Brighton,,Stadium of Light,,,,
+ENG-Premier League,2526,2026-03-14 West Ham-Manchester City,30,Sat,2026-03-14,15:00,West Ham,,,,Manchester City,,London Stadium,,,,
+ENG-Premier League,2526,2026-03-21 Aston Villa-West Ham,31,Sat,2026-03-21,15:00,Aston Villa,,,,West Ham,,Villa Park,,,,
+ENG-Premier League,2526,2026-03-21 Bournemouth-Manchester Utd,31,Sat,2026-03-21,15:00,Bournemouth,,,,Manchester Utd,,Vitality Stadium,,,,
+ENG-Premier League,2526,2026-03-21 Brighton-Liverpool,31,Sat,2026-03-21,15:00,Brighton,,,,Liverpool,,The American Express Stadium,,,,
+ENG-Premier League,2526,2026-03-21 Everton-Chelsea,31,Sat,2026-03-21,15:00,Everton,,,,Chelsea,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2026-03-21 Fulham-Burnley,31,Sat,2026-03-21,15:00,Fulham,,,,Burnley,,Craven Cottage,,,,
+ENG-Premier League,2526,2026-03-21 Leeds United-Brentford,31,Sat,2026-03-21,15:00,Leeds United,,,,Brentford,,Elland Road,,,,
+ENG-Premier League,2526,2026-03-21 Manchester City-Crystal Palace,31,Sat,2026-03-21,15:00,Manchester City,,,,Crystal Palace,,Etihad Stadium,,,,
+ENG-Premier League,2526,2026-03-21 Newcastle Utd-Sunderland,31,Sat,2026-03-21,15:00,Newcastle Utd,,,,Sunderland,,St James' Park,,,,
+ENG-Premier League,2526,2026-03-21 Tottenham-Nott'ham Forest,31,Sat,2026-03-21,15:00,Tottenham,,,,Nott'ham Forest,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2026-03-21 Wolves-Arsenal,31,Sat,2026-03-21,15:00,Wolves,,,,Arsenal,,Molineux Stadium,,,,
+ENG-Premier League,2526,2026-04-11 Arsenal-Bournemouth,32,Sat,2026-04-11,15:00,Arsenal,,,,Bournemouth,,Emirates Stadium,,,,
+ENG-Premier League,2526,2026-04-11 Brentford-Everton,32,Sat,2026-04-11,15:00,Brentford,,,,Everton,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2026-04-11 Burnley-Brighton,32,Sat,2026-04-11,15:00,Burnley,,,,Brighton,,Turf Moor,,,,
+ENG-Premier League,2526,2026-04-11 Chelsea-Manchester City,32,Sat,2026-04-11,15:00,Chelsea,,,,Manchester City,,Stamford Bridge,,,,
+ENG-Premier League,2526,2026-04-11 Crystal Palace-Newcastle Utd,32,Sat,2026-04-11,15:00,Crystal Palace,,,,Newcastle Utd,,Selhurst Park,,,,
+ENG-Premier League,2526,2026-04-11 Liverpool-Fulham,32,Sat,2026-04-11,15:00,Liverpool,,,,Fulham,,Anfield,,,,
+ENG-Premier League,2526,2026-04-11 Manchester Utd-Leeds United,32,Sat,2026-04-11,15:00,Manchester Utd,,,,Leeds United,,Old Trafford,,,,
+ENG-Premier League,2526,2026-04-11 Nott'ham Forest-Aston Villa,32,Sat,2026-04-11,15:00,Nott'ham Forest,,,,Aston Villa,,The City Ground,,,,
+ENG-Premier League,2526,2026-04-11 Sunderland-Tottenham,32,Sat,2026-04-11,15:00,Sunderland,,,,Tottenham,,Stadium of Light,,,,
+ENG-Premier League,2526,2026-04-11 West Ham-Wolves,32,Sat,2026-04-11,15:00,West Ham,,,,Wolves,,London Stadium,,,,
+ENG-Premier League,2526,2026-04-18 Aston Villa-Sunderland,33,Sat,2026-04-18,15:00,Aston Villa,,,,Sunderland,,Villa Park,,,,
+ENG-Premier League,2526,2026-04-18 Brentford-Fulham,33,Sat,2026-04-18,15:00,Brentford,,,,Fulham,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2026-04-18 Chelsea-Manchester Utd,33,Sat,2026-04-18,15:00,Chelsea,,,,Manchester Utd,,Stamford Bridge,,,,
+ENG-Premier League,2526,2026-04-18 Crystal Palace-West Ham,33,Sat,2026-04-18,15:00,Crystal Palace,,,,West Ham,,Selhurst Park,,,,
+ENG-Premier League,2526,2026-04-18 Everton-Liverpool,33,Sat,2026-04-18,15:00,Everton,,,,Liverpool,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2026-04-18 Leeds United-Wolves,33,Sat,2026-04-18,15:00,Leeds United,,,,Wolves,,Elland Road,,,,
+ENG-Premier League,2526,2026-04-18 Manchester City-Arsenal,33,Sat,2026-04-18,15:00,Manchester City,,,,Arsenal,,Etihad Stadium,,,,
+ENG-Premier League,2526,2026-04-18 Newcastle Utd-Bournemouth,33,Sat,2026-04-18,15:00,Newcastle Utd,,,,Bournemouth,,St James' Park,,,,
+ENG-Premier League,2526,2026-04-18 Nott'ham Forest-Burnley,33,Sat,2026-04-18,15:00,Nott'ham Forest,,,,Burnley,,The City Ground,,,,
+ENG-Premier League,2526,2026-04-18 Tottenham-Brighton,33,Sat,2026-04-18,15:00,Tottenham,,,,Brighton,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2026-04-25 Arsenal-Newcastle Utd,34,Sat,2026-04-25,15:00,Arsenal,,,,Newcastle Utd,,Emirates Stadium,,,,
+ENG-Premier League,2526,2026-04-25 Bournemouth-Leeds United,34,Sat,2026-04-25,15:00,Bournemouth,,,,Leeds United,,Vitality Stadium,,,,
+ENG-Premier League,2526,2026-04-25 Brighton-Chelsea,34,Sat,2026-04-25,15:00,Brighton,,,,Chelsea,,The American Express Stadium,,,,
+ENG-Premier League,2526,2026-04-25 Burnley-Manchester City,34,Sat,2026-04-25,15:00,Burnley,,,,Manchester City,,Turf Moor,,,,
+ENG-Premier League,2526,2026-04-25 Fulham-Aston Villa,34,Sat,2026-04-25,15:00,Fulham,,,,Aston Villa,,Craven Cottage,,,,
+ENG-Premier League,2526,2026-04-25 Liverpool-Crystal Palace,34,Sat,2026-04-25,15:00,Liverpool,,,,Crystal Palace,,Anfield,,,,
+ENG-Premier League,2526,2026-04-25 Manchester Utd-Brentford,34,Sat,2026-04-25,15:00,Manchester Utd,,,,Brentford,,Old Trafford,,,,
+ENG-Premier League,2526,2026-04-25 Sunderland-Nott'ham Forest,34,Sat,2026-04-25,15:00,Sunderland,,,,Nott'ham Forest,,Stadium of Light,,,,
+ENG-Premier League,2526,2026-04-25 West Ham-Everton,34,Sat,2026-04-25,15:00,West Ham,,,,Everton,,London Stadium,,,,
+ENG-Premier League,2526,2026-04-25 Wolves-Tottenham,34,Sat,2026-04-25,15:00,Wolves,,,,Tottenham,,Molineux Stadium,,,,
+ENG-Premier League,2526,2026-05-02 Arsenal-Fulham,35,Sat,2026-05-02,15:00,Arsenal,,,,Fulham,,Emirates Stadium,,,,
+ENG-Premier League,2526,2026-05-02 Aston Villa-Tottenham,35,Sat,2026-05-02,15:00,Aston Villa,,,,Tottenham,,Villa Park,,,,
+ENG-Premier League,2526,2026-05-02 Bournemouth-Crystal Palace,35,Sat,2026-05-02,15:00,Bournemouth,,,,Crystal Palace,,Vitality Stadium,,,,
+ENG-Premier League,2526,2026-05-02 Brentford-West Ham,35,Sat,2026-05-02,15:00,Brentford,,,,West Ham,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2026-05-02 Chelsea-Nott'ham Forest,35,Sat,2026-05-02,15:00,Chelsea,,,,Nott'ham Forest,,Stamford Bridge,,,,
+ENG-Premier League,2526,2026-05-02 Everton-Manchester City,35,Sat,2026-05-02,15:00,Everton,,,,Manchester City,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2026-05-02 Leeds United-Burnley,35,Sat,2026-05-02,15:00,Leeds United,,,,Burnley,,Elland Road,,,,
+ENG-Premier League,2526,2026-05-02 Manchester Utd-Liverpool,35,Sat,2026-05-02,15:00,Manchester Utd,,,,Liverpool,,Old Trafford,,,,
+ENG-Premier League,2526,2026-05-02 Newcastle Utd-Brighton,35,Sat,2026-05-02,15:00,Newcastle Utd,,,,Brighton,,St James' Park,,,,
+ENG-Premier League,2526,2026-05-02 Wolves-Sunderland,35,Sat,2026-05-02,15:00,Wolves,,,,Sunderland,,Molineux Stadium,,,,
+ENG-Premier League,2526,2026-05-09 Brighton-Wolves,36,Sat,2026-05-09,15:00,Brighton,,,,Wolves,,The American Express Stadium,,,,
+ENG-Premier League,2526,2026-05-09 Burnley-Aston Villa,36,Sat,2026-05-09,15:00,Burnley,,,,Aston Villa,,Turf Moor,,,,
+ENG-Premier League,2526,2026-05-09 Crystal Palace-Everton,36,Sat,2026-05-09,15:00,Crystal Palace,,,,Everton,,Selhurst Park,,,,
+ENG-Premier League,2526,2026-05-09 Fulham-Bournemouth,36,Sat,2026-05-09,15:00,Fulham,,,,Bournemouth,,Craven Cottage,,,,
+ENG-Premier League,2526,2026-05-09 Liverpool-Chelsea,36,Sat,2026-05-09,15:00,Liverpool,,,,Chelsea,,Anfield,,,,
+ENG-Premier League,2526,2026-05-09 Manchester City-Brentford,36,Sat,2026-05-09,15:00,Manchester City,,,,Brentford,,Etihad Stadium,,,,
+ENG-Premier League,2526,2026-05-09 Nott'ham Forest-Newcastle Utd,36,Sat,2026-05-09,15:00,Nott'ham Forest,,,,Newcastle Utd,,The City Ground,,,,
+ENG-Premier League,2526,2026-05-09 Sunderland-Manchester Utd,36,Sat,2026-05-09,15:00,Sunderland,,,,Manchester Utd,,Stadium of Light,,,,
+ENG-Premier League,2526,2026-05-09 Tottenham-Leeds United,36,Sat,2026-05-09,15:00,Tottenham,,,,Leeds United,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2026-05-09 West Ham-Arsenal,36,Sat,2026-05-09,15:00,West Ham,,,,Arsenal,,London Stadium,,,,
+ENG-Premier League,2526,2026-05-17 Arsenal-Burnley,37,Sun,2026-05-17,15:00,Arsenal,,,,Burnley,,Emirates Stadium,,,,
+ENG-Premier League,2526,2026-05-17 Aston Villa-Liverpool,37,Sun,2026-05-17,15:00,Aston Villa,,,,Liverpool,,Villa Park,,,,
+ENG-Premier League,2526,2026-05-17 Bournemouth-Manchester City,37,Sun,2026-05-17,15:00,Bournemouth,,,,Manchester City,,Vitality Stadium,,,,
+ENG-Premier League,2526,2026-05-17 Brentford-Crystal Palace,37,Sun,2026-05-17,15:00,Brentford,,,,Crystal Palace,,Gtech Community Stadium,,,,
+ENG-Premier League,2526,2026-05-17 Chelsea-Tottenham,37,Sun,2026-05-17,15:00,Chelsea,,,,Tottenham,,Stamford Bridge,,,,
+ENG-Premier League,2526,2026-05-17 Everton-Sunderland,37,Sun,2026-05-17,15:00,Everton,,,,Sunderland,,Hill Dickinson Stadium,,,,
+ENG-Premier League,2526,2026-05-17 Leeds United-Brighton,37,Sun,2026-05-17,15:00,Leeds United,,,,Brighton,,Elland Road,,,,
+ENG-Premier League,2526,2026-05-17 Manchester Utd-Nott'ham Forest,37,Sun,2026-05-17,15:00,Manchester Utd,,,,Nott'ham Forest,,Old Trafford,,,,
+ENG-Premier League,2526,2026-05-17 Newcastle Utd-West Ham,37,Sun,2026-05-17,15:00,Newcastle Utd,,,,West Ham,,St James' Park,,,,
+ENG-Premier League,2526,2026-05-17 Wolves-Fulham,37,Sun,2026-05-17,15:00,Wolves,,,,Fulham,,Molineux Stadium,,,,
+ENG-Premier League,2526,2026-05-24 Brighton-Manchester Utd,38,Sun,2026-05-24,16:00,Brighton,,,,Manchester Utd,,The American Express Stadium,,,,
+ENG-Premier League,2526,2026-05-24 Burnley-Wolves,38,Sun,2026-05-24,16:00,Burnley,,,,Wolves,,Turf Moor,,,,
+ENG-Premier League,2526,2026-05-24 Crystal Palace-Arsenal,38,Sun,2026-05-24,16:00,Crystal Palace,,,,Arsenal,,Selhurst Park,,,,
+ENG-Premier League,2526,2026-05-24 Fulham-Newcastle Utd,38,Sun,2026-05-24,16:00,Fulham,,,,Newcastle Utd,,Craven Cottage,,,,
+ENG-Premier League,2526,2026-05-24 Liverpool-Brentford,38,Sun,2026-05-24,16:00,Liverpool,,,,Brentford,,Anfield,,,,
+ENG-Premier League,2526,2026-05-24 Manchester City-Aston Villa,38,Sun,2026-05-24,16:00,Manchester City,,,,Aston Villa,,Etihad Stadium,,,,
+ENG-Premier League,2526,2026-05-24 Nott'ham Forest-Bournemouth,38,Sun,2026-05-24,16:00,Nott'ham Forest,,,,Bournemouth,,The City Ground,,,,
+ENG-Premier League,2526,2026-05-24 Sunderland-Chelsea,38,Sun,2026-05-24,16:00,Sunderland,,,,Chelsea,,Stadium of Light,,,,
+ENG-Premier League,2526,2026-05-24 Tottenham-Everton,38,Sun,2026-05-24,16:00,Tottenham,,,,Everton,,Tottenham Hotspur Stadium,,,,
+ENG-Premier League,2526,2026-05-24 West Ham-Leeds United,38,Sun,2026-05-24,16:00,West Ham,,,,Leeds United,,London Stadium,,,,

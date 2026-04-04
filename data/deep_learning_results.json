@@ -1,0 +1,9 @@
+{
+  "accuracy": 0.44964028776978415,
+  "features_used": [
+    "Dixon-Coles attack/defense parameters",
+    "Poisson expected goals",
+    "Team momentum (recent form)",
+    "Home/away performance"
+  ]
+}

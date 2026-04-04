@@ -1,0 +1,144 @@
+{% extends "base.html" %}
+
+{% block title %}Teams - FootballAI{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Teams</h1>
+    <p>Select a team to view detailed stats, form, and match history</p>
+</div>
+
+<div class="filter-bar">
+    <input type="text" id="team-search" placeholder="Search teams..." oninput="filterTeams()">
+    <a href="{% url 'team_compare' %}" class="btn btn-outline">&#x2194; Compare Teams</a>
+</div>
+
+<div class="team-grid">
+    {% for td in team_data %}
+    <a href="{% url 'team_detail' td.team.id %}" class="team-card" data-name="{{ td.team.name|lower }}">
+        <div class="team-card-header">
+            <h3>{{ td.team.name }}</h3>
+            <span class="team-elo">{{ td.team.elo_rating|floatformat:0 }} Elo</span>
+        </div>
+        <div class="team-card-record">
+            <div class="record-item record-w">
+                <span class="record-num">{{ td.wins }}</span>
+                <span class="record-label">W</span>
+            </div>
+            <div class="record-item record-d">
+                <span class="record-num">{{ td.draws }}</span>
+                <span class="record-label">D</span>
+            </div>
+            <div class="record-item record-l">
+                <span class="record-num">{{ td.losses }}</span>
+                <span class="record-label">L</span>
+            </div>
+        </div>
+        <div class="team-card-bar">
+            <div class="bar-w" style="width: {% widthratio td.wins td.total 100 %}%"></div>
+            <div class="bar-d" style="width: {% widthratio td.draws td.total 100 %}%"></div>
+            <div class="bar-l" style="width: {% widthratio td.losses td.total 100 %}%"></div>
+        </div>
+        <div class="team-card-footer">
+            <span>{{ td.total }} matches</span>
+            <span class="win-pct">{{ td.win_pct }}% win rate</span>
+        </div>
+    </a>
+    {% endfor %}
+</div>
+
+<script>
+function filterTeams() {
+    const q = document.getElementById('team-search').value.toLowerCase();
+    document.querySelectorAll('.team-card').forEach(c => {
+        c.style.display = c.dataset.name.includes(q) ? '' : 'none';
+    });
+}
+</script>
+
+<style>
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+}
+.team-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+    text-decoration: none;
+    color: inherit;
+    transition: box-shadow 0.2s, transform 0.15s, border-color 0.2s;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+.team-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+    border-color: var(--green-accent);
+}
+.team-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.team-card-header h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--green);
+    margin: 0;
+}
+[data-theme="dark"] .team-card-header h3 { color: var(--green-accent); }
+.team-elo {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    background: var(--bg-secondary);
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+}
+.team-card-record {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+}
+.record-item {
+    text-align: center;
+    min-width: 40px;
+}
+.record-num {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+.record-label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+.record-w .record-num { color: #059669; }
+.record-d .record-num { color: #d97706; }
+.record-l .record-num { color: #dc2626; }
+.team-card-bar {
+    display: flex;
+    height: 6px;
+    border-radius: 3px;
+    overflow: hidden;
+    background: var(--border);
+}
+.bar-w { background: #059669; }
+.bar-d { background: #d97706; }
+.bar-l { background: #dc2626; }
+.team-card-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
+.win-pct { font-weight: 600; color: var(--green-accent); }
+</style>
+{% endblock %}

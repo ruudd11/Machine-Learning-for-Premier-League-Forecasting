@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Pipelines - FootballAI{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Prediction Pipelines</h1>
+    <p>7 strategies evaluated with walk-forward cross-validation — no data leakage</p>
+</div>
+
+<div class="pipeline-card-grid">
+    {% for p in pipelines %}
+    <a href="{% url 'pipeline_detail' p.slug %}" class="pipeline-card{% if p.best %} pipeline-card--best{% endif %}">
+        {% if p.best %}<span class="badge badge-best">BEST</span>{% endif %}
+        <div class="pipeline-card__category">{{ p.category }}</div>
+        <h2 class="pipeline-card__name">{{ p.name }}</h2>
+        <div class="pipeline-card__accuracy">{{ p.accuracy }}%</div>
+        <div class="pipeline-card__label">Accuracy</div>
+        <p class="pipeline-card__desc">{{ p.description|truncatewords:30 }}</p>
+        <div class="pipeline-card__meta">
+            <span>{{ p.configs|length }} configs</span>
+            <span>{{ p.test_matches }} test matches</span>
+        </div>
+        <div class="pipeline-card__cta">View &amp; Adjust Weights &rarr;</div>
+    </a>
+    {% endfor %}
+</div>
+{% endblock %}

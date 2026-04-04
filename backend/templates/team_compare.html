@@ -1,0 +1,279 @@
+{% extends "base.html" %}
+
+{% block title %}Compare Teams - FootballAI{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <p style="margin-bottom:0.25rem;"><a href="{% url 'data' %}" style="color:var(--green-accent); text-decoration:none; font-size:0.85rem;">&larr; All Teams</a></p>
+    <h1>Compare Teams</h1>
+    <p>Select two teams to compare stats side by side</p>
+</div>
+
+<div class="compare-picker">
+    <select id="pick-team1">
+        <option value="">Select Team 1</option>
+        {% for t in teams %}
+        <option value="{{ t.id }}" {% if team1 and team1.team.id == t.id %}selected{% endif %}>{{ t.name }}</option>
+        {% endfor %}
+    </select>
+    <span class="vs-label">vs</span>
+    <select id="pick-team2">
+        <option value="">Select Team 2</option>
+        {% for t in teams %}
+        <option value="{{ t.id }}" {% if team2 and team2.team.id == t.id %}selected{% endif %}>{{ t.name }}</option>
+        {% endfor %}
+    </select>
+    <button class="btn" onclick="doCompare()">Compare</button>
+</div>
+
+{% if team1 and team2 %}
+<!-- Comparison table -->
+<div class="compare-section">
+    <table class="compare-table">
+        <thead>
+            <tr>
+                <th class="team-name-col">{{ team1.team.name }}</th>
+                <th class="stat-col">Stat</th>
+                <th class="team-name-col">{{ team2.team.name }}</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="{% if team1.elo > team2.elo %}highlight{% endif %}">{{ team1.elo|floatformat:0 }}</td>
+                <td class="stat-label">Elo Rating</td>
+                <td class="{% if team2.elo > team1.elo %}highlight{% endif %}">{{ team2.elo|floatformat:0 }}</td>
+            </tr>
+            <tr>
+                <td>{{ team1.total }}</td>
+                <td class="stat-label">Matches</td>
+                <td>{{ team2.total }}</td>
+            </tr>
+            <tr>
+                <td class="{% if team1.wins > team2.wins %}highlight{% endif %}">{{ team1.wins }}</td>
+                <td class="stat-label">Wins</td>
+                <td class="{% if team2.wins > team1.wins %}highlight{% endif %}">{{ team2.wins }}</td>
+            </tr>
+            <tr>
+                <td>{{ team1.draws }}</td>
+                <td class="stat-label">Draws</td>
+                <td>{{ team2.draws }}</td>
+            </tr>
+            <tr>
+                <td class="{% if team1.losses < team2.losses %}highlight{% endif %}">{{ team1.losses }}</td>
+                <td class="stat-label">Losses</td>
+                <td class="{% if team2.losses < team1.losses %}highlight{% endif %}">{{ team2.losses }}</td>
+            </tr>
+            <tr>
+                <td class="{% if team1.win_pct > team2.win_pct %}highlight{% endif %}">{{ team1.win_pct }}%</td>
+                <td class="stat-label">Win Rate</td>
+                <td class="{% if team2.win_pct > team1.win_pct %}highlight{% endif %}">{{ team2.win_pct }}%</td>
+            </tr>
+            <tr>
+                <td class="{% if team1.goals_scored > team2.goals_scored %}highlight{% endif %}">{{ team1.goals_scored }}</td>
+                <td class="stat-label">Goals Scored</td>
+                <td class="{% if team2.goals_scored > team1.goals_scored %}highlight{% endif %}">{{ team2.goals_scored }}</td>
+            </tr>
+            <tr>
+                <td class="{% if team1.goals_conceded < team2.goals_conceded %}highlight{% endif %}">{{ team1.goals_conceded }}</td>
+                <td class="stat-label">Goals Conceded</td>
+                <td class="{% if team2.goals_conceded < team1.goals_conceded %}highlight{% endif %}">{{ team2.goals_conceded }}</td>
+            </tr>
+            <tr>
+                <td class="{% if team1.goal_diff > team2.goal_diff %}highlight{% endif %}">{% if team1.goal_diff > 0 %}+{% endif %}{{ team1.goal_diff }}</td>
+                <td class="stat-label">Goal Difference</td>
+                <td class="{% if team2.goal_diff > team1.goal_diff %}highlight{% endif %}">{% if team2.goal_diff > 0 %}+{% endif %}{{ team2.goal_diff }}</td>
+            </tr>
+            <tr>
+                <td class="{% if team1.avg_goals > team2.avg_goals %}highlight{% endif %}">{{ team1.avg_goals }}</td>
+                <td class="stat-label">Avg Goals/Match</td>
+                <td class="{% if team2.avg_goals > team1.avg_goals %}highlight{% endif %}">{{ team2.avg_goals }}</td>
+            </tr>
+            <tr>
+                <td>{{ team1.avg_xg_for }}</td>
+                <td class="stat-label">Avg xG For</td>
+                <td>{{ team2.avg_xg_for }}</td>
+            </tr>
+            <tr>
+                <td>{{ team1.avg_xg_against }}</td>
+                <td class="stat-label">Avg xG Against</td>
+                <td>{{ team2.avg_xg_against }}</td>
+            </tr>
+            <tr>
+                <td>
+                    {% for r in team1.form %}
+                    <span class="badge {% if r == 'W' %}badge-home{% elif r == 'L' %}badge-away{% else %}badge-draw{% endif %}" style="font-size:0.7rem; padding:0.15rem 0.35rem;">{{ r }}</span>
+                    {% endfor %}
+                </td>
+                <td class="stat-label">Last 5</td>
+                <td>
+                    {% for r in team2.form %}
+                    <span class="badge {% if r == 'W' %}badge-home{% elif r == 'L' %}badge-away{% else %}badge-draw{% endif %}" style="font-size:0.7rem; padding:0.15rem 0.35rem;">{{ r }}</span>
+                    {% endfor %}
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- Head to head -->
+{% if h2h_total > 0 %}
+<div class="compare-section">
+    <h2>Head to Head ({{ h2h_total }} matches)</h2>
+    <div class="h2h-summary">
+        <div class="h2h-team {% if h2h_t1_wins > h2h_t2_wins %}h2h-leader{% endif %}">
+            <span class="h2h-count">{{ h2h_t1_wins }}</span>
+            <span class="h2h-label">{{ team1.team.name }} wins</span>
+        </div>
+        <div class="h2h-team h2h-draw">
+            <span class="h2h-count">{{ h2h_draws }}</span>
+            <span class="h2h-label">Draws</span>
+        </div>
+        <div class="h2h-team {% if h2h_t2_wins > h2h_t1_wins %}h2h-leader{% endif %}">
+            <span class="h2h-count">{{ h2h_t2_wins }}</span>
+            <span class="h2h-label">{{ team2.team.name }} wins</span>
+        </div>
+    </div>
+
+    <div class="table-wrap" style="margin-top:1rem;">
+    <table class="data-table">
+        <thead>
+            <tr><th>Date</th><th>Home</th><th>Score</th><th>Away</th><th>Season</th></tr>
+        </thead>
+        <tbody>
+            {% for match in h2h_matches %}
+            <tr>
+                <td>{{ match.date|date:"d M Y" }}</td>
+                <td>{{ match.home_team.name }}</td>
+                <td>
+                    <span class="badge {% if match.result == 'H' %}badge-home{% elif match.result == 'A' %}badge-away{% else %}badge-draw{% endif %}">
+                        {{ match.home_goals }} - {{ match.away_goals }}
+                    </span>
+                </td>
+                <td>{{ match.away_team.name }}</td>
+                <td>{{ match.season.code }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    </div>
+</div>
+{% endif %}
+
+{% endif %}
+
+<script>
+function doCompare() {
+    const t1 = document.getElementById('pick-team1').value;
+    const t2 = document.getElementById('pick-team2').value;
+    if (!t1 || !t2) return alert('Please select both teams');
+    if (t1 === t2) return alert('Please select two different teams');
+    window.location.href = '{% url "team_compare" %}?team1=' + t1 + '&team2=' + t2;
+}
+</script>
+
+<style>
+.compare-picker {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+.compare-picker select {
+    background: var(--bg-card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 0.55rem 0.85rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-family: inherit;
+    min-width: 180px;
+}
+.compare-picker select:focus {
+    outline: none;
+    border-color: var(--green-accent);
+    box-shadow: 0 0 0 3px rgba(82,183,136,0.15);
+}
+.vs-label {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text-muted);
+}
+.compare-section {
+    margin-bottom: 2.5rem;
+}
+.compare-section h2 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--green);
+    margin-bottom: 1rem;
+}
+[data-theme="dark"] .compare-section h2 { color: var(--green-accent); }
+
+.compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+.compare-table th, .compare-table td {
+    padding: 0.7rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.88rem;
+}
+.compare-table thead th {
+    background: var(--green);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+.team-name-col { width: 35%; }
+.stat-col { width: 30%; }
+.stat-label {
+    font-weight: 600;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.compare-table td.highlight {
+    color: var(--green-accent);
+    font-weight: 700;
+}
+.compare-table tbody tr:hover {
+    background: var(--bg-secondary);
+}
+.compare-table tbody tr:last-child td { border-bottom: none; }
+
+.h2h-summary {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    align-items: center;
+}
+.h2h-team {
+    text-align: center;
+}
+.h2h-count {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text);
+}
+.h2h-label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+.h2h-leader .h2h-count {
+    color: var(--green-accent);
+}
+.h2h-draw .h2h-count {
+    color: #d97706;
+}
+</style>
+{% endblock %}

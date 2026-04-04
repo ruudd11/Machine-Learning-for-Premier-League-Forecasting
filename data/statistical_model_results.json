@@ -1,0 +1,24 @@
+{
+  "poisson_regression": {
+    "accuracy": 0.5073529411764706,
+    "home_advantage": 1.2040515920424055,
+    "league_avg_goals": 1.6580882352941178,
+    "n_teams": 24
+  },
+  "logistic_regression": {
+    "accuracy": 0.4889705882352941,
+    "n_features": 16,
+    "regularization_C": 1.0,
+    "n_recent_matches": 10
+  },
+  "elo_rating": {
+    "accuracy": 0.5036764705882353,
+    "k_factor": 32,
+    "home_advantage": 100,
+    "base_rating": 1500
+  },
+  "test_set_info": {
+    "n_samples": 272,
+    "date_range": "2025-04-20 to 2026-01-19"
+  }
+}

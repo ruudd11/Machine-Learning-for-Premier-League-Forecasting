@@ -1,0 +1,1141 @@
+date,home_team,away_team,home_goals,away_goals,home_xg,away_xg,home_formation,away_formation,source,match_id,season
+2022-08-05,Crystal Palace,Arsenal,0,2,1.20637,1.43601,4-2-3-1,4-2-3-1,understat,18202,2223
+2022-08-06,Fulham,Liverpool,2,2,1.26822,2.34111,4-2-3-1,4-3-3,understat,18203,2223
+2022-08-06,Bournemouth,Aston Villa,2,0,0.588341,0.488895,5-3-2,4-3-3,understat,18204,2223
+2022-08-06,Leeds,Wolves,2,1,0.88917,1.10119,4-2-3-1,4-2-3-1,understat,18205,2223
+2022-08-06,Newcastle Utd,Nott'ham Forest,2,0,1.8591,0.235825,4-3-3,5-3-2,understat,18206,2223
+2022-08-06,Tottenham,Southampton,4,1,1.6172,0.386546,3-2-2-2-1,5-3-2,understat,18207,2223
+2022-08-06,Everton,Chelsea,0,1,0.541983,1.92315,5-4-1,3-2-2-3,understat,18208,2223
+2022-08-07,Manchester Utd,Brighton,1,2,1.42103,1.7289,4-3-3,3-2-2-2-1,understat,18209,2223
+2022-08-07,Leicester,Brentford,2,2,0.455695,0.931067,3-2-3-1-1,4-3-3,understat,18210,2223
+2022-08-07,West Ham,Manchester City,0,2,0.246188,2.58739,4-2-3-1,4-3-3,understat,18211,2223
+2022-08-13,Aston Villa,Everton,2,1,2.66696,1.37507,4-1-2-1-2,3-2-2-3,understat,18212,2223
+2022-08-13,Brighton,Newcastle Utd,0,0,1.60835,0.183952,3-2-2-2-1,4-3-3,understat,18213,2223
+2022-08-13,Manchester City,Bournemouth,4,0,1.69064,0.123946,4-3-3,3-2-2-2-1,understat,18214,2223
+2022-08-13,Southampton,Leeds,2,2,1.40906,1.99694,5-3-2,4-2-3-1,understat,18215,2223
+2022-08-13,Wolves,Fulham,0,0,0.975375,1.08813,4-2-3-1,4-2-3-1,understat,18216,2223
+2022-08-13,Arsenal,Leicester,4,2,3.0107,0.690679,4-2-3-1,3-2-3-1-1,understat,18217,2223
+2022-08-13,Brentford,Manchester Utd,4,0,1.38785,0.896038,5-3-2,4-2-3-1,understat,18218,2223
+2022-08-14,Nott'ham Forest,West Ham,1,0,1.9717,2.08634,3-4-1-2,4-2-3-1,understat,18219,2223
+2022-08-14,Chelsea,Tottenham,2,2,1.83945,1.58708,3-2-2-2-1,3-2-2-2-1,understat,18220,2223
+2022-08-15,Liverpool,Crystal Palace,1,1,2.23596,1.64468,4-3-3,5-4-1,understat,18221,2223
+2022-08-20,Tottenham,Wolves,1,0,1.46608,0.686123,3-2-2-2-1,3-2-3-2,understat,18222,2223
+2022-08-20,Crystal Palace,Aston Villa,3,1,2.91137,0.803828,4-3-3,4-3-3,understat,18223,2223
+2022-08-20,Everton,Nott'ham Forest,1,1,1.43408,0.918315,3-2-2-3,3-4-1-2,understat,18224,2223
+2022-08-20,Fulham,Brentford,3,2,2.89934,1.59352,4-2-3-1,4-3-3,understat,18225,2223
+2022-08-20,Leicester,Southampton,1,2,0.242948,1.24155,4-1-4-1,4-2-3-1,understat,18226,2223
+2022-08-20,Bournemouth,Arsenal,0,3,0.211335,1.71081,3-1-4-2,4-2-3-1,understat,18227,2223
+2022-08-21,Leeds,Chelsea,3,0,2.20971,0.692492,4-2-3-1,3-2-3-2,understat,18228,2223
+2022-08-21,West Ham,Brighton,0,2,0.768634,1.82645,4-2-3-1,3-2-2-2-1,understat,18229,2223
+2022-08-21,Newcastle Utd,Manchester City,3,3,2.2127,3.67382,4-3-3,4-3-3,understat,18230,2223
+2022-08-22,Manchester Utd,Liverpool,2,1,2.01764,1.52301,4-2-3-1,4-3-3,understat,18231,2223
+2022-08-27,Southampton,Manchester Utd,0,1,1.35887,1.34359,4-2-3-1,4-2-3-1,understat,18232,2223
+2022-08-27,Brentford,Everton,1,1,2.28391,1.65465,4-3-3,3-2-2-3,understat,18233,2223
+2022-08-27,Brighton,Leeds,1,0,1.60986,1.14874,3-2-2-2-1,4-2-3-1,understat,18234,2223
+2022-08-27,Chelsea,Leicester,2,1,1.74916,1.96023,4-4-2,4-1-4-1,understat,18235,2223
+2022-08-27,Liverpool,Bournemouth,9,0,4.86035,0.180991,4-3-3,4-2-3-1,understat,18236,2223
+2022-08-27,Manchester City,Crystal Palace,4,2,2.3853,0.091976,4-3-3,5-4-1,understat,18237,2223
+2022-08-27,Arsenal,Fulham,2,1,2.47427,0.926007,4-2-3-1,4-2-3-1,understat,18238,2223
+2022-08-28,Aston Villa,West Ham,0,1,0.304555,0.334589,4-3-1-2,3-2-3-2,understat,18239,2223
+2022-08-28,Wolves,Newcastle Utd,1,1,1.13248,1.93362,4-3-3,4-3-3,understat,18240,2223
+2022-08-28,Nott'ham Forest,Tottenham,0,2,0.801369,2.44473,3-2-2-2-1,3-2-2-2-1,understat,18241,2223
+2022-08-30,Fulham,Brighton,2,1,1.07093,1.75359,4-2-3-1,3-2-3-2,understat,18242,2223
+2022-08-30,Crystal Palace,Brentford,1,1,0.777363,1.61808,4-1-4-1,4-3-3,understat,18243,2223
+2022-08-30,Southampton,Chelsea,2,1,1.44086,1.5047,4-2-3-1,4-3-3,understat,18244,2223
+2022-08-30,Leeds,Everton,1,1,1.04551,1.17189,4-2-3-1,4-3-3,understat,18245,2223
+2022-08-31,Manchester City,Nott'ham Forest,6,0,3.83759,0.729752,4-3-3,5-3-2,understat,18246,2223
+2022-08-31,Arsenal,Aston Villa,2,1,2.79971,0.297168,4-2-3-1,4-3-3,understat,18247,2223
+2022-08-31,Bournemouth,Wolves,0,0,0.362035,1.53246,4-4-2,4-3-3,understat,18248,2223
+2022-08-31,West Ham,Tottenham,1,1,1.52267,0.723285,4-2-3-1,3-2-2-2-1,understat,18249,2223
+2022-08-31,Liverpool,Newcastle Utd,2,1,1.76119,0.643546,4-3-3,4-3-3,understat,18250,2223
+2022-09-01,Leicester,Manchester Utd,0,1,0.615266,1.09969,4-1-4-1,4-2-3-1,understat,18251,2223
+2022-09-03,Everton,Liverpool,0,0,1.39169,1.38617,4-3-3,4-3-3,understat,18252,2223
+2022-09-03,Newcastle Utd,Crystal Palace,0,0,2.90672,0.920595,4-3-3,4-3-3,understat,18253,2223
+2022-09-03,Nott'ham Forest,Bournemouth,2,3,1.32895,0.905041,3-2-2-2-1,4-2-3-1,understat,18254,2223
+2022-09-03,Tottenham,Fulham,2,1,2.67823,0.381556,3-2-2-2-1,4-2-3-1,understat,18255,2223
+2022-09-03,Wolves,Southampton,1,0,1.10039,1.20838,4-3-3,4-2-3-1,understat,18256,2223
+2022-09-03,Brentford,Leeds,5,2,2.7485,1.796,4-3-3,4-2-3-1,understat,18257,2223
+2022-09-03,Chelsea,West Ham,2,1,0.707333,1.4196,3-1-4-2,4-2-3-1,understat,18260,2223
+2022-09-03,Aston Villa,Manchester City,1,1,0.279392,1.92143,4-3-2-1,4-3-3,understat,18258,2223
+2022-09-04,Brighton,Leicester,5,2,2.73166,1.06549,3-2-3-2,4-4-2,understat,18259,2223
+2022-09-04,Manchester Utd,Arsenal,3,1,2.02904,1.42238,4-2-3-1,4-2-3-1,understat,18261,2223
+2022-09-16,Aston Villa,Southampton,1,0,1.34365,0.218302,4-3-2-1,4-2-3-1,understat,18272,2223
+2022-09-16,Nott'ham Forest,Fulham,2,3,1.41541,1.3496,3-4-1-2,4-2-3-1,understat,18273,2223
+2022-09-17,Wolves,Manchester City,0,3,0.310995,1.4242,4-3-3,4-3-3,understat,18274,2223
+2022-09-17,Newcastle Utd,Bournemouth,1,1,1.54758,0.976948,4-3-3,4-2-3-1,understat,18275,2223
+2022-09-17,Tottenham,Leicester,6,2,1.98619,1.59449,3-2-2-2-1,4-1-4-1,understat,18278,2223
+2022-09-18,Brentford,Arsenal,0,3,0.54011,1.32021,3-2-3-2,4-2-3-1,understat,18280,2223
+2022-09-18,Everton,West Ham,1,0,0.39773,0.655351,4-3-3,4-2-3-1,understat,18277,2223
+2022-10-01,Arsenal,Tottenham,3,1,2.48403,1.5027,4-2-3-1,3-2-2-2-1,understat,18282,2223
+2022-10-01,Bournemouth,Brentford,0,0,0.758128,1.046,4-4-2,4-3-3,understat,18283,2223
+2022-10-01,Crystal Palace,Chelsea,1,2,0.70987,1.25506,4-3-3,4-2-2-2,understat,18284,2223
+2022-10-01,Fulham,Newcastle Utd,1,4,0.683701,4.67198,4-2-3-1,4-3-3,understat,18285,2223
+2022-10-01,Liverpool,Brighton,3,3,2.1515,2.36567,4-3-3,3-2-2-2-1,understat,18288,2223
+2022-10-01,Southampton,Everton,1,2,1.95961,1.99979,4-4-2,4-3-3,understat,18290,2223
+2022-10-01,West Ham,Wolves,2,0,1.03934,0.575988,4-2-3-1,3-2-2-2-1,understat,18291,2223
+2022-10-02,Manchester City,Manchester Utd,6,3,3.01103,1.71335,4-3-3,4-2-3-1,understat,18289,2223
+2022-10-02,Leeds,Aston Villa,0,0,0.298626,1.89645,4-2-3-1,4-3-3,understat,18286,2223
+2022-10-03,Leicester,Nott'ham Forest,4,0,1.2497,1.22169,4-1-4-1,4-2-3-1,understat,18287,2223
+2022-10-08,Bournemouth,Leicester,2,1,1.14891,1.18125,4-4-2,4-1-4-1,understat,18293,2223
+2022-10-08,Chelsea,Wolves,3,0,2.43092,0.748449,4-2-3-1,4-2-3-1,understat,18295,2223
+2022-10-08,Manchester City,Southampton,4,0,2.73536,0.101148,4-3-3,4-2-3-1,understat,18298,2223
+2022-10-08,Newcastle Utd,Brentford,5,1,2.44631,1.13466,4-3-3,3-2-3-2,understat,18299,2223
+2022-10-08,Brighton,Tottenham,0,1,0.899735,0.771641,3-2-2-2-1,3-2-3-2,understat,18294,2223
+2022-10-09,Crystal Palace,Leeds,2,1,1.65194,1.06564,4-3-3,4-2-3-1,understat,18296,2223
+2022-10-09,West Ham,Fulham,3,1,3.43676,0.549848,4-2-3-1,4-2-3-1,understat,18301,2223
+2022-10-09,Arsenal,Liverpool,3,2,2.81968,0.765151,4-2-3-1,4-2-3-1,understat,18292,2223
+2022-10-09,Everton,Manchester Utd,1,2,0.365844,1.82612,4-3-3,4-2-3-1,understat,18297,2223
+2022-10-10,Nott'ham Forest,Aston Villa,1,1,0.221346,0.657187,4-3-3,4-3-3,understat,18300,2223
+2022-10-14,Brentford,Brighton,2,0,1.90636,2.15668,4-3-3,4-4-2,understat,18303,2223
+2022-10-15,Leicester,Crystal Palace,0,0,0.973426,0.346808,4-1-4-1,4-3-3,understat,18306,2223
+2022-10-15,Fulham,Bournemouth,2,2,1.61738,1.62829,4-2-3-1,4-4-2,understat,18304,2223
+2022-10-15,Wolves,Nott'ham Forest,1,0,1.22368,1.24761,4-2-3-1,4-3-3,understat,18311,2223
+2022-10-15,Tottenham,Everton,2,0,2.49409,0.560039,3-2-2-2-1,5-3-2,understat,18310,2223
+2022-10-16,Aston Villa,Chelsea,0,2,2.44542,1.23643,4-3-3,3-2-2-2-1,understat,18302,2223
+2022-10-16,Leeds,Arsenal,0,1,2.02232,0.821757,4-2-3-1,4-2-3-1,understat,18305,2223
+2022-10-16,Manchester Utd,Newcastle Utd,0,0,1.41606,0.78815,4-2-3-1,4-3-3,understat,18308,2223
+2022-10-16,Southampton,West Ham,1,1,0.524479,1.70727,4-4-2,3-2-2-3,understat,18309,2223
+2022-10-16,Liverpool,Manchester City,1,0,1.9992,0.911493,4-2-3-1,4-3-3,understat,18307,2223
+2022-10-18,Brighton,Nott'ham Forest,0,0,2.10188,0.195003,3-2-2-2-1,4-3-3,understat,18315,2223
+2022-10-18,Crystal Palace,Wolves,2,1,1.25617,0.857837,4-3-3,4-2-3-1,understat,18318,2223
+2022-10-19,Bournemouth,Southampton,0,1,0.810452,1.23878,5-3-2,4-4-2,understat,18313,2223
+2022-10-19,Brentford,Chelsea,0,0,1.45228,0.557405,3-2-3-2,3-2-2-2-1,understat,18314,2223
+2022-10-19,Newcastle Utd,Everton,1,0,1.13393,0.0609567,4-3-3,4-3-3,understat,18319,2223
+2022-10-19,Liverpool,West Ham,1,0,2.24066,2.48649,4-4-2,4-4-2,understat,18320,2223
+2022-10-19,Manchester Utd,Tottenham,2,0,1.70973,0.658526,4-2-3-1,3-2-3-2,understat,18321,2223
+2022-10-20,Fulham,Aston Villa,3,0,2.892,0.711487,4-2-3-1,4-3-2-1,understat,18316,2223
+2022-10-20,Leicester,Leeds,2,0,0.655249,1.19464,4-1-4-1,4-2-3-1,understat,18317,2223
+2022-10-22,Nott'ham Forest,Liverpool,1,0,2.50163,2.19752,4-3-3,4-4-2,understat,18327,2223
+2022-10-22,Everton,Crystal Palace,3,0,1.93396,0.597167,4-2-3-1,4-1-4-1,understat,18324,2223
+2022-10-22,Manchester City,Brighton,3,1,1.86239,0.52863,4-3-3,3-4-1-2,understat,18326,2223
+2022-10-22,Chelsea,Manchester Utd,1,1,1.20238,0.730935,3-2-2-2-1,4-2-3-1,understat,18323,2223
+2022-10-23,Aston Villa,Brentford,4,0,3.45617,1.00462,4-2-3-1,3-2-3-2,understat,18322,2223
+2022-10-23,Leeds,Fulham,2,3,1.96384,2.47512,4-2-3-1,4-2-3-1,understat,18325,2223
+2022-10-23,Southampton,Arsenal,1,1,0.622653,1.57897,4-4-2,4-3-3,understat,18328,2223
+2022-10-23,Wolves,Leicester,0,4,1.61785,0.989075,4-2-3-1,4-1-4-1,understat,18331,2223
+2022-10-23,Tottenham,Newcastle Utd,1,2,1.56513,1.1294,3-2-3-2,4-3-3,understat,18329,2223
+2022-10-24,West Ham,Bournemouth,2,0,1.97715,0.730443,4-2-3-1,4-2-3-1,understat,18330,2223
+2022-10-29,Leicester,Manchester City,0,1,0.693597,0.703827,3-2-2-3,4-3-3,understat,18338,2223
+2022-10-29,Bournemouth,Tottenham,2,3,0.887533,2.1946,3-2-2-2-1,3-2-3-2,understat,18333,2223
+2022-10-29,Brentford,Wolves,1,1,1.29257,0.557605,4-3-3,4-2-3-1,understat,18334,2223
+2022-10-29,Brighton,Chelsea,4,1,2.881,1.07554,4-2-3-1,3-2-2-2-1,understat,18335,2223
+2022-10-29,Crystal Palace,Southampton,1,0,1.00384,1.35803,4-2-3-1,4-4-2,understat,18336,2223
+2022-10-29,Newcastle Utd,Aston Villa,4,0,4.18808,0.270814,4-3-3,4-2-3-1,understat,18341,2223
+2022-10-29,Fulham,Everton,0,0,1.76438,1.19166,4-2-3-1,4-2-3-1,understat,18337,2223
+2022-10-29,Liverpool,Leeds,1,2,1.90889,1.61271,4-1-2-1-2,4-2-3-1,understat,18339,2223
+2022-10-30,Arsenal,Nott'ham Forest,5,0,3.00699,0.206127,4-3-3,4-3-3,understat,18332,2223
+2022-10-30,Manchester Utd,West Ham,1,0,1.7514,1.00033,4-2-3-1,4-2-3-1,understat,18340,2223
+2022-11-05,Leeds,Bournemouth,4,3,2.22532,1.55594,4-2-3-1,4-4-2,understat,18345,2223
+2022-11-05,Manchester City,Fulham,2,1,2.39332,0.843884,4-3-3,4-2-3-1,understat,18346,2223
+2022-11-05,Nott'ham Forest,Brentford,2,2,1.29696,1.2204,4-3-1-2,4-3-3,understat,18347,2223
+2022-11-05,Wolves,Brighton,2,3,1.29252,1.87375,4-3-3,4-2-3-1,understat,18351,2223
+2022-11-05,Everton,Leicester,0,2,1.3729,2.2679,4-3-3,4-1-4-1,understat,18344,2223
+2022-11-06,Chelsea,Arsenal,0,1,0.278815,2.37846,4-2-3-1,4-3-3,understat,18343,2223
+2022-11-06,Aston Villa,Manchester Utd,3,1,0.578563,0.517189,4-2-3-1,4-2-3-1,understat,18342,2223
+2022-11-06,Southampton,Newcastle Utd,1,4,1.65228,1.42101,4-2-3-1,4-3-3,understat,18348,2223
+2022-11-06,West Ham,Crystal Palace,1,2,0.192579,1.03344,4-2-3-1,4-2-3-1,understat,18350,2223
+2022-11-06,Tottenham,Liverpool,1,2,1.81736,1.46548,5-3-2,4-1-2-1-2,understat,18349,2223
+2022-11-12,Manchester City,Brentford,1,2,1.605,3.29012,4-3-3,3-2-3-2,understat,18356,2223
+2022-11-12,Bournemouth,Everton,3,0,2.45642,0.768756,4-4-2,4-3-3,understat,18352,2223
+2022-11-12,Liverpool,Southampton,3,1,2.74418,1.43427,4-3-3,4-2-3-1,understat,18355,2223
+2022-11-12,Nott'ham Forest,Crystal Palace,1,0,1.23752,1.14552,4-3-3,4-3-3,understat,18358,2223
+2022-11-12,Tottenham,Leeds,4,3,2.58046,1.71731,3-2-2-3,4-2-3-1,understat,18359,2223
+2022-11-12,West Ham,Leicester,0,2,0.720721,1.60566,4-2-3-1,4-1-4-1,understat,18360,2223
+2022-11-12,Newcastle Utd,Chelsea,1,0,1.3601,0.359105,4-3-3,3-2-2-2-1,understat,18357,2223
+2022-11-12,Wolves,Arsenal,0,2,0.512339,2.27996,5-3-2,4-3-3,understat,18361,2223
+2022-11-13,Brighton,Aston Villa,1,2,0.829107,1.15437,4-2-3-1,4-4-2,understat,18353,2223
+2022-11-13,Fulham,Manchester Utd,1,2,1.70218,3.37664,4-2-3-1,4-2-3-1,understat,18354,2223
+2022-12-26,Brentford,Tottenham,2,2,2.25263,0.883787,3-2-3-2,3-2-2-3,understat,18364,2223
+2022-12-26,Crystal Palace,Fulham,0,3,0.421754,2.69927,4-2-3-1,4-2-3-1,understat,18366,2223
+2022-12-26,Everton,Wolves,1,2,1.22653,1.22076,4-3-3,4-3-3,understat,18367,2223
+2022-12-26,Leicester,Newcastle Utd,0,3,0.31099,1.76382,4-2-3-1,4-3-3,understat,18369,2223
+2022-12-26,Southampton,Brighton,1,3,1.70709,1.00714,4-2-3-1,4-2-3-1,understat,18371,2223
+2022-12-26,Aston Villa,Liverpool,1,3,1.69155,3.50694,4-4-2,4-3-3,understat,18363,2223
+2022-12-26,Arsenal,West Ham,3,1,1.88828,1.02652,4-3-3,4-2-3-1,understat,18362,2223
+2022-12-27,Chelsea,Bournemouth,2,0,1.91378,0.44307,4-3-3,5-3-2,understat,18365,2223
+2022-12-27,Manchester Utd,Nott'ham Forest,3,0,2.13668,0.477076,4-2-3-1,4-3-3,understat,18370,2223
+2022-12-28,Leeds,Manchester City,1,3,0.603751,4.16249,4-3-3,4-3-3,understat,18368,2223
+2022-12-30,West Ham,Brentford,0,2,1.13979,1.51436,3-2-2-2-1,3-2-3-2,understat,18380,2223
+2022-12-30,Liverpool,Leicester,2,1,2.02463,0.863312,4-3-3,4-2-3-1,understat,18375,2223
+2022-12-31,Wolves,Manchester Utd,0,1,0.587672,2.44728,4-3-3,4-2-3-1,understat,18381,2223
+2022-12-31,Bournemouth,Crystal Palace,0,2,0.895819,1.75264,5-3-2,4-3-3,understat,18372,2223
+2022-12-31,Fulham,Southampton,2,1,1.49305,0.698711,4-2-3-1,3-2-2-2-1,understat,18374,2223
+2022-12-31,Manchester City,Everton,1,1,2.36333,0.0760019,3-2-2-3,5-4-1,understat,18376,2223
+2022-12-31,Newcastle Utd,Leeds,0,0,2.78846,0.517099,4-3-3,4-2-3-1,understat,18377,2223
+2022-12-31,Brighton,Arsenal,2,4,1.15663,3.22106,4-2-3-1,4-3-3,understat,18373,2223
+2023-01-01,Tottenham,Aston Villa,0,2,0.569383,1.21733,3-2-2-3,4-4-2,understat,18379,2223
+2023-01-01,Nott'ham Forest,Chelsea,1,1,0.985219,1.37305,4-3-3,4-3-3,understat,18378,2223
+2023-01-02,Brentford,Liverpool,3,1,2.0991,2.10461,3-2-3-2,4-3-3,understat,18384,2223
+2023-01-03,Arsenal,Newcastle Utd,0,0,0.970637,0.959523,4-3-3,4-3-3,understat,18382,2223
+2023-01-03,Everton,Brighton,1,4,1.16896,2.50731,4-3-3,4-2-3-1,understat,18387,2223
+2023-01-03,Leicester,Fulham,0,1,1.45221,1.33493,4-2-3-1,4-2-3-1,understat,18389,2223
+2023-01-03,Manchester Utd,Bournemouth,3,0,2.97383,0.679022,4-2-3-1,4-4-2,understat,18390,2223
+2023-01-04,Southampton,Nott'ham Forest,0,1,0.62937,1.22324,3-1-4-2,4-3-1-2,understat,18391,2223
+2023-01-04,Leeds,West Ham,2,2,1.2577,1.29245,4-2-3-1,4-2-3-1,understat,18388,2223
+2023-01-04,Aston Villa,Wolves,1,1,1.03226,0.832522,4-4-2,4-2-3-1,understat,18383,2223
+2023-01-04,Crystal Palace,Tottenham,0,4,0.787525,1.66514,4-2-3-1,3-2-2-2-1,understat,18386,2223
+2023-01-05,Chelsea,Manchester City,0,1,0.493576,1.71972,4-2-3-1,3-2-4-1,understat,18385,2223
+2023-01-12,Fulham,Chelsea,2,1,0.711266,2.39911,4-2-3-1,3-2-3-2,understat,18262,2223
+2023-01-13,Aston Villa,Leeds,2,1,1.64599,2.46295,4-4-2,4-2-3-1,understat,18392,2223
+2023-01-14,Manchester Utd,Manchester City,2,1,1.98228,0.73695,4-2-3-1,4-3-3,understat,18397,2223
+2023-01-14,Brighton,Liverpool,3,0,2.40062,1.28853,4-2-3-1,4-3-3,understat,18394,2223
+2023-01-14,Everton,Southampton,1,2,1.18191,1.08412,3-2-3-2,3-4-1-2,understat,18396,2223
+2023-01-14,Nott'ham Forest,Leicester,2,0,1.75313,0.803421,4-3-1-2,4-2-3-1,understat,18399,2223
+2023-01-14,Wolves,West Ham,1,0,0.806232,0.735105,4-3-3,4-3-3,understat,18401,2223
+2023-01-14,Brentford,Bournemouth,2,0,1.29815,0.269283,4-3-3,4-4-2,understat,18393,2223
+2023-01-15,Chelsea,Crystal Palace,1,0,2.12987,0.837366,4-2-3-1,4-2-3-1,understat,18395,2223
+2023-01-15,Newcastle Utd,Fulham,1,0,1.96256,0.989872,4-3-3,4-2-3-1,understat,18398,2223
+2023-01-15,Tottenham,Arsenal,0,2,1.71032,2.04232,3-2-2-2-1,4-3-3,understat,18400,2223
+2023-01-18,Crystal Palace,Manchester Utd,1,1,0.413339,1.39437,4-2-3-1,4-2-3-1,understat,18270,2223
+2023-01-19,Manchester City,Tottenham,4,2,2.34166,1.16499,4-2-3-1,3-2-2-2-1,understat,18267,2223
+2023-01-21,Liverpool,Chelsea,0,0,1.30125,1.84467,4-3-3,3-2-2-2-1,understat,18408,2223
+2023-01-21,Bournemouth,Nott'ham Forest,1,1,1.80549,1.57544,4-4-2,4-3-1-2,understat,18403,2223
+2023-01-21,Leicester,Brighton,2,2,1.35941,1.94491,4-4-2,4-2-3-1,understat,18407,2223
+2023-01-21,Southampton,Aston Villa,0,1,0.672444,1.16432,4-2-3-1,4-4-2,understat,18410,2223
+2023-01-21,West Ham,Everton,2,0,2.46879,0.286826,3-2-2-2-1,3-2-2-2-1,understat,18411,2223
+2023-01-21,Crystal Palace,Newcastle Utd,0,0,0.333154,1.44384,4-2-3-1,4-3-3,understat,18404,2223
+2023-01-22,Leeds,Brentford,0,0,0.374736,0.17114,4-2-3-1,3-2-3-2,understat,18406,2223
+2023-01-22,Manchester City,Wolves,3,0,3.32757,0.469277,3-2-4-1,4-3-3,understat,18409,2223
+2023-01-22,Arsenal,Manchester Utd,3,2,2.90273,0.272246,4-3-3,4-2-3-1,understat,18402,2223
+2023-01-23,Fulham,Tottenham,0,1,1.09339,0.993805,4-2-3-1,3-2-2-2-1,understat,18405,2223
+2023-02-03,Chelsea,Fulham,0,0,1.41471,0.493341,4-3-3,4-2-3-1,understat,18415,2223
+2023-02-04,Everton,Arsenal,1,0,2.09191,0.690102,4-5-1,4-3-3,understat,18416,2223
+2023-02-04,Aston Villa,Leicester,2,4,1.4989,2.49784,4-4-2,4-2-3-1,understat,18412,2223
+2023-02-04,Brentford,Southampton,3,0,2.36747,0.644385,4-3-3,4-2-3-1,understat,18413,2223
+2023-02-04,Brighton,Bournemouth,1,0,2.55696,0.908298,3-2-2-2-1,4-4-1-1,understat,18414,2223
+2023-02-04,Manchester Utd,Crystal Palace,2,1,2.07035,1.3798,4-2-3-1,4-2-3-1,understat,18417,2223
+2023-02-04,Wolves,Liverpool,3,0,2.63328,1.30193,4-4-2,4-3-3,understat,18421,2223
+2023-02-04,Newcastle Utd,West Ham,1,1,1.22883,1.27831,4-3-3,3-2-2-2-1,understat,18418,2223
+2023-02-05,Nott'ham Forest,Leeds,1,0,0.3325,1.12331,4-3-1-2,4-2-3-1,understat,18419,2223
+2023-02-05,Tottenham,Manchester City,1,0,1.42168,0.773747,3-2-2-2-1,4-4-2,understat,18420,2223
+2023-02-08,Manchester Utd,Leeds,2,2,2.00007,0.554798,4-2-3-1,4-2-3-1,understat,18279,2223
+2023-02-11,West Ham,Chelsea,1,1,1.07615,0.900465,3-2-2-2-1,4-2-3-1,understat,18431,2223
+2023-02-11,Arsenal,Brentford,1,1,1.36738,2.17538,4-3-3,3-2-3-2,understat,18422,2223
+2023-02-11,Crystal Palace,Brighton,1,1,0.928279,2.64981,4-2-3-1,4-2-3-1,understat,18424,2223
+2023-02-11,Fulham,Nott'ham Forest,2,0,1.69704,0.686824,4-2-3-1,4-2-3-1,understat,18425,2223
+2023-02-11,Leicester,Tottenham,4,1,1.41208,1.11709,4-2-3-1,3-2-2-2-1,understat,18427,2223
+2023-02-11,Southampton,Wolves,1,2,1.30203,0.615651,5-3-2,4-2-3-1,understat,18430,2223
+2023-02-11,Bournemouth,Newcastle Utd,1,1,1.54458,1.54853,4-4-1-1,4-3-3,understat,18423,2223
+2023-02-12,Leeds,Manchester Utd,0,2,1.89163,1.30375,4-2-3-1,4-2-3-1,understat,18426,2223
+2023-02-12,Manchester City,Aston Villa,3,1,3.60987,0.275348,3-2-4-1,4-4-2,understat,18429,2223
+2023-02-13,Liverpool,Everton,2,0,2.23291,0.402331,4-3-3,4-5-1,understat,18428,2223
+2023-02-15,Arsenal,Manchester City,1,3,1.70139,2.00841,4-3-3,3-2-4-1,understat,18312,2223
+2023-02-18,Aston Villa,Arsenal,2,4,0.335752,2.85981,4-4-2,4-3-3,understat,18432,2223
+2023-02-18,Brentford,Crystal Palace,1,1,0.610105,1.12202,4-3-3,4-4-2,understat,18433,2223
+2023-02-18,Brighton,Fulham,0,1,2.71375,0.224214,4-2-3-1,4-2-3-1,understat,18434,2223
+2023-02-18,Chelsea,Southampton,0,1,1.61723,0.619532,4-2-3-1,4-4-2,understat,18435,2223
+2023-02-18,Everton,Leeds,1,0,1.53811,0.597403,4-5-1,4-2-3-1,understat,18436,2223
+2023-02-18,Nott'ham Forest,Manchester City,1,1,1.12735,2.80966,4-3-2-1,3-2-4-1,understat,18439,2223
+2023-02-18,Wolves,Bournemouth,0,1,0.911415,1.15274,4-2-3-1,4-2-3-1,understat,18441,2223
+2023-02-18,Newcastle Utd,Liverpool,0,2,1.74852,2.16549,4-3-3,4-3-3,understat,18438,2223
+2023-02-19,Manchester Utd,Leicester,3,0,4.24663,1.39678,4-2-3-1,4-2-3-1,understat,18437,2223
+2023-02-19,Tottenham,West Ham,2,0,1.43042,0.365173,3-2-2-2-1,3-2-2-2-1,understat,18440,2223
+2023-02-24,Fulham,Wolves,1,1,0.913133,0.997097,4-2-3-1,4-4-2,understat,18445,2223
+2023-02-25,Everton,Aston Villa,0,2,1.54109,2.06037,4-1-4-1,4-4-2,understat,18444,2223
+2023-02-25,Leeds,Southampton,1,0,0.720048,0.391128,4-2-3-1,4-4-2,understat,18446,2223
+2023-02-25,Leicester,Arsenal,0,1,0.0203463,0.722059,4-3-3,4-3-3,understat,18447,2223
+2023-02-25,West Ham,Nott'ham Forest,4,0,3.05032,0.350849,4-3-3,4-3-2-1,understat,18451,2223
+2023-02-25,Bournemouth,Manchester City,1,4,1.08527,2.98206,5-4-1,3-2-4-1,understat,18442,2223
+2023-02-25,Crystal Palace,Liverpool,0,0,0.989086,1.35123,4-2-3-1,4-3-3,understat,18443,2223
+2023-02-26,Tottenham,Chelsea,2,0,0.926313,0.262281,3-2-2-2-1,4-2-3-1,understat,18450,2223
+2023-03-01,Liverpool,Wolves,2,0,2.70191,0.78681,4-3-3,4-2-3-1,understat,18264,2223
+2023-03-01,Arsenal,Everton,4,0,3.06919,1.604,4-3-3,4-5-1,understat,18269,2223
+2023-03-04,Manchester City,Newcastle Utd,2,0,1.34144,0.359809,4-2-3-1,4-3-3,understat,18458,2223
+2023-03-04,Arsenal,Bournemouth,3,2,2.46279,1.74267,4-3-3,5-4-1,understat,18452,2223
+2023-03-04,Aston Villa,Crystal Palace,1,0,0.890605,0.152761,4-2-3-1,4-2-3-1,understat,18453,2223
+2023-03-04,Brighton,West Ham,4,0,3.49993,0.250045,4-2-3-1,4-2-3-1,understat,18455,2223
+2023-03-04,Chelsea,Leeds,1,0,1.8678,0.633995,3-2-2-3,4-2-3-1,understat,18456,2223
+2023-03-04,Wolves,Tottenham,1,0,0.562477,1.25588,4-2-3-1,3-2-2-2-1,understat,18461,2223
+2023-03-04,Southampton,Leicester,1,0,1.34332,1.67051,4-2-3-1,4-2-3-1,understat,18460,2223
+2023-03-05,Nott'ham Forest,Everton,2,2,0.799733,1.70877,4-3-2-1,4-5-1,understat,18459,2223
+2023-03-05,Liverpool,Manchester Utd,7,0,3.44269,0.837542,4-3-3,4-2-3-1,understat,18457,2223
+2023-03-06,Brentford,Fulham,3,2,2.44358,1.67531,4-3-3,4-2-3-1,understat,18454,2223
+2023-03-11,Bournemouth,Liverpool,1,0,1.10128,2.13465,4-4-1-1,4-3-3,understat,18462,2223
+2023-03-11,Everton,Brentford,1,0,1.71599,1.95088,4-5-1,4-3-3,understat,18464,2223
+2023-03-11,Leeds,Brighton,2,2,0.596738,1.51388,4-2-3-1,4-2-3-1,understat,18466,2223
+2023-03-11,Leicester,Chelsea,1,3,2.36139,1.49478,3-2-2-3,3-2-2-3,understat,18467,2223
+2023-03-11,Tottenham,Nott'ham Forest,3,1,1.73482,1.62805,3-2-2-2-1,4-3-2-1,understat,18470,2223
+2023-03-11,Crystal Palace,Manchester City,0,1,0.185498,2.1884,4-2-3-1,4-2-3-1,understat,18463,2223
+2023-03-12,Fulham,Arsenal,0,3,0.61832,2.64355,4-2-3-1,4-3-3,understat,18465,2223
+2023-03-12,Manchester Utd,Southampton,0,0,0.910911,1.18053,4-1-4-1,4-2-3-1,understat,18468,2223
+2023-03-12,West Ham,Aston Villa,1,1,2.14634,1.99139,4-1-4-1,4-2-3-1,understat,18471,2223
+2023-03-12,Newcastle Utd,Wolves,2,1,2.45527,0.709895,4-3-3,4-2-3-1,understat,18469,2223
+2023-03-15,Southampton,Brentford,0,2,0.358977,1.66591,4-2-3-1,4-3-3,understat,18265,2223
+2023-03-15,Brighton,Crystal Palace,1,0,0.588727,1.21452,4-2-3-1,4-3-3,understat,18276,2223
+2023-03-17,Nott'ham Forest,Newcastle Utd,1,2,0.531985,2.50027,4-2-3-1,4-3-3,understat,18479,2223
+2023-03-18,Aston Villa,Bournemouth,3,0,3.45474,0.50014,4-2-3-1,4-4-1-1,understat,18473,2223
+2023-03-18,Brentford,Leicester,1,1,0.476467,1.42133,4-3-3,4-2-3-1,understat,18474,2223
+2023-03-18,Southampton,Tottenham,3,3,2.52077,1.88473,4-4-2,3-2-2-2-1,understat,18480,2223
+2023-03-18,Wolves,Leeds,2,4,2.76358,1.6549,4-3-3,4-2-3-1,understat,18481,2223
+2023-03-18,Chelsea,Everton,2,2,1.90027,1.64675,3-2-2-3,4-5-1,understat,18476,2223
+2023-03-19,Arsenal,Crystal Palace,4,1,1.53568,1.19194,4-3-3,4-2-3-1,understat,18472,2223
+2023-04-01,Manchester City,Liverpool,4,1,3.01243,0.318171,3-2-4-1,4-3-3,understat,18488,2223
+2023-04-01,Arsenal,Leeds,4,1,3.29548,0.497609,4-3-3,4-3-3,understat,18482,2223
+2023-04-01,Bournemouth,Fulham,2,1,3.14054,0.601049,4-4-1-1,4-2-3-1,understat,18483,2223
+2023-04-01,Brighton,Brentford,3,3,3.8195,1.2788,4-2-3-1,5-3-2,understat,18484,2223
+2023-04-01,Crystal Palace,Leicester,2,1,1.93471,0.198959,4-3-3,4-2-3-1,understat,18486,2223
+2023-04-01,Nott'ham Forest,Wolves,1,1,1.11441,0.383739,4-3-2-1,4-2-3-1,understat,18490,2223
+2023-04-01,Chelsea,Aston Villa,0,2,2.38024,0.765794,3-2-2-2-1,4-4-2,understat,18485,2223
+2023-04-02,West Ham,Southampton,1,0,1.40363,0.318261,4-3-3,4-4-2,understat,18491,2223
+2023-04-02,Newcastle Utd,Manchester Utd,2,0,3.33162,0.334127,4-3-3,4-2-3-1,understat,18489,2223
+2023-04-03,Everton,Tottenham,1,1,0.823365,1.39177,4-1-4-1,3-2-2-2-1,understat,18487,2223
+2023-04-04,Leicester,Aston Villa,1,2,0.671597,1.00159,4-3-3,4-4-2,understat,18263,2223
+2023-04-04,Bournemouth,Brighton,0,2,1.15322,2.63392,4-4-1-1,4-2-3-1,understat,18266,2223
+2023-04-04,Leeds,Nott'ham Forest,2,1,2.43248,0.613917,4-2-3-1,4-3-2-1,understat,18271,2223
+2023-04-04,Chelsea,Liverpool,0,0,2.18903,0.202217,3-2-3-2,4-3-3,understat,18281,2223
+2023-04-05,West Ham,Newcastle Utd,1,5,0.83342,2.84091,4-2-3-1,4-3-3,understat,18268,2223
+2023-04-05,Manchester Utd,Brentford,1,0,1.1445,0.64499,4-2-3-1,5-3-2,understat,18448,2223
+2023-04-08,Manchester Utd,Everton,2,0,4.38578,0.949183,4-2-3-1,4-4-2,understat,18498,2223
+2023-04-08,Aston Villa,Nott'ham Forest,2,0,1.42718,0.232452,4-4-2,3-2-2-2-1,understat,18492,2223
+2023-04-08,Brentford,Newcastle Utd,1,2,2.06521,1.02337,5-3-2,4-3-3,understat,18493,2223
+2023-04-08,Fulham,West Ham,0,1,0.456524,1.23261,4-2-3-1,4-4-2,understat,18494,2223
+2023-04-08,Leicester,Bournemouth,0,1,0.731965,1.92396,4-2-3-1,4-2-3-1,understat,18496,2223
+2023-04-08,Tottenham,Brighton,2,1,0.594139,1.47549,3-2-2-2-1,4-2-3-1,understat,18500,2223
+2023-04-08,Wolves,Chelsea,1,0,0.601153,0.815308,4-4-2,4-3-3,understat,18501,2223
+2023-04-08,Southampton,Manchester City,1,4,0.492801,3.05999,4-3-3,3-2-4-1,understat,18499,2223
+2023-04-09,Leeds,Crystal Palace,1,5,1.02075,3.22687,4-2-3-1,4-3-3,understat,18495,2223
+2023-04-09,Liverpool,Arsenal,2,2,4.64012,1.53631,4-3-3,4-3-3,understat,18497,2223
+2023-04-15,Aston Villa,Newcastle Utd,3,0,1.91802,0.425086,4-2-3-1,4-3-3,understat,18502,2223
+2023-04-15,Chelsea,Brighton,1,2,0.46331,2.52107,4-2-3-1,4-2-3-1,understat,18503,2223
+2023-04-15,Everton,Fulham,1,3,2.24262,1.92209,4-4-2,4-2-3-1,understat,18504,2223
+2023-04-15,Southampton,Crystal Palace,0,2,0.678449,0.86306,4-4-2,4-3-3,understat,18508,2223
+2023-04-15,Tottenham,Bournemouth,2,3,2.30604,1.20598,3-2-2-2-1,3-2-2-2-1,understat,18509,2223
+2023-04-15,Wolves,Brentford,2,0,0.93912,1.5133,4-4-2,4-3-3,understat,18511,2223
+2023-04-15,Manchester City,Leicester,3,1,1.60702,1.92692,3-2-4-1,3-2-2-2-1,understat,18506,2223
+2023-04-16,West Ham,Arsenal,2,2,1.96095,2.71782,4-3-3,4-3-3,understat,18510,2223
+2023-04-16,Nott'ham Forest,Manchester Utd,0,2,1.05289,3.33747,3-4-1-2,4-2-3-1,understat,18507,2223
+2023-04-17,Leeds,Liverpool,1,6,1.16748,2.65476,4-2-3-1,4-3-3,understat,18505,2223
+2023-04-21,Arsenal,Southampton,3,3,2.39609,1.43063,4-3-3,4-4-2,understat,18512,2223
+2023-04-22,Fulham,Leeds,2,1,1.43763,1.07482,4-2-3-1,4-2-3-1,understat,18517,2223
+2023-04-22,Brentford,Aston Villa,1,1,2.03162,1.66602,4-3-3,4-2-3-1,understat,18514,2223
+2023-04-22,Crystal Palace,Everton,0,0,0.368137,0.433712,4-3-3,4-2-3-1,understat,18516,2223
+2023-04-22,Leicester,Wolves,2,1,2.66929,0.59626,4-2-3-1,4-4-2,understat,18518,2223
+2023-04-22,Liverpool,Nott'ham Forest,3,2,3.32745,0.724666,4-3-3,3-2-2-2-1,understat,18519,2223
+2023-04-23,Bournemouth,West Ham,0,4,0.974687,2.52322,3-2-2-2-1,4-3-3,understat,18513,2223
+2023-04-23,Newcastle Utd,Tottenham,6,1,3.98532,0.883001,4-3-3,4-3-3,understat,18521,2223
+2023-04-25,Wolves,Crystal Palace,2,0,1.12829,0.580294,4-4-2,4-3-3,understat,18527,2223
+2023-04-25,Aston Villa,Fulham,1,0,0.839159,0.079864,4-2-3-1,4-2-3-1,understat,18528,2223
+2023-04-25,Leeds,Leicester,1,1,2.09645,2.08594,4-2-3-1,4-2-3-1,understat,18523,2223
+2023-04-26,Nott'ham Forest,Brighton,3,1,2.43846,2.33064,3-2-2-2-1,4-2-3-1,understat,18524,2223
+2023-04-26,West Ham,Liverpool,1,2,0.939348,1.7045,4-2-3-1,4-3-3,understat,18526,2223
+2023-04-26,Chelsea,Brentford,0,2,1.21124,0.695344,3-2-2-2-1,5-3-2,understat,18529,2223
+2023-04-26,Manchester City,Arsenal,4,1,2.01168,0.398372,4-3-3,4-3-3,understat,18531,2223
+2023-04-27,Everton,Newcastle Utd,1,4,0.777008,2.86368,4-3-3,4-3-3,understat,18522,2223
+2023-04-27,Southampton,Bournemouth,0,1,0.477034,0.988554,4-4-2,3-2-2-2-1,understat,18530,2223
+2023-04-27,Tottenham,Manchester Utd,2,2,2.37239,1.96508,3-2-2-2-1,4-2-3-1,understat,18525,2223
+2023-04-29,Crystal Palace,West Ham,4,3,2.31888,1.98262,4-3-3,4-2-3-1,understat,18536,2223
+2023-04-29,Brentford,Nott'ham Forest,2,1,1.32059,0.939693,4-3-3,3-2-2-2-1,understat,18534,2223
+2023-04-29,Brighton,Wolves,6,0,3.60471,0.603985,4-2-3-1,4-4-2,understat,18535,2223
+2023-04-30,Bournemouth,Leeds,4,1,2.51723,1.33691,4-2-3-1,3-2-2-3,understat,18533,2223
+2023-04-30,Fulham,Manchester City,1,2,0.431813,2.32338,4-2-3-1,3-2-4-1,understat,18537,2223
+2023-04-30,Manchester Utd,Aston Villa,1,0,1.3056,0.434738,4-1-4-1,4-2-3-1,understat,18540,2223
+2023-04-30,Newcastle Utd,Southampton,3,1,3.91457,0.897175,4-3-3,4-4-2,understat,18541,2223
+2023-04-30,Liverpool,Tottenham,4,3,2.42911,1.44927,4-3-3,3-2-2-2-1,understat,18539,2223
+2023-05-01,Leicester,Everton,2,2,3.32486,3.28648,4-3-3,4-2-3-1,understat,18538,2223
+2023-05-02,Arsenal,Chelsea,3,1,2.7832,0.785202,4-3-3,4-3-3,understat,18532,2223
+2023-05-03,Liverpool,Fulham,1,0,1.67372,0.740125,4-3-3,4-2-3-1,understat,18477,2223
+2023-05-03,Manchester City,West Ham,3,0,2.99908,0.492075,3-2-4-1,4-2-3-1,understat,18478,2223
+2023-05-04,Brighton,Manchester Utd,1,0,2.09953,1.32105,4-2-3-1,4-3-3,understat,18475,2223
+2023-05-06,Bournemouth,Chelsea,1,3,1.21755,1.76852,4-2-3-1,4-3-3,understat,18542,2223
+2023-05-06,Manchester City,Leeds,2,1,2.83472,0.140924,3-2-4-1,4-2-3-1,understat,18546,2223
+2023-05-06,Tottenham,Crystal Palace,1,0,1.15665,0.306669,4-4-2,4-3-3,understat,18549,2223
+2023-05-06,Wolves,Aston Villa,1,0,0.80605,1.50158,4-4-2,4-4-2,understat,18551,2223
+2023-05-06,Liverpool,Brentford,1,0,1.992,0.183892,4-3-3,5-3-2,understat,18545,2223
+2023-05-07,Newcastle Utd,Arsenal,0,2,1.37224,1.29061,4-3-3,4-3-3,understat,18547,2223
+2023-05-07,West Ham,Manchester Utd,1,0,1.76618,1.1942,4-2-3-1,4-2-3-1,understat,18550,2223
+2023-05-08,Fulham,Leicester,5,3,1.75276,2.92566,4-2-3-1,4-2-3-1,understat,18544,2223
+2023-05-08,Brighton,Everton,1,5,3.23717,2.94223,4-2-3-1,4-2-3-1,understat,18543,2223
+2023-05-08,Nott'ham Forest,Southampton,4,3,1.91326,3.31096,4-3-3,4-2-3-1,understat,18548,2223
+2023-05-13,Leeds,Newcastle Utd,2,2,2.01567,2.35118,4-3-3,4-3-3,understat,18558,2223
+2023-05-13,Aston Villa,Tottenham,2,1,1.79987,1.18505,4-4-2,3-2-2-3,understat,18553,2223
+2023-05-13,Chelsea,Nott'ham Forest,2,2,0.999181,1.96797,4-3-3,3-2-2-2-1,understat,18555,2223
+2023-05-13,Crystal Palace,Bournemouth,2,0,1.40237,0.262022,4-3-3,4-2-3-1,understat,18556,2223
+2023-05-13,Manchester Utd,Wolves,2,0,3.10118,0.268789,4-2-3-1,4-4-2,understat,18560,2223
+2023-05-13,Southampton,Fulham,0,2,0.149649,1.27085,4-2-3-1,4-2-3-1,understat,18561,2223
+2023-05-14,Brentford,West Ham,2,0,4.42571,0.203312,4-3-3,4-2-3-1,understat,18554,2223
+2023-05-14,Everton,Manchester City,0,3,1.18597,1.04338,4-2-3-1,4-2-3-1,understat,18557,2223
+2023-05-14,Arsenal,Brighton,0,3,0.958651,2.21276,4-3-3,4-2-3-1,understat,18552,2223
+2023-05-15,Leicester,Liverpool,0,3,0.527496,1.77085,4-2-3-1,4-3-3,understat,18559,2223
+2023-05-18,Newcastle Utd,Brighton,4,1,4.11359,0.593493,4-3-3,4-2-3-1,understat,18449,2223
+2023-05-20,Tottenham,Brentford,1,3,1.61667,1.15344,4-4-2,4-3-3,understat,18569,2223
+2023-05-20,Bournemouth,Manchester Utd,0,1,0.815723,1.71783,4-2-3-1,4-2-3-1,understat,18562,2223
+2023-05-20,Fulham,Crystal Palace,2,2,1.95519,1.70785,4-2-3-1,4-2-3-1,understat,18564,2223
+2023-05-20,Liverpool,Aston Villa,1,1,0.918508,1.46948,4-3-3,4-2-3-1,understat,18565,2223
+2023-05-20,Wolves,Everton,1,1,1.28976,2.46976,4-4-2,4-2-3-1,understat,18571,2223
+2023-05-20,Nott'ham Forest,Arsenal,1,0,1.1397,0.4902,3-2-2-2-1,4-3-3,understat,18568,2223
+2023-05-21,West Ham,Leeds,3,1,2.48001,0.645828,4-2-3-1,4-3-3,understat,18570,2223
+2023-05-21,Brighton,Southampton,3,1,2.41418,0.863659,4-2-3-1,4-1-4-1,understat,18563,2223
+2023-05-21,Manchester City,Chelsea,1,0,1.20557,1.15648,3-1-2-1-3,3-4-1-2,understat,18566,2223
+2023-05-22,Newcastle Utd,Leicester,0,0,2.05089,0.0839072,4-3-3,5-3-2,understat,18567,2223
+2023-05-24,Brighton,Manchester City,1,1,2.11486,1.92973,4-2-3-1,4-3-3,understat,18515,2223
+2023-05-25,Manchester Utd,Chelsea,4,1,4.92231,1.68364,4-2-3-1,4-3-3,understat,18520,2223
+2023-05-28,Arsenal,Wolves,5,0,3.02466,0.38772,4-3-3,4-3-3,understat,18572,2223
+2023-05-28,Aston Villa,Brighton,2,1,2.55845,1.23117,4-2-3-1,4-4-2,understat,18573,2223
+2023-05-28,Brentford,Manchester City,1,0,1.43893,1.18649,5-3-2,3-2-4-1,understat,18574,2223
+2023-05-28,Chelsea,Newcastle Utd,1,1,2.01924,1.51899,4-2-3-1,4-3-3,understat,18575,2223
+2023-05-28,Crystal Palace,Nott'ham Forest,1,1,1.00786,0.436439,4-2-3-1,3-2-2-2-1,understat,18576,2223
+2023-05-28,Everton,Bournemouth,1,0,1.12933,0.432084,3-2-2-2-1,4-2-3-1,understat,18577,2223
+2023-05-28,Leeds,Tottenham,1,4,1.19151,2.03315,5-4-1,4-4-2,understat,18578,2223
+2023-05-28,Leicester,West Ham,2,1,2.03013,0.970352,4-2-3-1,4-2-3-1,understat,18579,2223
+2023-05-28,Manchester Utd,Fulham,2,1,2.74766,1.88167,4-2-3-1,4-2-3-1,understat,18580,2223
+2023-05-28,Southampton,Liverpool,4,4,1.33964,4.00345,4-2-3-1,4-3-3,understat,18581,2223
+2023-08-11,Burnley,Manchester City,0,3,0.311032,2.40074,5-4-1,4-2-3-1,understat,22275,2324
+2023-08-12,Arsenal,Nott'ham Forest,2,1,0.84262,0.966305,4-3-3,3-2-2-3,understat,22276,2324
+2023-08-12,Bournemouth,West Ham,1,1,1.51025,1.4834,4-2-3-1,4-2-3-1,understat,22277,2324
+2023-08-12,Brighton,Luton,4,1,4.36748,1.88594,4-2-3-1,3-2-3-2,understat,22278,2324
+2023-08-12,Everton,Fulham,0,1,2.59001,1.58144,4-4-1-1,4-3-3,understat,22279,2324
+2023-08-12,Sheffield Utd,Crystal Palace,0,1,0.422704,2.27616,3-2-3-2,4-2-3-1,understat,22280,2324
+2023-08-12,Newcastle Utd,Aston Villa,5,1,4.32208,1.486,4-3-3,4-2-3-1,understat,22281,2324
+2023-08-13,Brentford,Tottenham,2,2,1.90756,1.45316,5-3-2,4-2-3-1,understat,22282,2324
+2023-08-13,Chelsea,Liverpool,1,1,1.93258,1.29994,3-2-2-2-1,4-3-3,understat,22283,2324
+2023-08-14,Manchester Utd,Wolves,1,0,1.97087,1.72228,4-1-4-1,4-4-2,understat,22284,2324
+2023-08-18,Nott'ham Forest,Sheffield Utd,2,1,1.37181,0.551038,3-2-2-3,3-2-2-2-1,understat,22285,2324
+2023-08-19,Wolves,Brighton,1,4,2.68821,3.15562,4-4-1-1,4-2-3-1,understat,22286,2324
+2023-08-19,Fulham,Brentford,0,3,0.399899,3.46888,4-3-3,4-3-3,understat,22287,2324
+2023-08-19,Liverpool,Bournemouth,3,1,3.25448,1.3867,4-3-3,4-2-3-1,understat,22288,2324
+2023-08-19,Tottenham,Manchester Utd,2,0,2.53904,2.44604,4-2-3-1,4-2-3-1,understat,22290,2324
+2023-08-19,Manchester City,Newcastle Utd,1,0,1.22528,0.257154,4-2-3-1,4-3-3,understat,22291,2324
+2023-08-20,Aston Villa,Everton,4,0,3.24336,0.721465,4-2-3-1,4-1-4-1,understat,22292,2324
+2023-08-20,West Ham,Chelsea,3,1,1.71234,1.60916,4-2-3-1,3-2-2-2-1,understat,22293,2324
+2023-08-21,Crystal Palace,Arsenal,0,1,1.06916,2.20593,4-2-3-1,4-3-3,understat,22294,2324
+2023-08-25,Chelsea,Luton,3,0,3.41419,0.465741,3-2-2-2-1,5-3-2,understat,22295,2324
+2023-08-26,Bournemouth,Tottenham,0,2,0.483582,2.26115,4-2-3-1,4-2-3-1,understat,22296,2324
+2023-08-26,Arsenal,Fulham,2,2,3.23088,0.849817,4-3-3,4-3-3,understat,22297,2324
+2023-08-26,Brentford,Crystal Palace,1,1,0.948011,1.06061,4-3-3,4-2-3-1,understat,22298,2324
+2023-08-26,Everton,Wolves,0,1,1.89792,1.40228,4-1-4-1,4-4-1-1,understat,22299,2324
+2023-08-26,Manchester Utd,Nott'ham Forest,3,2,3.02803,0.960354,4-2-3-1,3-2-2-2-1,understat,22300,2324
+2023-08-26,Brighton,West Ham,1,3,1.3743,2.9527,4-2-3-1,4-1-4-1,understat,22301,2324
+2023-08-27,Burnley,Aston Villa,1,3,0.630605,2.83691,4-4-2,3-2-2-2-1,understat,22302,2324
+2023-08-27,Sheffield Utd,Manchester City,1,2,0.762232,3.84804,3-2-3-2,4-2-3-1,understat,22303,2324
+2023-08-27,Newcastle Utd,Liverpool,1,2,1.62037,0.856121,4-3-3,4-3-3,understat,22304,2324
+2023-09-01,Luton,West Ham,1,2,2.02244,1.22528,5-3-2,4-2-3-1,understat,21925,2324
+2023-09-02,Sheffield Utd,Everton,2,2,1.575,2.73871,3-2-3-2,4-4-1-1,understat,21926,2324
+2023-09-02,Manchester City,Fulham,5,1,2.00152,1.46427,4-2-3-1,4-3-3,understat,21927,2324
+2023-09-02,Brentford,Bournemouth,2,2,3.07185,2.11013,4-3-3,4-2-3-1,understat,21928,2324
+2023-09-02,Burnley,Tottenham,2,5,1.66604,2.39785,4-4-2,4-2-3-1,understat,21929,2324
+2023-09-02,Chelsea,Nott'ham Forest,0,1,2.28442,1.1505,3-2-2-2-1,3-2-2-2-1,understat,21930,2324
+2023-09-02,Brighton,Newcastle Utd,3,1,1.32258,0.90476,4-2-3-1,4-3-3,understat,21931,2324
+2023-09-03,Crystal Palace,Wolves,3,2,2.32935,1.13911,4-2-3-1,4-4-1-1,understat,21932,2324
+2023-09-03,Liverpool,Aston Villa,3,0,2.73138,0.615503,4-3-3,4-4-2,understat,21933,2324
+2023-09-03,Arsenal,Manchester Utd,3,1,1.90973,0.966109,4-3-3,4-2-3-1,understat,21934,2324
+2023-09-16,Wolves,Liverpool,1,3,0.538833,2.82701,4-2-3-1,4-3-3,understat,21935,2324
+2023-09-16,Tottenham,Sheffield Utd,2,1,2.15909,0.790655,4-2-3-1,3-2-3-2,understat,21936,2324
+2023-09-16,West Ham,Manchester City,1,3,0.895632,4.15046,4-2-3-1,4-2-3-1,understat,21937,2324
+2023-09-16,Aston Villa,Crystal Palace,3,1,2.31518,1.11696,4-2-3-1,4-2-3-1,understat,21938,2324
+2023-09-16,Fulham,Luton,1,0,1.75704,1.45705,4-3-3,5-3-2,understat,21939,2324
+2023-09-16,Manchester Utd,Brighton,1,3,0.719951,1.93908,4-1-2-1-2,4-2-3-1,understat,21940,2324
+2023-09-16,Newcastle Utd,Brentford,1,0,1.50126,0.633678,4-3-3,5-3-2,understat,21943,2324
+2023-09-17,Bournemouth,Chelsea,0,0,1.32515,1.39677,4-2-3-1,4-2-3-1,understat,21942,2324
+2023-09-17,Everton,Arsenal,0,1,0.28317,0.802605,4-5-1,4-3-3,understat,21941,2324
+2023-09-18,Nott'ham Forest,Burnley,1,1,0.705795,0.807651,4-2-3-1,4-2-3-1,understat,21944,2324
+2023-09-23,Luton,Wolves,1,1,2.24101,0.762984,3-2-2-3,4-2-3-1,understat,21945,2324
+2023-09-23,Manchester City,Nott'ham Forest,2,0,1.33984,0.729109,4-2-3-1,5-4-1,understat,21946,2324
+2023-09-23,Crystal Palace,Fulham,0,0,0.37236,0.542678,4-2-3-1,4-3-3,understat,21948,2324
+2023-09-23,Brentford,Everton,1,3,1.57402,2.51497,4-3-3,4-4-1-1,understat,21949,2324
+2023-09-23,Burnley,Manchester Utd,0,1,0.935444,0.840273,4-3-3,4-2-3-1,understat,21950,2324
+2023-09-24,Chelsea,Aston Villa,0,1,1.19716,1.13479,4-2-3-1,4-2-3-1,understat,21947,2324
+2023-09-24,Brighton,Bournemouth,3,1,2.14533,1.58984,4-2-3-1,4-2-3-1,understat,21951,2324
+2023-09-24,Arsenal,Tottenham,2,2,2.3429,2.21166,4-3-3,4-2-3-1,understat,21952,2324
+2023-09-24,Liverpool,West Ham,3,1,4.14262,1.53878,4-3-3,4-2-3-1,understat,21953,2324
+2023-09-24,Sheffield Utd,Newcastle Utd,0,8,0.579392,5.1082,3-2-2-2-1,4-3-3,understat,21954,2324
+2023-09-30,Aston Villa,Brighton,6,1,1.90746,1.72819,4-2-3-1,4-2-3-1,understat,21955,2324
+2023-09-30,Everton,Luton,1,2,3.65377,1.5102,4-4-1-1,3-2-2-2-1,understat,21956,2324
+2023-09-30,Manchester Utd,Crystal Palace,0,1,1.55408,1.19015,4-2-3-1,4-2-3-1,understat,21957,2324
+2023-09-30,Newcastle Utd,Burnley,2,0,3.08516,0.801849,4-3-3,4-2-3-1,understat,21958,2324
+2023-09-30,Bournemouth,Arsenal,0,4,0.644443,4.0742,4-2-3-1,4-3-3,understat,21959,2324
+2023-09-30,West Ham,Sheffield Utd,2,0,3.19753,0.911997,4-2-3-1,3-2-3-2,understat,21960,2324
+2023-09-30,Wolves,Manchester City,2,1,0.673985,0.98075,3-2-2-3,4-2-3-1,understat,21961,2324
+2023-09-30,Tottenham,Liverpool,2,1,2.18823,1.12299,4-2-3-1,4-3-3,understat,21962,2324
+2023-10-01,Nott'ham Forest,Brentford,1,1,0.800317,1.75862,4-3-3,4-3-3,understat,21963,2324
+2023-10-02,Fulham,Chelsea,0,2,0.889383,1.98461,4-3-3,4-3-3,understat,21964,2324
+2023-10-03,Luton,Burnley,1,2,1.53058,0.920206,3-2-2-2-1,4-3-3,understat,22289,2324
+2023-10-07,Luton,Tottenham,0,1,0.848118,2.37947,4-4-2,4-2-3-1,understat,21971,2324
+2023-10-07,Burnley,Chelsea,1,4,0.956642,1.97566,4-3-3,4-3-3,understat,21967,2324
+2023-10-07,Everton,Bournemouth,3,0,3.16482,0.981732,4-4-1-1,4-2-3-1,understat,21969,2324
+2023-10-07,Fulham,Sheffield Utd,3,1,2.26612,0.251809,4-3-3,3-2-3-2,understat,21970,2324
+2023-10-07,Manchester Utd,Brentford,2,1,1.29356,1.02509,4-2-3-1,3-2-3-2,understat,21972,2324
+2023-10-07,Crystal Palace,Nott'ham Forest,0,0,0.982452,1.22105,4-3-3,4-3-3,understat,21968,2324
+2023-10-08,Brighton,Liverpool,2,2,2.23187,2.51029,4-2-3-1,4-3-3,understat,21966,2324
+2023-10-08,West Ham,Newcastle Utd,2,2,0.931345,1.97865,4-2-3-1,4-3-3,understat,21973,2324
+2023-10-08,Wolves,Aston Villa,1,1,1.76232,1.81618,3-2-2-3,4-4-2,understat,21974,2324
+2023-10-08,Arsenal,Manchester City,1,0,0.386558,0.858071,4-3-3,4-3-3,understat,21965,2324
+2023-10-21,Liverpool,Everton,2,0,2.28568,0.0937725,4-3-3,4-4-1-1,understat,21979,2324
+2023-10-21,Bournemouth,Wolves,1,2,1.01839,2.30454,4-2-3-1,3-2-2-3,understat,21975,2324
+2023-10-21,Brentford,Burnley,3,0,3.15685,0.693129,4-3-3,4-2-3-1,understat,21977,2324
+2023-10-21,Manchester City,Brighton,2,1,0.962509,0.963733,3-2-4-1,4-2-3-1,understat,21980,2324
+2023-10-21,Newcastle Utd,Crystal Palace,4,0,3.73336,1.08795,4-3-3,4-3-3,understat,21981,2324
+2023-10-21,Nott'ham Forest,Luton,2,2,3.27549,1.49555,4-3-3,4-4-2,understat,21982,2324
+2023-10-21,Chelsea,Arsenal,2,2,1.71838,1.05791,4-2-3-1,4-3-3,understat,21978,2324
+2023-10-21,Sheffield Utd,Manchester Utd,1,2,1.41074,1.46187,4-4-2,4-2-3-1,understat,21983,2324
+2023-10-22,Aston Villa,West Ham,4,1,2.34143,0.659622,4-4-2,4-2-3-1,understat,21976,2324
+2023-10-23,Tottenham,Fulham,2,0,1.63523,0.745838,4-2-3-1,4-2-3-1,understat,21984,2324
+2023-10-27,Crystal Palace,Tottenham,1,2,0.561834,0.989103,4-2-3-1,4-2-3-1,understat,21990,2324
+2023-10-28,Chelsea,Brentford,0,2,1.71801,2.48137,4-2-3-1,3-2-3-2,understat,21989,2324
+2023-10-28,Bournemouth,Burnley,2,1,1.10052,0.90255,4-2-3-1,4-3-3,understat,21985,2324
+2023-10-28,Arsenal,Sheffield Utd,5,0,3.03496,0.0281554,4-3-3,4-4-2,understat,21986,2324
+2023-10-28,Wolves,Newcastle Utd,2,2,0.863393,2.31987,4-4-2,4-3-3,understat,21994,2324
+2023-10-29,West Ham,Everton,0,1,0.618578,0.733813,4-2-3-1,4-4-1-1,understat,21993,2324
+2023-10-29,Aston Villa,Luton,3,1,3.07654,0.453117,4-4-2,5-3-2,understat,21987,2324
+2023-10-29,Brighton,Fulham,1,1,1.31996,0.552523,3-2-2-2-1,4-2-3-1,understat,21988,2324
+2023-10-29,Liverpool,Nott'ham Forest,3,0,2.70428,0.642014,4-3-3,5-4-1,understat,21991,2324
+2023-10-29,Manchester Utd,Manchester City,0,3,0.714628,4.54595,4-2-3-1,4-2-3-1,understat,21992,2324
+2023-11-04,Fulham,Manchester Utd,0,1,1.18241,0.697095,4-2-3-1,4-2-3-1,understat,21998,2324
+2023-11-04,Brentford,West Ham,3,2,1.82944,1.75505,4-3-3,4-4-2,understat,21995,2324
+2023-11-04,Burnley,Crystal Palace,0,2,1.4998,1.43653,4-4-2,4-2-3-1,understat,21996,2324
+2023-11-04,Everton,Brighton,1,1,0.617607,0.442489,4-4-1-1,4-3-3,understat,21997,2324
+2023-11-04,Manchester City,Bournemouth,6,1,2.39949,0.643127,3-2-2-2-1,5-4-1,understat,22000,2324
+2023-11-04,Sheffield Utd,Wolves,2,1,1.10165,1.14803,3-4-1-2,4-4-1-1,understat,22003,2324
+2023-11-04,Newcastle Utd,Arsenal,1,0,1.12355,0.535473,4-3-3,4-3-3,understat,22001,2324
+2023-11-05,Nott'ham Forest,Aston Villa,2,0,0.592447,1.33116,4-3-3,4-4-2,understat,22002,2324
+2023-11-05,Luton,Liverpool,1,1,1.3411,3.03925,3-2-2-2-1,4-3-3,understat,21999,2324
+2023-11-06,Tottenham,Chelsea,1,4,0.959108,4.05865,4-2-3-1,4-2-3-1,understat,22004,2324
+2023-11-11,Wolves,Tottenham,2,1,1.90884,0.432315,3-2-3-2,4-3-3,understat,22014,2324
+2023-11-11,Arsenal,Burnley,3,1,2.63194,0.327706,4-3-3,4-4-2,understat,22006,2324
+2023-11-11,Crystal Palace,Everton,2,3,1.89194,1.7904,4-2-3-1,4-4-1-1,understat,22010,2324
+2023-11-11,Manchester Utd,Luton,1,0,2.74105,0.408265,4-2-3-1,3-2-2-2-1,understat,22012,2324
+2023-11-11,Bournemouth,Newcastle Utd,2,0,2.78424,0.306141,4-2-3-1,4-3-3,understat,22005,2324
+2023-11-12,Aston Villa,Fulham,3,1,2.86039,0.648745,4-2-2-2,4-2-3-1,understat,22007,2324
+2023-11-12,Brighton,Sheffield Utd,1,1,1.08601,0.84434,4-2-3-1,3-2-2-2-1,understat,22008,2324
+2023-11-12,Liverpool,Brentford,3,0,1.56004,1.44954,4-3-3,5-3-2,understat,22011,2324
+2023-11-12,West Ham,Nott'ham Forest,3,2,2.06402,1.42128,4-2-3-1,4-3-3,understat,22013,2324
+2023-11-12,Chelsea,Manchester City,4,4,3.47238,3.19324,4-2-3-1,3-2-4-1,understat,22009,2324
+2023-11-25,Manchester City,Liverpool,1,1,1.79622,0.766278,3-2-4-1,4-3-3,understat,22020,2324
+2023-11-25,Burnley,West Ham,1,2,1.44228,1.36963,4-4-2,4-2-3-1,understat,22016,2324
+2023-11-25,Luton,Crystal Palace,2,1,0.996153,1.83546,3-2-2-2-1,4-2-3-1,understat,22019,2324
+2023-11-25,Newcastle Utd,Chelsea,4,1,2.15227,0.968061,4-3-3,4-2-3-1,understat,22021,2324
+2023-11-25,Nott'ham Forest,Brighton,2,3,2.22655,1.21792,4-1-4-1,4-2-3-1,understat,22022,2324
+2023-11-25,Sheffield Utd,Bournemouth,1,3,0.816227,3.13975,3-2-2-2-1,4-2-3-1,understat,22023,2324
+2023-11-25,Brentford,Arsenal,0,1,1.66315,1.82699,5-3-2,4-3-3,understat,22015,2324
+2023-11-26,Tottenham,Aston Villa,1,2,2.22542,2.39755,4-2-3-1,4-4-2,understat,22024,2324
+2023-11-26,Everton,Manchester Utd,0,3,2.49764,2.07334,4-4-1-1,4-2-3-1,understat,22017,2324
+2023-11-27,Fulham,Wolves,3,2,2.49057,1.57875,4-2-3-1,3-2-3-2,understat,22018,2324
+2023-12-02,Arsenal,Wolves,2,1,3.30368,1.07886,4-3-3,3-2-3-2,understat,22026,2324
+2023-12-02,Brentford,Luton,3,1,3.25952,0.227176,4-3-3,3-2-2-2-1,understat,22027,2324
+2023-12-02,Burnley,Sheffield Utd,5,0,2.60469,0.618131,4-4-2,3-2-2-2-1,understat,22028,2324
+2023-12-02,Nott'ham Forest,Everton,0,1,0.673085,0.623789,4-3-3,4-4-1-1,understat,22033,2324
+2023-12-02,Newcastle Utd,Manchester Utd,1,0,2.90191,0.422674,4-3-3,4-2-3-1,understat,22032,2324
+2023-12-03,Bournemouth,Aston Villa,2,2,2.54937,0.89511,4-2-3-1,4-4-2,understat,22025,2324
+2023-12-03,Chelsea,Brighton,3,2,1.66304,0.855058,4-2-3-1,4-2-3-1,understat,22029,2324
+2023-12-03,Liverpool,Fulham,4,3,2.72831,1.51005,4-3-3,4-2-3-1,understat,22030,2324
+2023-12-03,West Ham,Crystal Palace,1,1,1.1466,0.987682,4-2-3-1,4-2-3-1,understat,22034,2324
+2023-12-03,Manchester City,Tottenham,3,3,2.90729,0.433077,3-2-4-1,4-2-3-1,understat,22031,2324
+2023-12-05,Wolves,Burnley,1,0,1.11886,0.781542,3-2-2-3,4-4-2,understat,22042,2324
+2023-12-05,Luton,Arsenal,3,4,0.526254,2.58815,3-2-2-2-1,4-3-3,understat,22039,2324
+2023-12-06,Brighton,Brentford,2,1,1.54099,1.22007,4-2-3-1,4-4-2,understat,22036,2324
+2023-12-06,Fulham,Nott'ham Forest,5,0,3.09427,0.218659,4-2-3-1,4-2-3-1,understat,22038,2324
+2023-12-06,Sheffield Utd,Liverpool,0,2,0.834172,1.80116,3-2-2-2-1,4-3-3,understat,22040,2324
+2023-12-06,Crystal Palace,Bournemouth,0,2,1.26441,1.79997,4-2-3-1,4-2-3-1,understat,22043,2324
+2023-12-06,Aston Villa,Manchester City,1,0,2.1922,1.00198,4-4-1-1,3-2-4-1,understat,22035,2324
+2023-12-06,Manchester Utd,Chelsea,2,1,4.03949,2.3512,4-2-3-1,4-2-3-1,understat,22044,2324
+2023-12-07,Everton,Newcastle Utd,3,0,2.95393,1.29564,4-4-1-1,4-3-3,understat,22037,2324
+2023-12-07,Tottenham,West Ham,1,2,1.61268,1.7409,4-2-3-1,4-3-3,understat,22041,2324
+2023-12-09,Crystal Palace,Liverpool,1,2,1.79152,1.3708,4-3-3,4-3-3,understat,22047,2324
+2023-12-09,Brighton,Burnley,1,1,2.96247,1.05162,4-2-3-1,4-4-2,understat,22046,2324
+2023-12-09,Manchester Utd,Bournemouth,0,3,1.11296,1.9742,4-2-3-1,4-2-3-1,understat,22051,2324
+2023-12-09,Sheffield Utd,Brentford,1,0,0.841976,0.644638,4-1-4-1,4-3-3,understat,22052,2324
+2023-12-09,Wolves,Nott'ham Forest,1,1,1.02199,1.21801,3-2-2-3,3-2-3-2,understat,22054,2324
+2023-12-09,Aston Villa,Arsenal,1,0,0.628499,1.71667,4-4-1-1,4-3-3,understat,22045,2324
+2023-12-10,Everton,Chelsea,2,0,1.11437,0.885512,4-4-1-1,4-2-3-1,understat,22048,2324
+2023-12-10,Fulham,West Ham,5,0,2.1884,0.983,4-2-3-1,4-4-1-1,understat,22049,2324
+2023-12-10,Luton,Manchester City,1,2,0.689037,2.23353,3-2-2-3,4-2-3-1,understat,22050,2324
+2023-12-10,Tottenham,Newcastle Utd,4,1,4.40118,1.61368,4-2-3-1,4-3-3,understat,22053,2324
+2023-12-15,Nott'ham Forest,Tottenham,0,2,1.70569,1.60738,3-2-3-2,4-2-3-1,understat,22063,2324
+2023-12-16,Chelsea,Sheffield Utd,2,0,3.27322,0.44014,4-2-3-1,4-1-4-1,understat,22059,2324
+2023-12-16,Manchester City,Crystal Palace,2,2,2.41646,1.64977,4-2-3-1,5-4-1,understat,22061,2324
+2023-12-16,Newcastle Utd,Fulham,3,0,4.27933,0.471042,4-3-3,4-2-3-1,understat,22062,2324
+2023-12-16,Burnley,Everton,0,2,0.811435,2.22305,4-4-2,5-4-1,understat,22058,2324
+2023-12-17,Arsenal,Brighton,2,0,2.76976,0.663054,4-3-3,4-2-3-1,understat,22056,2324
+2023-12-17,Brentford,Aston Villa,1,2,0.796812,1.4664,3-2-3-2,3-2-3-2,understat,22057,2324
+2023-12-17,West Ham,Wolves,3,0,1.03828,0.556206,4-2-3-1,3-2-2-3,understat,22064,2324
+2023-12-17,Liverpool,Manchester Utd,0,0,1.97111,0.632715,4-3-3,4-2-3-1,understat,22060,2324
+2023-12-21,Crystal Palace,Brighton,1,1,1.65409,1.33653,4-3-3,4-2-3-1,understat,22066,2324
+2023-12-22,Aston Villa,Sheffield Utd,1,1,1.21861,0.646159,4-4-1-1,3-2-2-2-1,understat,22065,2324
+2023-12-23,West Ham,Manchester Utd,2,0,1.51468,0.730496,4-2-3-1,4-2-3-1,understat,22072,2324
+2023-12-23,Fulham,Burnley,0,2,1.38096,0.41714,4-2-3-1,4-4-2,understat,22067,2324
+2023-12-23,Luton,Newcastle Utd,1,0,1.81844,1.41488,3-2-2-2-1,4-3-3,understat,22069,2324
+2023-12-23,Nott'ham Forest,Bournemouth,2,3,0.791806,1.89067,4-2-3-1,4-2-3-1,understat,22070,2324
+2023-12-23,Tottenham,Everton,2,1,1.57527,1.98385,4-2-3-1,4-2-3-1,understat,22071,2324
+2023-12-23,Liverpool,Arsenal,1,1,0.982901,0.851681,4-3-3,4-3-3,understat,22068,2324
+2023-12-24,Wolves,Chelsea,2,1,1.74626,1.75447,3-2-2-2-1,4-2-3-1,understat,22073,2324
+2023-12-26,Newcastle Utd,Nott'ham Forest,1,3,2.79106,3.1074,4-3-3,4-2-3-1,understat,22083,2324
+2023-12-26,Bournemouth,Fulham,3,0,2.07911,0.324365,4-2-3-1,4-2-3-1,understat,22075,2324
+2023-12-26,Sheffield Utd,Luton,2,3,3.61788,0.715575,4-4-2,3-2-2-2-1,understat,22084,2324
+2023-12-26,Burnley,Liverpool,0,2,0.972389,1.68451,4-4-2,4-3-3,understat,22079,2324
+2023-12-26,Manchester Utd,Aston Villa,3,2,1.20104,1.83637,4-2-3-1,4-2-3-1,understat,22082,2324
+2023-12-27,Brentford,Wolves,1,4,2.59347,1.89483,4-3-3,3-2-2-2-1,understat,22077,2324
+2023-12-27,Chelsea,Crystal Palace,2,1,2.73005,0.958077,4-2-3-1,4-3-3,understat,22080,2324
+2023-12-27,Everton,Manchester City,1,3,1.23529,2.28321,4-2-3-1,4-2-3-1,understat,22081,2324
+2023-12-28,Brighton,Tottenham,4,2,3.84702,2.06955,4-1-2-1-2,4-2-3-1,understat,22078,2324
+2023-12-28,Arsenal,West Ham,0,2,2.7884,1.59711,4-3-3,4-2-3-1,understat,22076,2324
+2023-12-30,Luton,Chelsea,2,3,2.64093,1.57463,3-2-2-2-1,4-2-3-1,understat,22089,2324
+2023-12-30,Aston Villa,Burnley,3,2,2.92587,1.11923,4-4-1-1,4-4-2,understat,22085,2324
+2023-12-30,Crystal Palace,Brentford,3,1,1.61057,1.28731,4-3-3,3-2-3-2,understat,22086,2324
+2023-12-30,Manchester City,Sheffield Utd,2,0,2.24229,0.263211,4-2-3-1,3-2-2-2-1,understat,22090,2324
+2023-12-30,Wolves,Everton,3,0,2.64477,0.519641,3-2-2-2-1,5-4-1,understat,22094,2324
+2023-12-30,Nott'ham Forest,Manchester Utd,2,1,0.744348,0.651905,4-2-3-1,4-2-3-1,understat,22091,2324
+2023-12-31,Fulham,Arsenal,2,1,1.52829,1.6591,4-2-3-1,4-3-3,understat,22087,2324
+2023-12-31,Tottenham,Bournemouth,3,1,2.15027,1.58229,4-3-3,4-2-3-1,understat,22092,2324
+2024-01-01,Liverpool,Newcastle Utd,4,2,6.67151,0.910974,4-3-3,4-3-3,understat,22088,2324
+2024-01-02,West Ham,Brighton,0,0,0.9831,2.1552,4-2-3-1,4-3-1-2,understat,22093,2324
+2024-01-12,Burnley,Luton,1,1,1.52023,0.965167,4-4-2,3-2-2-2-1,understat,22096,2324
+2024-01-13,Chelsea,Fulham,1,0,2.0456,0.697847,4-2-3-1,4-2-3-1,understat,22097,2324
+2024-01-13,Newcastle Utd,Manchester City,2,3,1.23638,2.55452,4-3-3,4-2-3-1,understat,22100,2324
+2024-01-14,Everton,Aston Villa,0,0,1.03664,1.3435,4-2-3-1,4-4-2,understat,22098,2324
+2024-01-14,Manchester Utd,Tottenham,2,2,0.923233,1.31224,4-2-3-1,4-3-3,understat,22099,2324
+2024-01-20,Arsenal,Crystal Palace,5,0,3.52167,0.288083,4-3-3,3-2-2-3,understat,22103,2324
+2024-01-20,Brentford,Nott'ham Forest,3,2,1.94219,1.22251,3-2-3-2,4-2-3-1,understat,22104,2324
+2024-01-21,Sheffield Utd,West Ham,2,2,2.61362,2.4241,4-1-4-1,4-4-1-1,understat,22101,2324
+2024-01-21,Bournemouth,Liverpool,0,4,0.834585,1.53344,4-2-3-1,4-3-3,understat,22102,2324
+2024-01-22,Brighton,Wolves,0,0,1.3701,1.14116,4-3-3,3-2-2-2-1,understat,22095,2324
+2024-01-30,Nott'ham Forest,Arsenal,1,2,0.631618,1.39143,4-2-3-1,4-3-3,understat,22108,2324
+2024-01-30,Fulham,Everton,0,0,2.37499,2.83317,4-2-3-1,4-4-1-1,understat,22106,2324
+2024-01-30,Luton,Brighton,4,0,3.63312,1.01366,3-2-2-2-1,3-2-2-2-1,understat,22107,2324
+2024-01-30,Crystal Palace,Sheffield Utd,3,2,1.1601,0.768467,4-3-3,4-1-4-1,understat,22112,2324
+2024-01-30,Aston Villa,Newcastle Utd,1,3,1.44485,3.3224,4-4-2,4-3-3,understat,22105,2324
+2024-01-31,Tottenham,Brentford,3,2,3.36194,1.59637,4-2-3-1,3-2-3-2,understat,22109,2324
+2024-01-31,Manchester City,Burnley,3,1,1.84756,1.49114,4-2-3-1,4-4-2,understat,22114,2324
+2024-01-31,Liverpool,Chelsea,4,1,3.6627,0.477972,4-3-3,4-2-3-1,understat,22113,2324
+2024-02-01,West Ham,Bournemouth,1,1,1.3128,1.13487,4-3-2-1,4-2-3-1,understat,22110,2324
+2024-02-01,Wolves,Manchester Utd,3,4,2.27609,3.22698,3-2-2-2-1,4-2-3-1,understat,22111,2324
+2024-02-03,Everton,Tottenham,2,2,3.25881,0.922371,4-4-1-1,4-2-3-1,understat,22121,2324
+2024-02-03,Brighton,Crystal Palace,4,1,1.92591,0.241137,3-2-2-2-1,4-3-3,understat,22118,2324
+2024-02-03,Burnley,Fulham,2,2,1.00428,1.28806,4-4-2,4-2-3-1,understat,22119,2324
+2024-02-03,Newcastle Utd,Luton,4,4,2.37353,2.67463,4-3-3,3-2-2-2-1,understat,22123,2324
+2024-02-03,Sheffield Utd,Aston Villa,0,5,1.52784,2.99015,5-4-1,4-2-3-1,understat,22124,2324
+2024-02-04,Bournemouth,Nott'ham Forest,1,1,1.1895,0.456548,4-2-3-1,4-2-3-1,understat,22115,2324
+2024-02-04,Chelsea,Wolves,2,4,2.35967,2.48996,4-2-3-1,3-2-2-2-1,understat,22120,2324
+2024-02-04,Manchester Utd,West Ham,3,0,0.96721,1.1807,4-2-3-1,4-2-3-1,understat,22122,2324
+2024-02-04,Arsenal,Liverpool,3,1,2.8526,0.542052,4-3-3,4-3-3,understat,22116,2324
+2024-02-05,Brentford,Manchester City,1,3,0.865741,2.10785,3-2-3-2,4-1-4-1,understat,22117,2324
+2024-02-10,Manchester City,Everton,2,0,1.58971,0.192072,4-1-4-1,4-2-3-1,understat,22130,2324
+2024-02-10,Fulham,Bournemouth,3,1,1.7456,2.60612,4-2-3-1,4-2-3-1,understat,22127,2324
+2024-02-10,Liverpool,Burnley,3,1,3.14734,1.11123,4-3-3,4-4-2,understat,22128,2324
+2024-02-10,Luton,Sheffield Utd,1,3,1.76215,1.98283,3-2-2-2-1,5-4-1,understat,22129,2324
+2024-02-10,Tottenham,Brighton,2,1,2.10928,1.49285,4-2-3-1,4-3-3,understat,22132,2324
+2024-02-10,Wolves,Brentford,0,2,1.05781,1.84908,3-2-2-2-1,3-2-3-2,understat,22134,2324
+2024-02-10,Nott'ham Forest,Newcastle Utd,2,3,0.968075,0.511375,4-2-3-1,4-3-3,understat,22131,2324
+2024-02-11,West Ham,Arsenal,0,6,0.191065,3.99893,4-2-3-1,4-3-3,understat,22133,2324
+2024-02-11,Aston Villa,Manchester Utd,1,2,2.64675,2.44591,4-2-3-1,4-2-3-1,understat,22125,2324
+2024-02-12,Crystal Palace,Chelsea,1,3,0.719516,1.26948,4-2-3-1,4-2-3-1,understat,22126,2324
+2024-02-17,Brentford,Liverpool,1,4,1.69518,3.08952,3-2-3-2,4-3-3,understat,22135,2324
+2024-02-17,Burnley,Arsenal,0,5,0.335143,2.20575,4-4-2,4-3-3,understat,22136,2324
+2024-02-17,Fulham,Aston Villa,1,2,1.41796,1.57297,4-2-3-1,4-4-2,understat,22138,2324
+2024-02-17,Newcastle Utd,Bournemouth,2,2,2.38425,2.08098,4-3-3,4-2-3-1,understat,22141,2324
+2024-02-17,Nott'ham Forest,West Ham,2,0,2.66942,0.520016,4-2-3-1,4-2-3-1,understat,22142,2324
+2024-02-17,Tottenham,Wolves,1,2,1.59768,1.77591,4-2-3-1,3-2-2-2-1,understat,22144,2324
+2024-02-17,Manchester City,Chelsea,1,1,2.77713,1.82903,4-1-4-1,4-2-3-1,understat,22140,2324
+2024-02-18,Sheffield Utd,Brighton,0,5,0.586214,3.35549,3-2-3-1-1,4-2-3-1,understat,22143,2324
+2024-02-18,Luton,Manchester Utd,1,2,1.57234,3.58973,3-2-2-2-1,4-2-3-1,understat,22139,2324
+2024-02-19,Everton,Crystal Palace,1,1,2.44588,0.734685,4-4-1-1,3-2-2-2-1,understat,22137,2324
+2024-02-20,Manchester City,Brentford,1,0,2.53766,0.503799,4-2-3-1,3-2-3-2,understat,22074,2324
+2024-02-21,Liverpool,Luton,4,1,3.70302,0.956512,4-3-3,3-2-2-2-1,understat,22151,2324
+2024-02-24,Aston Villa,Nott'ham Forest,4,2,3.48861,2.25569,4-4-2,4-2-3-1,understat,22147,2324
+2024-02-24,Brighton,Everton,1,1,1.6538,0.286655,4-2-3-1,4-4-1-1,understat,22148,2324
+2024-02-24,Crystal Palace,Burnley,3,0,2.41612,0.0760216,3-2-2-2-1,4-4-2,understat,22150,2324
+2024-02-24,Manchester Utd,Fulham,1,2,1.96036,1.1385,4-2-3-1,4-2-3-1,understat,22152,2324
+2024-02-24,Bournemouth,Manchester City,0,1,0.925889,1.79636,4-2-3-1,3-2-4-1,understat,22145,2324
+2024-02-24,Arsenal,Newcastle Utd,4,1,2.59336,0.217373,4-3-3,4-3-3,understat,22146,2324
+2024-02-25,Wolves,Sheffield Utd,1,0,1.21618,0.654342,3-2-2-2-1,3-2-3-2,understat,22154,2324
+2024-02-26,West Ham,Brentford,4,2,2.06873,1.33683,4-2-3-1,3-2-3-2,understat,22153,2324
+2024-03-02,Brentford,Chelsea,2,2,2.4732,2.1523,3-2-3-2,3-2-3-2,understat,22155,2324
+2024-03-02,Everton,West Ham,1,3,3.12075,2.17948,4-4-1-1,4-2-3-1,understat,22157,2324
+2024-03-02,Fulham,Brighton,3,0,1.37604,1.15198,4-2-3-1,3-2-2-2-1,understat,22158,2324
+2024-03-02,Newcastle Utd,Wolves,3,0,3.33495,0.507769,4-3-3,3-2-2-2-1,understat,22161,2324
+2024-03-02,Nott'ham Forest,Liverpool,0,1,0.971466,1.32259,4-2-3-1,4-3-3,understat,22162,2324
+2024-03-02,Tottenham,Crystal Palace,3,1,2.6625,0.277887,4-2-3-1,3-2-2-2-1,understat,22164,2324
+2024-03-02,Luton,Aston Villa,2,3,2.43312,2.08586,3-2-2-2-1,4-4-2,understat,22159,2324
+2024-03-03,Burnley,Bournemouth,0,2,1.60461,1.43616,4-4-2,4-2-3-1,understat,22156,2324
+2024-03-03,Manchester City,Manchester Utd,3,1,2.64173,0.153764,3-2-4-1,4-1-4-1,understat,22160,2324
+2024-03-04,Sheffield Utd,Arsenal,0,6,0.201374,2.47294,4-5-1,4-3-3,understat,22163,2324
+2024-03-09,Manchester Utd,Everton,2,0,2.9016,1.8214,4-2-4,4-4-1-1,understat,22172,2324
+2024-03-09,Bournemouth,Sheffield Utd,2,2,3.92657,1.91752,4-2-3-1,3-2-3-2,understat,22165,2324
+2024-03-09,Crystal Palace,Luton,1,1,3.25103,1.08531,3-2-2-3,3-2-2-2-1,understat,22170,2324
+2024-03-09,Wolves,Fulham,2,1,1.29589,2.94155,4-2-3-1,4-2-3-1,understat,22174,2324
+2024-03-09,Arsenal,Brentford,2,1,1.59369,0.733239,4-3-3,3-2-3-2,understat,22166,2324
+2024-03-10,Aston Villa,Tottenham,0,4,1.23267,2.25381,5-3-2,4-2-3-1,understat,22167,2324
+2024-03-10,Brighton,Nott'ham Forest,1,0,0.534518,0.687034,4-2-3-1,4-3-3,understat,22168,2324
+2024-03-10,West Ham,Burnley,2,2,1.87414,0.88131,4-2-3-1,4-4-2,understat,22173,2324
+2024-03-10,Liverpool,Manchester City,1,1,2.25492,1.37289,4-3-3,3-2-4-1,understat,22171,2324
+2024-03-11,Chelsea,Newcastle Utd,3,2,1.78315,0.568435,4-2-3-1,4-3-3,understat,22169,2324
+2024-03-13,Bournemouth,Luton,4,3,2.84403,2.79419,4-2-3-1,3-2-2-2-1,understat,25861,2324
+2024-03-16,Burnley,Brentford,2,1,2.69776,1.25123,4-4-2,3-2-3-2,understat,22177,2324
+2024-03-16,Luton,Nott'ham Forest,1,1,0.853782,1.95268,3-2-2-2-1,4-2-3-1,understat,22181,2324
+2024-03-16,Fulham,Tottenham,3,0,2.47234,2.14564,4-2-3-1,4-2-3-1,understat,22180,2324
+2024-03-17,West Ham,Aston Villa,1,1,1.32829,0.911274,4-2-3-1,4-4-2,understat,22183,2324
+2024-03-30,Newcastle Utd,West Ham,4,3,3.80922,0.994584,4-3-3,4-2-3-1,understat,22191,2324
+2024-03-30,Bournemouth,Everton,2,1,1.39268,0.93378,4-2-3-1,4-4-1-1,understat,22185,2324
+2024-03-30,Chelsea,Burnley,2,2,4.46643,2.10422,4-2-3-1,4-4-2,understat,22188,2324
+2024-03-30,Nott'ham Forest,Crystal Palace,1,1,0.784652,0.900972,4-2-3-1,3-2-2-2-1,understat,22192,2324
+2024-03-30,Sheffield Utd,Fulham,3,3,1.78824,1.10254,3-2-3-2,4-2-3-1,understat,22193,2324
+2024-03-30,Tottenham,Luton,2,1,2.46523,0.402402,4-2-3-1,4-3-3,understat,22194,2324
+2024-03-30,Aston Villa,Wolves,2,0,1.28271,1.66232,4-4-2,3-2-2-2-1,understat,22186,2324
+2024-03-30,Brentford,Manchester Utd,1,1,3.16487,0.989565,3-2-3-2,4-2-3-1,understat,22187,2324
+2024-03-31,Liverpool,Brighton,2,1,3.21149,0.43922,4-3-3,4-2-3-1,understat,22189,2324
+2024-03-31,Manchester City,Arsenal,0,0,1.22009,0.511402,4-1-4-1,4-3-3,understat,22190,2324
+2024-04-02,Nott'ham Forest,Fulham,3,1,1.94619,1.04304,4-2-3-1,4-2-3-1,understat,22198,2324
+2024-04-02,Newcastle Utd,Everton,1,1,2.65009,1.69834,4-3-3,4-4-1-1,understat,22202,2324
+2024-04-02,Bournemouth,Crystal Palace,1,0,1.30969,0.174389,4-3-3,3-2-2-3,understat,22195,2324
+2024-04-02,Burnley,Wolves,1,1,1.12581,1.01021,4-4-2,4-4-1-1,understat,22197,2324
+2024-04-02,West Ham,Tottenham,1,1,1.47017,1.39423,4-5-1,4-2-3-1,understat,22199,2324
+2024-04-03,Arsenal,Luton,2,0,1.14384,0.292082,4-3-3,3-2-2-2-1,understat,22196,2324
+2024-04-03,Brentford,Brighton,0,0,0.423299,1.22404,3-2-3-2,4-2-3-1,understat,22200,2324
+2024-04-03,Manchester City,Aston Villa,4,1,3.87704,1.18643,4-2-3-1,4-2-3-1,understat,22204,2324
+2024-04-04,Liverpool,Sheffield Utd,3,1,2.51772,0.720948,4-3-3,3-2-3-2,understat,22203,2324
+2024-04-04,Chelsea,Manchester Utd,4,3,3.48048,1.56686,4-2-3-1,4-2-3-1,understat,22201,2324
+2024-04-06,Crystal Palace,Manchester City,2,4,1.49472,2.26381,3-2-2-3,3-2-4-1,understat,22207,2324
+2024-04-06,Aston Villa,Brentford,3,3,1.16333,1.42064,4-4-1-1,3-2-3-2,understat,22205,2324
+2024-04-06,Everton,Burnley,1,0,0.659844,0.34699,4-4-1-1,4-4-2,understat,22208,2324
+2024-04-06,Fulham,Newcastle Utd,0,1,0.834564,1.18012,4-2-3-1,4-3-3,understat,22209,2324
+2024-04-06,Luton,Bournemouth,2,1,1.30478,0.616108,3-2-2-2-1,4-2-3-1,understat,22210,2324
+2024-04-06,Wolves,West Ham,1,2,1.78341,1.14133,3-2-2-2-1,4-2-3-1,understat,22214,2324
+2024-04-06,Brighton,Arsenal,0,3,0.428514,4.16518,4-2-3-1,4-3-3,understat,22206,2324
+2024-04-07,Manchester Utd,Liverpool,2,2,0.814509,4.43457,4-2-3-1,4-3-3,understat,22211,2324
+2024-04-07,Sheffield Utd,Chelsea,2,2,1.74265,0.521789,3-2-3-2,4-2-3-1,understat,22212,2324
+2024-04-07,Tottenham,Nott'ham Forest,3,1,1.61978,2.00122,4-2-3-1,4-2-3-1,understat,22213,2324
+2024-04-13,Newcastle Utd,Tottenham,4,0,3.1483,0.737596,4-3-3,4-2-3-1,understat,22222,2324
+2024-04-13,Brentford,Sheffield Utd,2,0,1.09071,0.834498,4-3-3,3-2-3-2,understat,22217,2324
+2024-04-13,Burnley,Brighton,1,1,1.8522,0.889445,4-4-2,4-2-3-1,understat,22218,2324
+2024-04-13,Manchester City,Luton,5,1,4.64245,0.809775,4-2-3-1,3-2-2-2-1,understat,22221,2324
+2024-04-13,Nott'ham Forest,Wolves,2,2,1.76244,1.45688,4-2-3-1,3-4-1-2,understat,22223,2324
+2024-04-13,Bournemouth,Manchester Utd,2,2,2.38519,1.52274,4-2-3-1,4-2-3-1,understat,22215,2324
+2024-04-14,Liverpool,Crystal Palace,0,1,3.04497,2.12879,4-3-3,3-2-2-3,understat,22220,2324
+2024-04-14,West Ham,Fulham,0,2,1.45307,3.61413,4-2-3-1,4-2-3-1,understat,22224,2324
+2024-04-14,Arsenal,Aston Villa,0,2,1.89003,0.929049,4-3-3,4-2-3-1,understat,22216,2324
+2024-04-15,Chelsea,Everton,6,0,3.37093,1.21791,4-2-3-1,4-4-1-1,understat,22219,2324
+2024-04-20,Luton,Brentford,1,5,0.497799,3.7809,3-2-2-2-1,4-3-3,understat,22230,2324
+2024-04-20,Sheffield Utd,Burnley,1,4,1.97816,2.42338,4-2-3-1,4-4-2,understat,22232,2324
+2024-04-20,Wolves,Arsenal,0,2,0.164516,1.66179,4-4-2,4-3-3,understat,22234,2324
+2024-04-21,Everton,Nott'ham Forest,2,0,0.473233,1.18916,4-4-1-1,4-2-3-1,understat,22228,2324
+2024-04-21,Aston Villa,Bournemouth,3,1,2.62687,2.05211,4-2-3-1,4-2-3-1,understat,22225,2324
+2024-04-21,Crystal Palace,West Ham,5,2,3.7185,1.34536,3-2-2-2-1,4-2-3-1,understat,22227,2324
+2024-04-21,Fulham,Liverpool,1,3,0.83885,1.02445,4-2-3-1,4-3-3,understat,22229,2324
+2024-04-23,Arsenal,Chelsea,5,0,3.45858,1.60343,4-3-3,4-2-3-1,understat,22175,2324
+2024-04-24,Wolves,Bournemouth,0,1,0.484454,2.40311,4-1-4-1,4-2-3-1,understat,22184,2324
+2024-04-24,Crystal Palace,Newcastle Utd,2,0,1.43661,0.55129,3-2-2-2-1,3-2-2-2-1,understat,22178,2324
+2024-04-24,Everton,Liverpool,2,0,1.89111,1.87155,4-4-1-1,4-3-3,understat,22179,2324
+2024-04-24,Manchester Utd,Sheffield Utd,4,2,3.51311,1.20517,4-2-3-1,3-2-3-2,understat,22182,2324
+2024-04-25,Brighton,Manchester City,0,4,0.572021,1.90507,4-2-3-1,4-1-4-1,understat,22176,2324
+2024-04-27,West Ham,Liverpool,2,2,0.794025,2.29298,4-2-3-1,4-3-3,understat,22243,2324
+2024-04-27,Fulham,Crystal Palace,1,1,1.39418,1.05387,4-2-3-1,3-2-2-2-1,understat,22238,2324
+2024-04-27,Manchester Utd,Burnley,1,1,3.06197,1.89591,4-2-3-1,4-4-2,understat,22239,2324
+2024-04-27,Newcastle Utd,Sheffield Utd,5,1,2.93477,1.82408,4-3-3,3-2-3-2,understat,22240,2324
+2024-04-27,Wolves,Luton,2,1,1.49011,0.90435,3-2-3-1-1,3-2-2-2-1,understat,22244,2324
+2024-04-27,Everton,Brentford,1,0,1.21399,0.956356,4-4-1-1,4-3-3,understat,22237,2324
+2024-04-27,Aston Villa,Chelsea,2,2,0.612257,1.56401,4-4-1-1,4-2-3-1,understat,22236,2324
+2024-04-28,Bournemouth,Brighton,3,0,2.48132,1.35682,4-4-2,4-2-3-1,understat,22235,2324
+2024-04-28,Tottenham,Arsenal,2,3,2.60458,1.51469,4-2-3-1,4-3-3,understat,22241,2324
+2024-04-28,Nott'ham Forest,Manchester City,0,2,2.17312,0.932063,5-4-1,4-1-4-1,understat,22242,2324
+2024-05-02,Chelsea,Tottenham,2,0,2.22432,1.27064,4-2-3-1,4-2-3-1,understat,22149,2324
+2024-05-03,Luton,Everton,1,1,0.950391,1.22959,3-2-2-2-1,4-4-1-1,understat,22252,2324
+2024-05-04,Arsenal,Bournemouth,3,0,3.91372,0.4687,4-3-3,4-2-3-1,understat,22245,2324
+2024-05-04,Brentford,Fulham,0,0,0.809379,1.45579,4-3-3,4-2-3-1,understat,22246,2324
+2024-05-04,Burnley,Newcastle Utd,1,4,1.28632,4.25643,4-2-3-1,4-4-2,understat,22248,2324
+2024-05-04,Sheffield Utd,Nott'ham Forest,1,3,2.48986,1.93818,3-2-3-2,4-2-3-1,understat,22254,2324
+2024-05-04,Manchester City,Wolves,5,1,4.52542,0.396887,4-2-3-1,3-2-3-2,understat,22253,2324
+2024-05-05,Brighton,Aston Villa,1,0,2.63566,0.0644055,4-2-3-1,4-2-3-1,understat,22247,2324
+2024-05-05,Chelsea,West Ham,5,0,4.21838,0.893899,4-2-3-1,4-2-3-1,understat,22249,2324
+2024-05-05,Liverpool,Tottenham,4,2,3.26222,1.17205,4-3-3,4-3-3,understat,22251,2324
+2024-05-06,Crystal Palace,Manchester Utd,4,0,2.0656,0.341417,3-2-2-2-1,4-2-3-1,understat,22250,2324
+2024-05-11,Fulham,Manchester City,0,4,0.0886245,3.15218,4-2-3-1,4-2-3-1,understat,22258,2324
+2024-05-11,Bournemouth,Brentford,1,2,1.07237,1.92722,4-2-3-1,4-3-3,understat,22255,2324
+2024-05-11,Everton,Sheffield Utd,1,0,1.82411,0.465523,4-4-1-1,3-2-3-2,understat,22257,2324
+2024-05-11,Newcastle Utd,Brighton,1,1,2.45163,1.91556,4-3-3,4-2-3-1,understat,22260,2324
+2024-05-11,Tottenham,Burnley,2,1,3.00238,0.950331,4-3-3,4-4-2,understat,22262,2324
+2024-05-11,West Ham,Luton,3,1,3.71009,0.640456,4-2-3-1,3-2-2-2-1,understat,22263,2324
+2024-05-11,Wolves,Crystal Palace,1,3,1.1561,2.51452,3-2-3-1-1,3-2-2-2-1,understat,22264,2324
+2024-05-11,Nott'ham Forest,Chelsea,2,3,2.44569,2.41068,5-4-1,4-2-3-1,understat,22261,2324
+2024-05-12,Manchester Utd,Arsenal,0,1,0.551669,1.73104,4-2-3-1,4-3-3,understat,22259,2324
+2024-05-13,Aston Villa,Liverpool,3,3,2.71655,1.89968,4-2-3-1,4-3-3,understat,22256,2324
+2024-05-14,Tottenham,Manchester City,0,2,1.84285,2.70331,4-3-1-2,4-2-3-1,understat,22233,2324
+2024-05-15,Brighton,Chelsea,1,2,1.32423,1.544,4-2-3-1,4-2-3-1,understat,22226,2324
+2024-05-15,Manchester Utd,Newcastle Utd,3,2,1.49706,2.27657,4-2-3-1,4-3-3,understat,22231,2324
+2024-05-19,Arsenal,Everton,2,1,3.2117,0.664904,4-3-3,4-4-1-1,understat,22265,2324
+2024-05-19,Brentford,Newcastle Utd,2,4,1.70157,3.65044,4-3-3,4-3-3,understat,22266,2324
+2024-05-19,Brighton,Manchester Utd,0,2,1.9717,1.00404,4-2-3-1,4-2-2-2,understat,22267,2324
+2024-05-19,Burnley,Nott'ham Forest,1,2,1.08222,1.57962,4-4-2,4-2-3-1,understat,22268,2324
+2024-05-19,Chelsea,Bournemouth,2,1,1.59771,2.002,4-2-3-1,4-2-3-1,understat,22269,2324
+2024-05-19,Crystal Palace,Aston Villa,5,0,2.23189,0.598846,3-2-2-2-1,4-4-2,understat,22270,2324
+2024-05-19,Liverpool,Wolves,2,0,5.65937,0.731254,4-3-3,3-2-3-1-1,understat,22271,2324
+2024-05-19,Luton,Fulham,2,4,2.06743,1.11598,3-2-2-3,4-2-3-1,understat,22272,2324
+2024-05-19,Manchester City,West Ham,3,1,2.31504,0.240159,4-1-4-1,3-2-2-3,understat,22273,2324
+2024-05-19,Sheffield Utd,Tottenham,0,3,0.697312,3.19675,5-3-2,4-2-3-1,understat,22274,2324
+2024-08-16,Manchester Utd,Fulham,1,0,2.04268,0.418711,4-2-3-1,4-2-3-1,understat,26602,2425
+2024-08-17,Ipswich,Liverpool,0,2,0.342601,3.92906,4-2-3-1,4-2-3-1,understat,26603,2425
+2024-08-17,Arsenal,Wolves,2,0,1.6283,0.575835,4-3-3,4-2-3-1,understat,26604,2425
+2024-08-17,Everton,Brighton,0,3,0.405325,1.79083,4-2-3-1,4-2-3-1,understat,26605,2425
+2024-08-17,Newcastle Utd,Southampton,1,0,0.433489,1.95483,4-3-3,3-2-3-2,understat,26606,2425
+2024-08-17,Nott'ham Forest,Bournemouth,1,1,1.24405,1.90915,4-2-3-1,4-2-3-1,understat,26607,2425
+2024-08-17,West Ham,Aston Villa,1,2,2.8047,2.6703,4-1-4-1,4-2-3-1,understat,26608,2425
+2024-08-18,Brentford,Crystal Palace,2,1,1.38064,1.14757,4-3-3,3-2-2-2-1,understat,26609,2425
+2024-08-18,Chelsea,Manchester City,0,2,1.06123,1.18038,4-2-3-1,3-2-4-1,understat,26610,2425
+2024-08-19,Leicester,Tottenham,1,1,1.02614,1.40775,4-2-3-1,4-3-3,understat,26611,2425
+2024-08-24,Brighton,Manchester Utd,2,1,2.14153,1.28556,4-2-3-1,4-2-3-1,understat,26612,2425
+2024-08-24,Crystal Palace,West Ham,0,2,1.3761,1.53421,3-2-2-2-1,4-1-4-1,understat,26613,2425
+2024-08-24,Fulham,Leicester,2,1,1.96218,0.857005,4-2-3-1,3-2-2-3,understat,26614,2425
+2024-08-24,Manchester City,Ipswich,4,1,3.07818,0.479999,3-2-4-1,5-4-1,understat,26615,2425
+2024-08-24,Southampton,Nott'ham Forest,0,1,0.214952,2.86475,3-2-3-2,4-2-3-1,understat,26616,2425
+2024-08-24,Tottenham,Everton,4,0,2.61143,0.648869,4-3-3,4-2-3-1,understat,26617,2425
+2024-08-24,Aston Villa,Arsenal,0,2,1.31664,1.41399,4-4-2,4-3-3,understat,26618,2425
+2024-08-25,Wolves,Chelsea,2,6,2.4181,2.02935,4-2-3-1,4-2-3-1,understat,26619,2425
+2024-08-25,Bournemouth,Newcastle Utd,1,1,2.53513,1.89287,4-2-3-1,4-3-3,understat,26620,2425
+2024-08-25,Liverpool,Brentford,2,0,2.71877,0.457239,4-2-3-1,4-4-2,understat,26621,2425
+2024-08-31,Arsenal,Brighton,1,1,2.41798,1.81748,4-3-3,4-2-3-1,understat,26622,2425
+2024-08-31,Brentford,Southampton,3,1,3.86281,1.64713,4-3-3,3-2-3-2,understat,26623,2425
+2024-08-31,Everton,Bournemouth,2,3,2.55629,2.95688,4-2-3-1,4-2-3-1,understat,26624,2425
+2024-08-31,Ipswich,Fulham,1,1,0.707048,1.18883,4-2-3-1,4-3-3,understat,26625,2425
+2024-08-31,Leicester,Aston Villa,1,2,0.774741,2.16385,4-2-3-1,4-4-2,understat,26626,2425
+2024-08-31,Nott'ham Forest,Wolves,1,1,1.41069,0.937632,4-2-3-1,4-4-1-1,understat,26627,2425
+2024-08-31,West Ham,Manchester City,1,3,0.947201,3.19297,4-2-3-1,3-2-4-1,understat,26628,2425
+2024-09-01,Newcastle Utd,Tottenham,2,1,1.58694,1.63304,4-3-3,4-3-3,understat,26629,2425
+2024-09-01,Chelsea,Crystal Palace,1,1,2.97743,0.459708,4-2-3-1,3-2-2-2-1,understat,26630,2425
+2024-09-01,Manchester Utd,Liverpool,0,3,1.50087,2.10397,4-2-3-1,4-2-3-1,understat,26631,2425
+2024-09-14,Southampton,Manchester Utd,0,3,1.35593,3.02693,4-2-3-1,4-2-3-1,understat,26632,2425
+2024-09-14,Brighton,Ipswich,0,0,1.75696,0.721323,4-4-2,4-2-3-1,understat,26633,2425
+2024-09-14,Fulham,West Ham,1,1,2.88601,0.682719,4-2-3-1,4-2-3-1,understat,26634,2425
+2024-09-14,Liverpool,Nott'ham Forest,0,1,1.17044,0.589532,4-2-3-1,4-2-3-1,understat,26635,2425
+2024-09-14,Crystal Palace,Leicester,2,2,2.88716,1.65187,3-2-2-2-1,4-2-3-1,understat,26636,2425
+2024-09-14,Manchester City,Brentford,2,1,1.55279,1.05094,4-2-3-1,5-3-2,understat,26637,2425
+2024-09-14,Aston Villa,Everton,3,2,3.15876,0.852158,4-2-3-1,4-2-3-1,understat,26638,2425
+2024-09-14,Bournemouth,Chelsea,0,1,1.53731,0.932726,4-2-3-1,4-2-3-1,understat,26639,2425
+2024-09-15,Tottenham,Arsenal,0,1,0.792595,1.1209,4-3-3,4-3-3,understat,26640,2425
+2024-09-15,Wolves,Newcastle Utd,1,2,1.46969,1.48343,4-4-1-1,4-3-3,understat,26641,2425
+2024-09-21,West Ham,Chelsea,0,3,0.758267,2.39727,3-2-2-3,4-2-3-1,understat,26642,2425
+2024-09-21,Southampton,Ipswich,1,1,2.89813,1.645,4-2-3-1,4-2-3-1,understat,26643,2425
+2024-09-21,Leicester,Everton,1,1,1.33793,1.82377,4-2-3-1,4-2-3-1,understat,26644,2425
+2024-09-21,Liverpool,Bournemouth,3,0,2.43731,1.46979,4-2-3-1,4-2-3-1,understat,26645,2425
+2024-09-21,Fulham,Newcastle Utd,3,1,3.21141,1.09768,4-2-3-1,4-3-3,understat,26646,2425
+2024-09-21,Aston Villa,Wolves,3,1,2.37351,0.520117,4-2-3-1,4-1-4-1,understat,26647,2425
+2024-09-21,Tottenham,Brentford,3,1,3.89481,0.893565,4-3-3,5-3-2,understat,26648,2425
+2024-09-21,Crystal Palace,Manchester Utd,0,0,1.66928,2.35056,3-2-2-2-1,4-2-3-1,understat,26649,2425
+2024-09-22,Brighton,Nott'ham Forest,2,2,1.56836,1.36923,4-2-3-1,4-2-3-1,understat,26650,2425
+2024-09-22,Manchester City,Arsenal,2,2,2.75588,1.28411,4-3-3,4-4-2,understat,26651,2425
+2024-09-28,Newcastle Utd,Manchester City,1,1,1.34344,1.26516,4-3-3,4-2-3-1,understat,26652,2425
+2024-09-28,Nott'ham Forest,Fulham,0,1,0.614351,1.43592,4-4-2,4-2-3-1,understat,26653,2425
+2024-09-28,Everton,Crystal Palace,2,1,1.10959,1.12358,4-2-3-1,3-2-2-3,understat,26654,2425
+2024-09-28,Arsenal,Leicester,4,2,6.05305,0.337909,4-4-2,4-2-3-1,understat,26655,2425
+2024-09-28,Brentford,West Ham,1,1,0.370222,0.878617,4-4-2,4-1-4-1,understat,26656,2425
+2024-09-28,Chelsea,Brighton,4,2,3.65839,1.20712,4-2-3-1,4-3-3,understat,26657,2425
+2024-09-28,Wolves,Liverpool,1,2,0.748925,2.11724,4-1-4-1,4-2-3-1,understat,26658,2425
+2024-09-29,Ipswich,Aston Villa,2,2,1.84608,1.14494,4-2-3-1,4-2-3-1,understat,26659,2425
+2024-09-29,Manchester Utd,Tottenham,0,3,0.600721,5.4072,4-2-3-1,4-3-3,understat,26660,2425
+2024-09-30,Bournemouth,Southampton,3,1,1.44215,0.696068,4-2-3-1,4-2-3-1,understat,26661,2425
+2024-10-05,Crystal Palace,Liverpool,0,1,0.609481,2.07332,3-2-2-3,4-2-3-1,understat,26662,2425
+2024-10-05,Leicester,Bournemouth,1,0,0.912063,1.94963,4-2-3-1,4-2-3-1,understat,26663,2425
+2024-10-05,Manchester City,Fulham,3,2,1.36684,2.75846,4-1-4-1,5-4-1,understat,26664,2425
+2024-10-05,West Ham,Ipswich,4,1,4.39402,1.18463,4-1-4-1,4-2-3-1,understat,26665,2425
+2024-10-05,Arsenal,Southampton,3,1,3.25165,1.27313,4-4-2,5-4-1,understat,26666,2425
+2024-10-05,Brentford,Wolves,5,3,4.13513,0.696254,4-2-3-1,4-1-4-1,understat,26667,2425
+2024-10-05,Everton,Newcastle Utd,0,0,0.692214,1.79048,4-2-3-1,4-3-3,understat,26669,2425
+2024-10-06,Chelsea,Nott'ham Forest,1,1,2.27752,1.66654,4-2-3-1,4-2-3-1,understat,26668,2425
+2024-10-06,Aston Villa,Manchester Utd,0,0,0.532809,0.448537,4-2-3-1,4-2-3-1,understat,26670,2425
+2024-10-06,Brighton,Tottenham,3,2,1.97217,1.09279,4-2-3-1,4-3-3,understat,26671,2425
+2024-10-19,Tottenham,West Ham,4,1,1.44052,0.858803,4-3-3,4-1-4-1,understat,26672,2425
+2024-10-19,Fulham,Aston Villa,1,3,2.63074,1.43595,4-2-3-1,4-2-3-1,understat,26673,2425
+2024-10-19,Ipswich,Everton,0,2,1.174,1.60804,4-2-3-1,4-2-3-1,understat,26674,2425
+2024-10-19,Manchester Utd,Brentford,2,1,1.76555,0.892843,4-2-3-1,4-2-3-1,understat,26675,2425
+2024-10-19,Newcastle Utd,Brighton,0,1,1.93657,1.6779,4-3-3,4-4-2,understat,26676,2425
+2024-10-19,Southampton,Leicester,2,3,2.42776,2.83826,4-5-1,4-2-3-1,understat,26678,2425
+2024-10-19,Bournemouth,Arsenal,2,0,2.18419,0.740758,4-2-3-1,4-2-3-1,understat,26680,2425
+2024-10-20,Wolves,Manchester City,1,2,0.761217,1.36569,3-2-3-2,4-1-4-1,understat,26681,2425
+2024-10-20,Liverpool,Chelsea,2,1,2.22517,1.33904,4-2-3-1,4-2-3-1,understat,26679,2425
+2024-10-21,Nott'ham Forest,Crystal Palace,1,0,1.88573,0.835001,4-2-3-1,3-2-2-2-1,understat,26677,2425
+2024-10-25,Leicester,Nott'ham Forest,1,3,0.832415,2.54488,4-2-3-1,4-2-3-1,understat,26682,2425
+2024-10-26,Manchester City,Southampton,1,0,3.16286,0.369989,4-1-4-1,5-4-1,understat,26683,2425
+2024-10-26,Aston Villa,Bournemouth,1,1,1.974,0.328651,4-4-1-1,4-2-3-1,understat,26684,2425
+2024-10-26,Brentford,Ipswich,4,3,4.09663,1.65698,4-2-3-1,4-2-3-1,understat,26685,2425
+2024-10-26,Brighton,Wolves,2,2,1.51347,1.11074,4-4-2,3-2-2-2-1,understat,26686,2425
+2024-10-26,Everton,Fulham,1,1,0.884845,1.49531,4-2-3-1,4-2-3-1,understat,26687,2425
+2024-10-27,Chelsea,Newcastle Utd,2,1,1.61794,1.74225,4-2-3-1,4-3-3,understat,26688,2425
+2024-10-27,Crystal Palace,Tottenham,1,0,0.978611,1.0192,3-2-2-2-1,4-3-3,understat,26689,2425
+2024-10-27,West Ham,Manchester Utd,2,1,2.99312,2.62598,4-2-3-1,4-2-3-1,understat,26690,2425
+2024-10-27,Arsenal,Liverpool,2,2,1.0883,1.35346,4-4-2,4-2-3-1,understat,26691,2425
+2024-11-02,Newcastle Utd,Arsenal,1,0,0.859715,0.911305,4-3-3,4-4-2,understat,26694,2425
+2024-11-02,Bournemouth,Manchester City,2,1,2.4493,2.3527,4-2-3-1,4-1-4-1,understat,26692,2425
+2024-11-02,Ipswich,Leicester,1,1,1.33617,2.33858,4-2-3-1,4-2-3-1,understat,26695,2425
+2024-11-02,Liverpool,Brighton,2,1,1.81037,1.01568,4-2-3-1,4-4-2,understat,26696,2425
+2024-11-02,Nott'ham Forest,West Ham,3,0,2.35011,0.132317,4-2-3-1,3-2-2-2-1,understat,26698,2425
+2024-11-02,Southampton,Everton,1,0,0.540345,1.78581,5-4-1,4-2-3-1,understat,26699,2425
+2024-11-02,Wolves,Crystal Palace,2,2,1.65018,2.64849,3-2-2-2-1,3-2-2-2-1,understat,26701,2425
+2024-11-03,Tottenham,Aston Villa,4,1,2.09751,2.48749,4-3-3,4-2-3-1,understat,26700,2425
+2024-11-03,Manchester Utd,Chelsea,1,1,2.1605,1.21071,4-2-3-1,4-2-3-1,understat,26697,2425
+2024-11-04,Fulham,Brentford,2,1,1.43017,0.739231,4-2-3-1,4-2-3-1,understat,26693,2425
+2024-11-09,Brentford,Bournemouth,3,2,1.56474,2.49234,4-3-3,4-2-3-1,understat,26702,2425
+2024-11-09,Crystal Palace,Fulham,0,2,1.96037,2.25331,3-2-2-2-1,4-2-3-1,understat,26706,2425
+2024-11-09,West Ham,Everton,0,0,1.1237,0.865983,4-1-4-1,4-2-3-1,understat,26710,2425
+2024-11-09,Wolves,Southampton,2,0,0.912781,0.792655,3-2-2-2-1,5-4-1,understat,26711,2425
+2024-11-09,Brighton,Manchester City,2,1,2.87116,2.60334,4-4-2,4-1-4-1,understat,26703,2425
+2024-11-09,Liverpool,Aston Villa,2,0,2.68196,1.66337,4-2-3-1,4-2-3-1,understat,26707,2425
+2024-11-10,Nott'ham Forest,Newcastle Utd,1,3,1.17852,1.86904,4-2-3-1,4-3-3,understat,26704,2425
+2024-11-10,Manchester Utd,Leicester,3,0,1.2369,0.417295,4-2-3-1,4-3-3,understat,26708,2425
+2024-11-10,Tottenham,Ipswich,1,2,1.75088,2.18392,4-3-3,4-2-3-1,understat,26709,2425
+2024-11-10,Chelsea,Arsenal,1,1,1.24067,1.9605,4-2-3-1,4-3-3,understat,26705,2425
+2024-11-23,Leicester,Chelsea,1,2,0.967987,2.81658,4-5-1,4-2-3-1,understat,26719,2425
+2024-11-23,Bournemouth,Brighton,1,2,1.91157,1.23059,4-2-3-1,4-2-3-1,understat,26712,2425
+2024-11-23,Arsenal,Nott'ham Forest,3,0,1.66016,0.403136,4-3-3,4-2-3-1,understat,26714,2425
+2024-11-23,Everton,Brentford,0,0,1.5951,1.34314,4-2-3-1,4-3-3,understat,26715,2425
+2024-11-23,Aston Villa,Crystal Palace,2,2,3.04455,1.61437,4-2-3-1,3-2-2-2-1,understat,26716,2425
+2024-11-23,Fulham,Wolves,1,4,0.717158,1.33903,4-2-3-1,3-2-2-2-1,understat,26717,2425
+2024-11-23,Manchester City,Tottenham,0,4,2.15899,3.30449,4-3-3,4-3-3,understat,26720,2425
+2024-11-24,Southampton,Liverpool,2,3,1.53985,3.18835,5-4-1,4-2-3-1,understat,26721,2425
+2024-11-24,Ipswich,Manchester Utd,1,1,1.98714,1.26912,4-2-3-1,3-2-2-2-1,understat,26718,2425
+2024-11-25,Newcastle Utd,West Ham,0,2,1.49781,0.942824,4-3-3,4-2-3-1,understat,26713,2425
+2024-11-29,Brighton,Southampton,1,1,1.86986,0.934969,4-4-2,5-4-1,understat,26723,2425
+2024-11-30,Brentford,Leicester,4,1,2.21885,0.907555,4-2-3-1,3-2-2-2-1,understat,26722,2425
+2024-11-30,Crystal Palace,Newcastle Utd,1,1,2.29595,0.020989,3-2-2-2-1,4-3-3,understat,26725,2425
+2024-11-30,Nott'ham Forest,Ipswich,1,0,1.76587,0.462771,4-2-3-1,4-2-3-1,understat,26728,2425
+2024-11-30,Wolves,Bournemouth,2,4,0.866034,3.07901,4-2-3-1,4-2-3-1,understat,26731,2425
+2024-11-30,West Ham,Arsenal,2,5,1.23539,3.99935,4-2-3-1,4-3-3,understat,26730,2425
+2024-12-01,Chelsea,Aston Villa,3,0,1.94939,0.875443,4-2-3-1,4-2-3-1,understat,26724,2425
+2024-12-01,Manchester Utd,Everton,4,0,1.76161,0.766749,3-2-2-2-1,4-2-3-1,understat,26727,2425
+2024-12-01,Tottenham,Fulham,1,1,1.01086,1.57274,4-3-3,4-2-3-1,understat,26729,2425
+2024-12-01,Liverpool,Manchester City,2,0,3.70054,0.745015,4-2-3-1,4-2-3-1,understat,26726,2425
+2024-12-03,Ipswich,Crystal Palace,0,1,0.471708,1.65422,4-2-3-1,3-2-2-2-1,understat,26737,2425
+2024-12-03,Leicester,West Ham,3,1,2.78061,2.87716,4-2-3-1,4-2-3-1,understat,26738,2425
+2024-12-04,Everton,Wolves,4,0,1.49904,0.847724,4-2-3-1,3-2-2-2-1,understat,26735,2425
+2024-12-04,Manchester City,Nott'ham Forest,3,0,3.20169,0.802155,4-2-3-1,4-2-3-1,understat,26739,2425
+2024-12-04,Newcastle Utd,Liverpool,3,3,1.52057,2.22766,4-3-3,4-2-3-1,understat,26740,2425
+2024-12-04,Southampton,Chelsea,1,5,1.91014,5.8331,5-3-2,4-2-3-1,understat,26741,2425
+2024-12-04,Arsenal,Manchester Utd,2,0,2.96684,0.256083,4-3-3,3-2-2-2-1,understat,26733,2425
+2024-12-04,Aston Villa,Brentford,3,1,3.21673,1.13266,4-2-3-1,4-3-3,understat,26734,2425
+2024-12-05,Fulham,Brighton,3,1,0.666644,1.09939,4-2-3-1,3-2-2-2-1,understat,26736,2425
+2024-12-05,Bournemouth,Tottenham,1,0,3.27716,0.623934,4-2-3-1,4-3-3,understat,26732,2425
+2024-12-07,Aston Villa,Southampton,1,0,2.51338,0.385832,4-2-3-1,5-3-2,understat,26742,2425
+2024-12-07,Brentford,Newcastle Utd,4,2,1.746,1.95645,3-2-2-2-1,4-3-3,understat,26743,2425
+2024-12-07,Crystal Palace,Manchester City,2,2,1.21476,1.5846,3-2-2-2-1,4-2-3-1,understat,26747,2425
+2024-12-07,Manchester Utd,Nott'ham Forest,2,3,1.4697,0.651217,3-2-2-2-1,4-2-3-1,understat,26744,2425
+2024-12-08,Fulham,Arsenal,1,1,0.150988,2.4333,4-2-3-1,4-3-3,understat,26749,2425
+2024-12-08,Ipswich,Bournemouth,1,2,1.5668,3.49127,4-2-3-1,4-2-3-1,understat,26750,2425
+2024-12-08,Leicester,Brighton,2,2,1.42438,1.12184,4-2-3-1,4-2-3-1,understat,26751,2425
+2024-12-08,Tottenham,Chelsea,3,4,3.25488,2.57326,4-3-3,4-2-3-1,understat,26745,2425
+2024-12-09,West Ham,Wolves,2,1,1.19808,1.47567,4-2-3-1,3-2-2-2-1,understat,26746,2425
+2024-12-14,Liverpool,Fulham,2,2,2.09698,1.2862,4-3-3,4-2-3-1,understat,26752,2425
+2024-12-14,Arsenal,Everton,0,0,1.30865,0.132166,4-3-3,4-3-3,understat,26755,2425
+2024-12-14,Wolves,Ipswich,1,2,1.23748,1.73349,3-2-2-2-1,4-2-3-1,understat,26758,2425
+2024-12-14,Newcastle Utd,Leicester,4,0,3.95461,0.186759,4-3-3,4-2-3-1,understat,26760,2425
+2024-12-14,Nott'ham Forest,Aston Villa,2,1,2.2861,0.389423,4-2-3-1,4-2-3-1,understat,26761,2425
+2024-12-15,Brighton,Crystal Palace,1,3,1.32323,3.00618,4-2-3-1,3-2-2-2-1,understat,26756,2425
+2024-12-15,Manchester City,Manchester Utd,1,2,0.638103,2.04662,4-1-4-1,3-2-2-3,understat,26753,2425
+2024-12-15,Chelsea,Brentford,2,1,2.59146,1.65861,4-2-3-1,3-2-3-2,understat,26757,2425
+2024-12-15,Southampton,Tottenham,0,5,1.27356,3.89322,4-3-1-2,4-2-3-1,understat,26759,2425
+2024-12-16,Bournemouth,West Ham,1,1,2.04842,1.81827,4-2-3-1,4-1-4-1,understat,26754,2425
+2024-12-21,Aston Villa,Manchester City,2,1,2.05988,1.09627,4-2-3-1,4-2-3-1,understat,26762,2425
+2024-12-21,Brentford,Nott'ham Forest,0,2,0.769004,0.964897,4-3-3,3-2-2-2-1,understat,26766,2425
+2024-12-21,West Ham,Brighton,1,1,1.22937,1.34379,4-1-4-1,4-2-3-1,understat,26767,2425
+2024-12-21,Ipswich,Newcastle Utd,0,4,1.06427,3.23386,4-2-3-1,4-3-3,understat,26771,2425
+2024-12-21,Crystal Palace,Arsenal,1,5,1.6052,3.05434,3-2-2-2-1,4-3-3,understat,26765,2425
+2024-12-22,Fulham,Southampton,0,0,1.25255,0.280031,4-2-3-1,3-4-1-2,understat,26763,2425
+2024-12-22,Everton,Chelsea,0,0,1.07081,1.51591,4-3-3,4-2-3-1,understat,26764,2425
+2024-12-22,Manchester Utd,Bournemouth,0,3,2.28533,1.82831,3-2-2-2-1,4-2-3-1,understat,26769,2425
+2024-12-22,Leicester,Wolves,0,3,0.78868,1.13531,4-2-3-1,3-2-2-2-1,understat,26770,2425
+2024-12-22,Tottenham,Liverpool,3,6,1.20245,5.20214,4-2-3-1,4-2-3-1,understat,26768,2425
+2024-12-26,Manchester City,Everton,1,1,2.51965,0.653289,4-1-4-1,4-3-3,understat,26777,2425
+2024-12-26,Bournemouth,Crystal Palace,0,0,1.20189,0.500066,4-2-3-1,3-2-2-2-1,understat,26772,2425
+2024-12-26,Chelsea,Fulham,1,2,1.55626,1.77929,4-2-3-1,4-5-1,understat,26775,2425
+2024-12-26,Newcastle Utd,Aston Villa,3,0,2.82867,0.225522,4-3-3,4-2-3-1,understat,26778,2425
+2024-12-26,Nott'ham Forest,Tottenham,1,0,1.30018,1.05758,4-2-3-1,4-2-3-1,understat,26779,2425
+2024-12-26,Southampton,West Ham,0,1,2.19833,1.90111,3-4-1-2,4-1-4-1,understat,26780,2425
+2024-12-26,Wolves,Manchester Utd,2,0,0.826489,0.358876,3-2-2-2-1,3-2-2-2-1,understat,26781,2425
+2024-12-26,Liverpool,Leicester,3,1,1.89935,0.22097,4-2-3-1,4-2-3-1,understat,26776,2425
+2024-12-27,Brighton,Brentford,0,0,1.33538,0.961233,4-2-3-1,4-2-3-1,understat,26774,2425
+2024-12-27,Arsenal,Ipswich,1,0,2.16462,0.0783327,4-3-3,5-4-1,understat,26773,2425
+2024-12-29,Leicester,Manchester City,0,2,1.84208,1.58002,4-2-3-1,4-1-4-1,understat,26788,2425
+2024-12-29,Crystal Palace,Southampton,2,1,3.05417,1.21853,3-2-2-2-1,3-2-2-2-1,understat,26784,2425
+2024-12-29,Everton,Nott'ham Forest,0,2,0.615191,2.02753,4-3-3,4-2-3-1,understat,26785,2425
+2024-12-29,Fulham,Bournemouth,2,2,0.961566,1.70692,4-5-1,4-2-3-1,understat,26786,2425
+2024-12-29,Tottenham,Wolves,2,2,2.28433,0.640697,4-2-3-1,3-2-2-2-1,understat,26790,2425
+2024-12-29,West Ham,Liverpool,0,5,0.518279,3.29868,4-2-3-1,4-2-3-1,understat,26791,2425
+2024-12-30,Aston Villa,Brighton,2,2,1.87997,0.938042,4-2-3-1,4-2-3-1,understat,26782,2425
+2024-12-30,Ipswich,Chelsea,2,0,1.50093,1.60622,4-2-3-1,4-2-3-1,understat,26787,2425
+2024-12-30,Manchester Utd,Newcastle Utd,0,2,1.00073,2.2424,3-2-2-2-1,4-3-3,understat,26789,2425
+2025-01-01,Brentford,Arsenal,1,3,0.272604,1.99848,4-3-1-2,4-3-3,understat,26783,2425
+2025-01-04,Tottenham,Newcastle Utd,1,2,1.00333,2.42963,4-2-3-1,4-3-3,understat,26800,2425
+2025-01-04,Bournemouth,Everton,1,0,2.61852,0.561015,4-2-3-1,4-2-3-1,understat,26792,2425
+2025-01-04,Aston Villa,Leicester,2,1,2.3456,0.81548,4-2-3-1,4-2-3-1,understat,26793,2425
+2025-01-04,Crystal Palace,Chelsea,1,1,1.2766,1.51541,3-2-2-2-1,4-2-3-1,understat,26795,2425
+2025-01-04,Manchester City,West Ham,4,1,1.97986,1.53286,4-1-4-1,4-2-3-1,understat,26798,2425
+2025-01-04,Southampton,Brentford,0,5,0.249614,5.54874,3-2-2-3,4-3-3,understat,26799,2425
+2025-01-04,Brighton,Arsenal,1,1,1.76513,1.81142,4-2-3-1,4-3-3,understat,26794,2425
+2025-01-05,Fulham,Ipswich,2,2,2.65469,1.4434,3-2-2-3,5-4-1,understat,26796,2425
+2025-01-05,Liverpool,Manchester Utd,2,2,2.862,1.67469,4-2-3-1,3-2-2-2-1,understat,26797,2425
+2025-01-06,Wolves,Nott'ham Forest,0,3,1.90463,2.57227,3-2-2-2-1,4-2-3-1,understat,26801,2425
+2025-01-14,Brentford,Manchester City,2,2,2.39088,2.65315,4-3-3,4-2-3-1,understat,26803,2425
+2025-01-14,West Ham,Fulham,3,2,0.937322,2.83581,4-2-3-1,4-2-3-1,understat,26808,2425
+2025-01-14,Chelsea,Bournemouth,2,2,2.53808,1.14845,4-2-3-1,4-2-3-1,understat,26809,2425
+2025-01-14,Nott'ham Forest,Liverpool,1,1,0.5292,2.72291,4-2-3-1,4-2-3-1,understat,26807,2425
+2025-01-15,Everton,Aston Villa,0,1,1.23126,1.28522,4-2-3-1,4-2-3-1,understat,26804,2425
+2025-01-15,Leicester,Crystal Palace,0,2,2.09904,2.2647,4-2-3-1,3-2-2-2-1,understat,26806,2425
+2025-01-15,Newcastle Utd,Wolves,3,0,2.13327,1.47433,4-3-3,3-2-2-2-1,understat,26810,2425
+2025-01-15,Arsenal,Tottenham,2,1,2.25501,0.777071,4-3-3,4-3-3,understat,26802,2425
+2025-01-16,Ipswich,Brighton,0,2,0.268127,1.06343,4-2-3-1,4-1-4-1,understat,26805,2425
+2025-01-16,Manchester Utd,Southampton,3,1,3.10847,1.36705,3-2-2-2-1,3-4-1-2,understat,26811,2425
+2025-01-18,Newcastle Utd,Bournemouth,1,4,0.837801,2.70174,4-3-3,4-2-3-1,understat,26819,2425
+2025-01-18,Brentford,Liverpool,0,2,1.20021,4.16249,4-2-3-1,4-2-3-1,understat,26813,2425
+2025-01-18,Leicester,Fulham,0,2,0.676934,2.36823,4-2-3-1,4-2-3-1,understat,26817,2425
+2025-01-18,West Ham,Crystal Palace,0,2,0.221062,1.62561,3-2-2-2-1,3-2-2-2-1,understat,26821,2425
+2025-01-18,Arsenal,Aston Villa,2,2,1.64458,1.20602,4-3-3,4-2-3-1,understat,26812,2425
+2025-01-19,Everton,Tottenham,3,2,2.56089,1.35719,4-2-3-1,3-2-2-2-1,understat,26815,2425
+2025-01-19,Manchester Utd,Brighton,1,3,1.31823,2.17172,3-2-2-2-1,4-4-2,understat,26818,2425
+2025-01-19,Nott'ham Forest,Southampton,3,2,2.36419,1.25922,4-2-3-1,3-4-1-2,understat,26820,2425
+2025-01-19,Ipswich,Manchester City,0,6,0.795637,3.20228,5-4-1,4-2-3-1,understat,26816,2425
+2025-01-20,Chelsea,Wolves,3,1,3.14882,1.06726,4-2-3-1,3-2-2-2-1,understat,26814,2425
+2025-01-25,Bournemouth,Nott'ham Forest,5,0,2.8254,0.996166,4-2-3-1,4-2-3-1,understat,26822,2425
+2025-01-25,Brighton,Everton,0,1,0.64378,0.870883,4-2-3-1,4-2-3-1,understat,26824,2425
+2025-01-25,Liverpool,Ipswich,4,1,2.16809,0.804707,4-2-3-1,4-2-3-1,understat,26827,2425
+2025-01-25,Southampton,Newcastle Utd,1,3,0.825621,3.08319,3-4-1-2,4-3-3,understat,26829,2425
+2025-01-25,Wolves,Arsenal,0,1,0.514724,0.887358,3-2-2-2-1,4-3-3,understat,26831,2425
+2025-01-25,Manchester City,Chelsea,3,1,2.23213,1.49843,4-3-3,4-2-3-1,understat,26828,2425
+2025-01-26,Crystal Palace,Brentford,1,2,1.23177,1.92037,3-2-2-2-1,4-2-3-1,understat,26825,2425
+2025-01-26,Tottenham,Leicester,1,2,1.27483,1.40469,4-3-3,4-2-3-1,understat,26830,2425
+2025-01-26,Aston Villa,West Ham,1,1,0.907851,1.67886,4-2-3-1,3-2-2-2-1,understat,26823,2425
+2025-01-26,Fulham,Manchester Utd,0,1,0.560571,0.201988,4-2-3-1,3-2-2-2-1,understat,26826,2425
+2025-02-01,Nott'ham Forest,Brighton,7,0,4.0677,0.756296,3-4-1-2,4-1-4-1,understat,26840,2425
+2025-02-01,Bournemouth,Liverpool,0,2,1.65273,2.7219,4-2-3-1,4-2-3-1,understat,26832,2425
+2025-02-01,Everton,Leicester,4,0,3.11261,0.447136,4-2-3-1,4-2-3-1,understat,26836,2425
+2025-02-01,Ipswich,Southampton,1,2,1.94845,1.17566,4-2-3-1,3-2-2-2-1,understat,26837,2425
+2025-02-01,Newcastle Utd,Fulham,1,2,1.22716,1.60881,4-3-3,4-2-3-1,understat,26839,2425
+2025-02-01,Wolves,Aston Villa,2,0,2.00146,0.742809,3-2-2-2-1,4-2-3-1,understat,26841,2425
+2025-02-02,Brentford,Tottenham,0,2,1.66475,0.945355,4-2-3-1,4-2-3-1,understat,26834,2425
+2025-02-02,Manchester Utd,Crystal Palace,0,2,1.50706,2.44633,3-2-2-3,3-2-2-2-1,understat,26838,2425
+2025-02-02,Arsenal,Manchester City,5,1,1.53202,0.743191,4-3-3,4-2-3-1,understat,26833,2425
+2025-02-03,Chelsea,West Ham,2,1,1.39066,1.1868,4-2-3-1,3-2-2-2-1,understat,26835,2425
+2025-02-12,Everton,Liverpool,2,2,0.910523,0.929103,4-2-3-1,4-2-3-1,understat,26748,2425
+2025-02-14,Brighton,Chelsea,3,0,2.06892,0.649788,5-4-1,4-2-3-1,understat,26843,2425
+2025-02-15,Leicester,Arsenal,0,2,0.233209,1.75,4-2-3-1,4-3-3,understat,26846,2425
+2025-02-15,Aston Villa,Ipswich,1,1,2.89841,0.332864,4-2-3-1,4-2-3-1,understat,26842,2425
+2025-02-15,Fulham,Nott'ham Forest,2,1,2.20993,0.331301,4-2-3-1,3-2-3-2,understat,26845,2425
+2025-02-15,Manchester City,Newcastle Utd,4,0,2.12004,0.157211,4-2-3-1,4-3-3,understat,26848,2425
+2025-02-15,Southampton,Bournemouth,1,3,0.974418,2.08722,3-4-1-2,4-2-3-1,understat,26849,2425
+2025-02-15,West Ham,Brentford,0,1,0.673466,1.96499,4-2-3-1,4-2-3-1,understat,26851,2425
+2025-02-15,Crystal Palace,Everton,1,2,2.30646,1.01565,3-2-2-2-1,4-2-3-1,understat,26844,2425
+2025-02-16,Liverpool,Wolves,2,1,1.86758,1.05329,4-2-3-1,3-2-2-2-1,understat,26847,2425
+2025-02-16,Tottenham,Manchester Utd,1,0,1.97109,1.42652,4-3-3,3-2-2-2-1,understat,26850,2425
+2025-02-19,Aston Villa,Liverpool,2,2,1.02269,2.04279,4-2-3-1,4-2-3-1,understat,26884,2425
+2025-02-21,Leicester,Brentford,0,4,0.727901,2.03465,4-2-3-1,4-2-3-1,understat,26858,2425
+2025-02-22,Everton,Manchester Utd,2,2,2.10444,0.645685,4-2-3-1,3-2-2-2-1,understat,26855,2425
+2025-02-22,Bournemouth,Wolves,0,1,0.629691,2.10124,4-2-3-1,3-2-2-2-1,understat,26852,2425
+2025-02-22,Arsenal,West Ham,0,1,1.37264,1.02684,4-3-3,5-3-2,understat,26853,2425
+2025-02-22,Fulham,Crystal Palace,0,2,0.23426,1.46203,4-2-3-1,3-2-2-2-1,understat,26856,2425
+2025-02-22,Ipswich,Tottenham,1,4,1.15389,1.58741,4-2-3-1,4-3-3,understat,26857,2425
+2025-02-22,Southampton,Brighton,0,4,0.154147,5.12018,3-2-2-3,4-2-3-1,understat,26861,2425
+2025-02-22,Aston Villa,Chelsea,2,1,2.69413,2.17418,4-2-3-1,4-2-3-1,understat,26854,2425
+2025-02-23,Newcastle Utd,Nott'ham Forest,4,3,3.45858,2.38603,4-3-3,4-2-3-1,understat,26860,2425
+2025-02-23,Manchester City,Liverpool,0,2,0.58248,0.807058,4-1-4-1,4-2-2-2,understat,26859,2425
+2025-02-25,Brighton,Bournemouth,2,1,2.57927,1.70169,4-2-3-1,4-2-3-1,understat,26863,2425
+2025-02-25,Wolves,Fulham,1,2,0.928973,1.43473,3-2-2-2-1,3-2-2-2-1,understat,26867,2425
+2025-02-25,Crystal Palace,Aston Villa,4,1,4.02522,0.667217,3-2-2-2-1,3-2-2-3,understat,26868,2425
+2025-02-25,Chelsea,Southampton,4,0,2.98234,0.845039,4-2-3-1,5-4-1,understat,26869,2425
+2025-02-26,Brentford,Everton,1,1,1.34009,1.44955,4-2-3-1,4-2-3-1,understat,26862,2425
+2025-02-26,Nott'ham Forest,Arsenal,0,0,0.508611,1.31766,4-2-3-1,4-3-3,understat,26864,2425
+2025-02-26,Tottenham,Manchester City,0,1,1.28426,2.38641,4-3-3,4-2-3-1,understat,26865,2425
+2025-02-26,Manchester Utd,Ipswich,3,2,1.40202,1.04498,3-2-2-2-1,3-2-2-2-1,understat,26871,2425
+2025-02-26,Liverpool,Newcastle Utd,2,0,1.40027,0.45882,4-2-3-1,4-2-3-1,understat,26870,2425
+2025-02-27,West Ham,Leicester,2,0,1.70437,0.289578,3-2-3-2,4-2-3-1,understat,26866,2425
+2025-03-08,Nott'ham Forest,Manchester City,1,0,0.501476,0.721234,4-2-3-1,4-1-4-1,understat,26878,2425
+2025-03-08,Brighton,Fulham,2,1,1.94417,0.708227,4-2-3-1,3-2-2-2-1,understat,26873,2425
+2025-03-08,Crystal Palace,Ipswich,1,0,3.13879,1.63282,3-2-2-2-1,4-2-3-1,understat,26875,2425
+2025-03-08,Liverpool,Southampton,3,1,4.98996,0.511566,4-3-3,4-2-3-1,understat,26876,2425
+2025-03-08,Brentford,Aston Villa,0,1,0.637743,1.29638,4-2-3-1,4-2-3-1,understat,26872,2425
+2025-03-08,Wolves,Everton,1,1,0.812432,1.3672,3-2-2-2-1,4-2-3-1,understat,26881,2425
+2025-03-09,Chelsea,Leicester,1,0,1.76844,0.108487,4-2-3-1,3-2-2-2-1,understat,26874,2425
+2025-03-09,Tottenham,Bournemouth,2,2,1.35053,2.22536,4-3-3,4-2-3-1,understat,26879,2425
+2025-03-09,Manchester Utd,Arsenal,1,1,1.31107,1.82996,3-2-2-2-1,4-3-3,understat,26877,2425
+2025-03-10,West Ham,Newcastle Utd,0,1,0.823986,1.62976,3-2-3-2,4-3-3,understat,26880,2425
+2025-03-15,Everton,West Ham,1,1,1.189,0.516029,4-2-3-1,3-2-3-2,understat,26885,2425
+2025-03-15,Ipswich,Nott'ham Forest,2,4,0.520839,1.30722,4-2-3-1,4-2-3-1,understat,26887,2425
+2025-03-15,Manchester City,Brighton,2,2,2.02642,2.11119,4-2-3-1,4-2-3-1,understat,26889,2425
+2025-03-15,Southampton,Wolves,1,2,1.2821,0.540718,3-2-2-3,3-2-2-2-1,understat,26891,2425
+2025-03-15,Bournemouth,Brentford,1,2,2.02714,1.60321,4-2-3-1,4-2-3-1,understat,26882,2425
+2025-03-16,Arsenal,Chelsea,1,0,0.695725,0.286036,4-3-3,4-2-3-1,understat,26883,2425
+2025-03-16,Fulham,Tottenham,2,0,1.03966,1.40865,4-2-3-1,4-3-3,understat,26886,2425
+2025-03-16,Leicester,Manchester Utd,0,3,1.30455,1.13892,3-2-2-2-1,3-2-2-2-1,understat,26888,2425
+2025-04-01,Arsenal,Fulham,2,1,2.30189,1.44206,4-3-3,3-2-2-2-1,understat,26892,2425
+2025-04-01,Wolves,West Ham,1,0,1.10359,1.73057,3-2-2-2-1,3-2-2-2-1,understat,26895,2425
+2025-04-01,Nott'ham Forest,Manchester Utd,1,0,0.512063,1.86688,4-2-3-1,3-2-2-2-1,understat,26894,2425
+2025-04-02,Brighton,Aston Villa,0,3,0.558009,1.20715,4-2-3-1,4-2-3-1,understat,26893,2425
+2025-04-02,Bournemouth,Ipswich,1,2,1.99637,1.41263,4-2-3-1,4-2-3-1,understat,26896,2425
+2025-04-02,Manchester City,Leicester,2,0,2.07165,0.104741,4-2-3-1,3-2-2-2-1,understat,26898,2425
+2025-04-02,Newcastle Utd,Brentford,2,1,2.26584,1.53201,4-3-3,4-2-3-1,understat,26899,2425
+2025-04-02,Southampton,Crystal Palace,1,1,0.687304,0.93776,3-2-2-2-1,3-2-2-2-1,understat,26900,2425
+2025-04-02,Liverpool,Everton,1,0,1.29718,0.823136,4-2-3-1,4-2-3-1,understat,26901,2425
+2025-04-03,Chelsea,Tottenham,1,0,1.30443,1.40274,4-2-3-1,4-3-3,understat,26897,2425
+2025-04-05,Everton,Arsenal,1,1,1.22875,1.4031,4-2-3-1,4-3-3,understat,26905,2425
+2025-04-05,Crystal Palace,Brighton,2,1,0.443965,1.27226,3-2-2-2-1,4-2-3-1,understat,26904,2425
+2025-04-05,Ipswich,Wolves,1,2,0.872356,2.8096,4-2-3-1,3-2-2-2-1,understat,26907,2425
+2025-04-05,West Ham,Bournemouth,2,2,0.907832,1.94869,4-2-3-1,4-2-3-1,understat,26911,2425
+2025-04-05,Aston Villa,Nott'ham Forest,2,1,2.63349,0.96769,4-2-3-1,3-4-1-2,understat,26902,2425
+2025-04-06,Brentford,Chelsea,0,0,1.36123,1.47829,4-2-3-1,4-2-3-1,understat,26903,2425
+2025-04-06,Fulham,Liverpool,3,2,1.72764,1.40638,4-2-3-1,4-2-3-1,understat,26906,2425
+2025-04-06,Tottenham,Southampton,3,1,2.648,0.780439,4-3-3,4-2-3-1,understat,26910,2425
+2025-04-06,Manchester Utd,Manchester City,0,0,1.23317,0.687894,3-2-2-2-1,4-1-2-1-2,understat,26909,2425
+2025-04-07,Leicester,Newcastle Utd,0,3,0.354575,3.44111,3-2-2-2-1,4-3-3,understat,26908,2425
+2025-04-12,Manchester City,Crystal Palace,5,2,4.59724,1.33808,4-2-3-1,3-2-2-2-1,understat,26917,2425
+2025-04-12,Brighton,Leicester,2,2,3.6978,1.98444,4-1-4-1,4-2-3-1,understat,26914,2425
+2025-04-12,Nott'ham Forest,Everton,0,1,0.423949,1.26036,4-2-3-1,4-2-3-1,understat,26920,2425
+2025-04-12,Southampton,Aston Villa,0,3,0.412256,2.99927,3-2-2-3,4-2-3-1,understat,26921,2425
+2025-04-12,Arsenal,Brentford,1,1,0.767369,0.588583,4-3-3,4-4-2,understat,26913,2425
+2025-04-13,Chelsea,Ipswich,2,2,2.90758,1.60301,4-2-3-1,4-2-3-1,understat,26915,2425
+2025-04-13,Liverpool,West Ham,2,1,1.42902,1.46598,4-2-3-1,3-2-3-2,understat,26916,2425
+2025-04-13,Wolves,Tottenham,4,2,2.22977,1.62887,3-2-2-2-1,4-3-3,understat,26919,2425
+2025-04-13,Newcastle Utd,Manchester Utd,4,1,2.6383,0.786568,4-3-3,3-2-2-2-1,understat,26918,2425
+2025-04-14,Bournemouth,Fulham,1,0,1.8577,1.07203,4-2-3-1,4-2-3-1,understat,26912,2425
+2025-04-16,Newcastle Utd,Crystal Palace,5,0,2.32947,2.37548,4-3-3,3-2-2-2-1,understat,26890,2425
+2025-04-19,Brentford,Brighton,4,2,2.95516,1.24107,4-2-3-1,4-2-3-1,understat,26923,2425
+2025-04-19,Crystal Palace,Bournemouth,0,0,0.337818,0.664093,3-2-2-2-1,4-2-3-1,understat,26924,2425
+2025-04-19,Everton,Manchester City,0,2,0.81683,1.87989,4-2-3-1,4-2-3-1,understat,26925,2425
+2025-04-19,West Ham,Southampton,1,1,0.98423,0.922877,4-2-3-1,3-2-2-2-1,understat,26931,2425
+2025-04-19,Aston Villa,Newcastle Utd,4,1,3.05371,1.27176,4-2-3-1,4-3-3,understat,26922,2425
+2025-04-20,Fulham,Chelsea,1,2,0.306122,0.75172,4-2-3-1,4-2-3-1,understat,26926,2425
+2025-04-20,Ipswich,Arsenal,0,4,0.192879,2.81362,4-4-1-1,4-3-3,understat,26927,2425
+2025-04-20,Manchester Utd,Wolves,0,1,1.13966,0.187814,3-2-2-2-1,3-2-2-2-1,understat,26929,2425
+2025-04-20,Leicester,Liverpool,0,1,0.232205,4.52706,4-2-3-1,4-2-3-1,understat,26928,2425
+2025-04-21,Tottenham,Nott'ham Forest,1,2,2.4024,0.557682,4-3-3,4-2-2-2,understat,26930,2425
+2025-04-22,Manchester City,Aston Villa,2,1,1.36232,1.85906,4-1-4-1,4-2-3-1,understat,26937,2425
+2025-04-23,Arsenal,Crystal Palace,2,2,1.92149,2.50515,4-3-3,3-2-2-2-1,understat,26933,2425
+2025-04-26,Chelsea,Everton,1,0,0.768313,0.916838,3-2-2-2-1,4-2-3-1,understat,26935,2425
+2025-04-26,Brighton,West Ham,3,2,1.29433,1.24134,4-2-3-1,3-2-3-2,understat,26934,2425
+2025-04-26,Newcastle Utd,Ipswich,3,0,4.11539,0.127203,4-3-3,4-4-1-1,understat,26938,2425
+2025-04-26,Southampton,Fulham,1,2,0.935581,1.9956,3-2-2-2-1,4-3-3,understat,26940,2425
+2025-04-26,Wolves,Leicester,3,0,2.57666,1.04978,3-2-2-2-1,4-2-3-1,understat,26941,2425
+2025-04-27,Bournemouth,Manchester Utd,1,1,0.60995,1.91039,4-2-3-1,3-2-2-2-1,understat,26932,2425
+2025-04-27,Liverpool,Tottenham,5,1,2.51104,0.512812,4-2-3-1,4-3-3,understat,26936,2425
+2025-05-01,Nott'ham Forest,Brentford,0,2,0.670607,1.52054,4-2-3-1,4-2-3-1,understat,26939,2425
+2025-05-02,Manchester City,Wolves,1,0,0.859463,0.622455,4-2-3-1,3-2-2-2-1,understat,26942,2425
+2025-05-03,Aston Villa,Fulham,1,0,1.29013,0.702787,4-2-3-1,4-2-3-1,understat,26946,2425
+2025-05-03,Everton,Ipswich,2,2,0.808481,1.14351,4-2-3-1,4-2-3-1,understat,26950,2425
+2025-05-03,Leicester,Southampton,2,0,1.60739,0.550774,4-2-3-1,3-2-2-2-1,understat,26951,2425
+2025-05-03,Arsenal,Bournemouth,1,2,2.05484,1.41783,4-3-3,4-2-3-1,understat,26945,2425
+2025-05-04,West Ham,Tottenham,1,1,1.15166,0.847022,3-2-2-2-1,4-3-3,understat,26943,2425
+2025-05-04,Brighton,Newcastle Utd,1,1,0.687863,1.63777,4-2-3-1,4-3-3,understat,26944,2425
+2025-05-04,Brentford,Manchester Utd,4,3,3.58737,1.13404,4-2-3-1,3-2-2-2-1,understat,26947,2425
+2025-05-04,Chelsea,Liverpool,3,1,3.51944,1.4267,4-2-3-1,4-2-3-1,understat,26948,2425
+2025-05-05,Crystal Palace,Nott'ham Forest,1,1,2.34037,0.63684,3-2-2-2-1,4-2-3-1,understat,26949,2425
+2025-05-10,Fulham,Everton,1,3,1.20869,1.32604,4-2-3-1,4-2-3-1,understat,26953,2425
+2025-05-10,Ipswich,Brentford,0,1,0.717433,1.32077,4-2-3-1,4-2-3-1,understat,26954,2425
+2025-05-10,Southampton,Manchester City,0,0,0.136995,1.58463,3-2-2-2-1,4-2-3-1,understat,26959,2425
+2025-05-10,Wolves,Brighton,0,2,0.73395,1.41254,3-2-2-2-1,4-2-3-1,understat,26961,2425
+2025-05-10,Bournemouth,Aston Villa,0,1,1.02272,1.12376,4-2-3-1,4-2-3-1,understat,26955,2425
+2025-05-11,Newcastle Utd,Chelsea,2,0,1.6703,0.646426,3-2-2-2-1,4-2-3-1,understat,26957,2425
+2025-05-11,Manchester Utd,West Ham,0,2,2.31287,2.15985,3-2-2-2-1,3-4-1-2,understat,26956,2425
+2025-05-11,Nott'ham Forest,Leicester,2,2,1.76909,1.22949,4-2-3-1,4-2-3-1,understat,26958,2425
+2025-05-11,Tottenham,Crystal Palace,0,2,0.806792,3.98546,4-3-3,3-2-2-2-1,understat,26960,2425
+2025-05-11,Liverpool,Arsenal,2,2,2.74682,2.18795,4-2-3-1,4-3-3,understat,26952,2425
+2025-05-16,Aston Villa,Tottenham,2,0,1.69061,0.523016,4-2-3-1,4-2-3-1,understat,26963,2425
+2025-05-16,Chelsea,Manchester Utd,1,0,1.29571,0.337632,4-2-3-1,3-2-2-2-1,understat,26966,2425
+2025-05-18,Everton,Southampton,2,0,2.67793,1.05025,4-2-3-1,3-2-2-2-1,understat,26968,2425
+2025-05-18,West Ham,Nott'ham Forest,1,2,0.850457,2.14756,3-4-1-2,4-3-1-2,understat,26971,2425
+2025-05-18,Brentford,Fulham,2,3,2.43045,1.61741,4-2-3-1,4-2-3-1,understat,26964,2425
+2025-05-18,Leicester,Ipswich,2,0,0.788544,1.36957,4-2-3-1,4-2-3-1,understat,26969,2425
+2025-05-18,Arsenal,Newcastle Utd,1,0,1.15958,2.24634,4-3-3,3-2-2-2-1,understat,26962,2425
+2025-05-19,Brighton,Liverpool,3,2,2.17789,3.065,4-2-3-1,4-2-3-1,understat,26965,2425
+2025-05-20,Crystal Palace,Wolves,4,2,1.68451,1.42886,3-2-2-2-1,3-2-2-2-1,understat,26967,2425
+2025-05-20,Manchester City,Bournemouth,3,1,1.59779,0.962014,4-2-3-1,4-2-3-1,understat,26970,2425
+2025-05-25,Nott'ham Forest,Chelsea,0,1,1.58014,1.30874,4-3-1-2,4-2-3-1,understat,26972,2425
+2025-05-25,Newcastle Utd,Everton,0,1,1.1591,1.07279,3-2-2-3,4-2-3-1,understat,26973,2425
+2025-05-25,Manchester Utd,Aston Villa,2,0,2.96259,0.335222,3-2-2-2-1,4-2-3-1,understat,26974,2425
+2025-05-25,Liverpool,Crystal Palace,1,1,1.92122,1.4144,4-2-3-1,3-2-2-2-1,understat,26975,2425
+2025-05-25,Tottenham,Brighton,1,4,1.85265,3.11624,4-3-3,4-4-2,understat,26976,2425
+2025-05-25,Southampton,Arsenal,1,2,0.598144,2.40711,5-4-1,4-2-3-1,understat,26977,2425
+2025-05-25,Wolves,Brentford,1,1,1.10889,1.97196,3-2-2-2-1,4-2-3-1,understat,26978,2425
+2025-05-25,Bournemouth,Leicester,2,0,2.72449,0.156702,4-2-3-1,4-2-3-1,understat,26979,2425
+2025-05-25,Ipswich,West Ham,1,3,0.893095,0.967379,4-2-3-1,3-1-4-2,understat,26980,2425
+2025-05-25,Fulham,Manchester City,0,2,2.21797,2.45923,4-2-3-1,4-2-3-1,understat,26981,2425

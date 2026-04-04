@@ -1,0 +1,29 @@
+{
+  "random_baseline": {
+    "single_run_accuracy": 0.33455882352941174,
+    "mean_accuracy": 0.3295955882352941,
+    "std_accuracy": 0.02767078436773977,
+    "n_runs": 100
+  },
+  "stratified_baseline": {
+    "single_run_accuracy": 0.375,
+    "mean_accuracy": 0.35658088235294116,
+    "std_accuracy": 0.030691351749830672,
+    "n_runs": 100,
+    "class_distribution": {
+      "H": 0.4522058823529412,
+      "A": 0.3170955882352941,
+      "D": 0.23069852941176472
+    }
+  },
+  "always_home_baseline": {
+    "accuracy": 0.44485294117647056
+  },
+  "always_draw_baseline": {
+    "accuracy": 0.25735294117647056
+  },
+  "test_set_info": {
+    "n_samples": 272,
+    "date_range": "2025-04-20 to 2026-01-19"
+  }
+}

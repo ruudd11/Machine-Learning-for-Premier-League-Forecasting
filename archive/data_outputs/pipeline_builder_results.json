@@ -1,0 +1,163 @@
+{
+  "pipeline_results": {
+    "P1_LogReg_Odds": {
+      "accuracy": 0.5108,
+      "log_loss": 0.9989,
+      "feature_set": "betting_only",
+      "n_features": 15
+    },
+    "P2_LogReg_Odds": {
+      "accuracy": 0.5072,
+      "log_loss": 1.1803,
+      "feature_set": "full",
+      "n_features": 98
+    },
+    "P2_LogReg_Full": {
+      "accuracy": 0.5036,
+      "log_loss": 1.1635,
+      "feature_set": "full",
+      "n_features": 98
+    },
+    "P2_RF_300": {
+      "accuracy": 0.4676,
+      "log_loss": 1.0167,
+      "feature_set": "full",
+      "n_features": 98
+    },
+    "P2_GBM_200": {
+      "accuracy": 0.4784,
+      "log_loss": 1.0961,
+      "feature_set": "full",
+      "n_features": 98
+    },
+    "P2_XGB_Tuned": {
+      "accuracy": 0.4712,
+      "log_loss": 1.0804,
+      "feature_set": "full",
+      "n_features": 98
+    },
+    "P2_XGB_Conservative": {
+      "accuracy": 0.5,
+      "log_loss": 1.0165,
+      "feature_set": "full",
+      "n_features": 98
+    },
+    "P3_LogReg": {
+      "accuracy": 0.4892,
+      "log_loss": 1.0455,
+      "feature_set": "compact",
+      "n_features": 36
+    },
+    "P3_XGB": {
+      "accuracy": 0.464,
+      "log_loss": 1.0456,
+      "feature_set": "compact",
+      "n_features": 36
+    },
+    "P3_GBM": {
+      "accuracy": 0.464,
+      "log_loss": 1.0478,
+      "feature_set": "compact",
+      "n_features": 36
+    },
+    "P4_LogReg_Odds": {
+      "accuracy": 0.4892,
+      "log_loss": 1.2148,
+      "feature_set": "stats_only",
+      "n_features": 83
+    },
+    "P4_LogReg_Full": {
+      "accuracy": 0.4856,
+      "log_loss": 1.1891,
+      "feature_set": "stats_only",
+      "n_features": 83
+    },
+    "P4_RF_300": {
+      "accuracy": 0.4784,
+      "log_loss": 1.0282,
+      "feature_set": "stats_only",
+      "n_features": 83
+    },
+    "P4_GBM_200": {
+      "accuracy": 0.4568,
+      "log_loss": 1.134,
+      "feature_set": "stats_only",
+      "n_features": 83
+    },
+    "P4_XGB_Tuned": {
+      "accuracy": 0.446,
+      "log_loss": 1.1352,
+      "feature_set": "stats_only",
+      "n_features": 83
+    },
+    "P4_XGB_Conservative": {
+      "accuracy": 0.5,
+      "log_loss": 1.026,
+      "feature_set": "stats_only",
+      "n_features": 83
+    },
+    "P5_SoftVote_LR2_XGB_GBM": {
+      "accuracy": 0.5108,
+      "log_loss": 1.0542
+    },
+    "P5_Stack_LR_XGB_RF": {
+      "accuracy": 0.5216,
+      "log_loss": 1.0072
+    },
+    "P5_Calibrated_XGB": {
+      "accuracy": 0.4784,
+      "log_loss": 1.0358
+    },
+    "P6_LogReg_drawT0.28": {
+      "accuracy": 0.5072,
+      "draw_threshold": 0.28
+    },
+    "P6_LogReg_drawT0.3": {
+      "accuracy": 0.5072,
+      "draw_threshold": 0.3
+    },
+    "P6_LogReg_drawT0.33": {
+      "accuracy": 0.5072,
+      "draw_threshold": 0.33
+    },
+    "P6_LogReg_drawT0.35": {
+      "accuracy": 0.5072,
+      "draw_threshold": 0.35
+    },
+    "P6_XGB_drawT0.28": {
+      "accuracy": 0.4856,
+      "draw_threshold": 0.28
+    },
+    "P6_XGB_drawT0.3": {
+      "accuracy": 0.4856,
+      "draw_threshold": 0.3
+    },
+    "P6_XGB_drawT0.33": {
+      "accuracy": 0.4856,
+      "draw_threshold": 0.33
+    },
+    "P6_XGB_drawT0.35": {
+      "accuracy": 0.4892,
+      "draw_threshold": 0.35
+    },
+    "P6_GBM_drawT0.28": {
+      "accuracy": 0.4748,
+      "draw_threshold": 0.28
+    },
+    "P6_GBM_drawT0.3": {
+      "accuracy": 0.4748,
+      "draw_threshold": 0.3
+    },
+    "P6_GBM_drawT0.33": {
+      "accuracy": 0.4748,
+      "draw_threshold": 0.33
+    },
+    "P6_GBM_drawT0.35": {
+      "accuracy": 0.4748,
+      "draw_threshold": 0.35
+    }
+  },
+  "best_model": "P5_Stack_LR_XGB_RF",
+  "best_accuracy": 0.5216,
+  "target_achieved": false
+}
